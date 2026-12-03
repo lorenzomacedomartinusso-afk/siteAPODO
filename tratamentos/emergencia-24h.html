@@ -1,97 +1,588 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Emergência odontológica 24 horas em Alphaville. Atendimento imediato para dor de dente, trauma dental e urgências. Dr. Eduardo Martinusso." />
+  <meta name="keywords" content="emergência odontológica alphaville, dentista 24 horas alphaville, dentista 24h barueri, dor de dente alphaville, urgência odontológica alphaville" />
+  <meta name="author" content="Dr. Eduardo Martinusso – Alphaville Odontologia" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://alphavilleodontologia.com.br/tratamentos/emergencia-24h.html" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
   <meta property="og:title" content="Emergência Dentária 24h Alphaville | Atendimento Imediato" />
   <meta property="og:description" content="Emergência odontológica 24 horas em Alphaville. Atendimento imediato para dor de dente, trauma dental e urgências. Dr. Eduardo Martinusso." />
+  <meta property="og:image" content="https://alphavilleodontologia.com.br/logo.png" />
+  <meta property="og:url" content="https://alphavilleodontologia.com.br/tratamentos/emergencia-24h.html" />
+  <meta property="og:locale" content="pt_BR" />
   <title>Emergência Dentária 24h Alphaville | Atendimento Imediato</title>
   <link rel="icon" type="image/png" href="../assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="../assets/images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../style.css" />
-  <link rel="stylesheet" href="../pages.css" />
-  <!-- Preload logos -->
-  <link rel="preload" as="image" href="../assets/images/logo.png" />
-  <link rel="preload" as="image" href="../assets/images/logo-scrolled.png" />
+  <link rel="stylesheet" href="../style.css?v=2" />
+  <link rel="stylesheet" href="../pages.css?v=2" />
+  <link rel="stylesheet" href="../navbar.css?v=9" />
+  <link rel="stylesheet" href="../tratamento.css?v=3" />
+  <link rel="stylesheet" href="../tratamento-hero.css?v=8" />
+  <style>
+    #como-funciona { 
+      border: none !important; 
+      box-shadow: none !important; 
+      outline: none !important;
+      content-visibility: visible !important;
+      contain-intrinsic-size: auto !important;
+      contain: none !important;
+    }
+    #como-funciona::after, #como-funciona::before { 
+      display: none !important; 
+      content: none !important;
+    }
+  </style>
 </head>
 <body>
 
-  <section class="page-hero">
-    <div class="container">
-      <div class="breadcrumbs">
-        <a href="/home" class="breadcrumb-link">Home</a>
-        <span class="breadcrumb-sep">›</span>
-        <a href="../tratamentos.html" class="breadcrumb-link">Tratamentos</a>
-        <span class="breadcrumb-sep">›</span>
-        <span class="breadcrumb-current">Emergência 24h</span>
+  <!-- ======================================================
+       SEÇÃO 1 – TOPO (Emergência 24h) – foto da recepção + "Qual é o seu caso?"
+       Mesmo topo da página de implantes. Estilos em ../tratamento-hero.css
+  ====================================================== -->
+  <section id="hero-tratamento" class="hi">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="hi-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></symbol>
+    </svg>
+
+    <div class="hi-photo">
+      <img src="../assets/images/estrutura_recepcao.jpg" alt="Recepção da Alphaville Odontologia, com poltronas azuis e luminária dourada" width="768" height="1024" fetchpriority="high" />
+      <span class="hi-caption">Nossa recepção, na Al. Rio Negro, 967</span>
+    </div>
+
+    <div class="hi-wrap">
+      <a href="/" class="hi-logo" data-hero-logo>
+        <img src="../assets/images/logo.png" alt="Alphaville Odontologia – Dr. Eduardo Martinusso" width="1000" height="1000" />
+      </a>
+
+      <div class="hi-content">
+        <div class="hi-meta">
+          <a href="#avaliacoes" class="hi-rating"><span class="hi-stars" aria-hidden="true">★★★★★</span>5,0 no Google</a>
+          <a href="tel:+5511978201000" class="hi-call" id="cta-hero-ligar" aria-label="Ligar para (11) 97820-1000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>
+            <span class="hi-call-short">Ligar</span><span class="hi-call-long">(11) 97820-1000</span>
+          </a>
+        </div>
+
+        <h1 class="hi-title">Emergência odontológica 24h em Alphaville</h1>
+        <p class="hi-lead">Dor de dente, dente quebrado e outras urgências, com atendimento 24 horas, todos os dias.</p>
+
+        <div class="hi-cases">
+          <p class="hi-q" id="hi-q">Qual é o seu caso?</p>
+          <p class="hi-help">Abre o WhatsApp com a mensagem pronta.</p>
+          <ul class="hi-list" aria-labelledby="hi-q">
+            <li>
+              <a class="hi-case" id="cta-hero-caso-dor" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Estou%20com%20dor%20de%20dente%20e%20preciso%20de%20atendimento%20de%20emerg%C3%AAncia.">
+                <span>Estou com dor de dente</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="hi-case" id="cta-hero-caso-quebrado" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Quebrei%20um%20dente%20(ou%20caiu%20uma%20restaura%C3%A7%C3%A3o)%20e%20preciso%20de%20atendimento%20de%20emerg%C3%AAncia.">
+                <span>Quebrei um dente ou caiu uma restauração</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="hi-case" id="cta-hero-caso-inchaco" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Estou%20com%20incha%C3%A7o%20ou%20sangramento%20e%20preciso%20de%20atendimento%20de%20emerg%C3%AAncia.">
+                <span>Estou com inchaço ou sangramento</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="hi-case" id="cta-hero-caso-outro" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Tenho%20uma%20urg%C3%AAncia%20odontol%C3%B3gica%20e%20preciso%20de%20atendimento.">
+                <span>Outra urgência</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
-      <h1 class="page-hero-title">Emergência Odontológica 24 Horas <span class="gold-text">em Alphaville</span></h1>
-      <p class="page-hero-subtitle">Dor de dente não escolhe hora. A Alphaville Odontologia oferece atendimento de emergência odontológica 24 horas por dia, 7 dias por semana — incluindo feriados e madrugadas.</p>
+    </div>
+  </section>
+  <script>
+    (function () {
+      var hero = document.getElementById('hero-tratamento');
+      if (!hero || !('IntersectionObserver' in window)) return;
+      new IntersectionObserver(function (entries) {
+        document.body.classList.toggle('hi-hero-visible', entries[0].isIntersecting);
+      }, { threshold: 0.35 }).observe(hero);
+    })();
+  </script>
+
+  <!-- ======================================================
+       SEÇÃO 2 – COMO FUNCIONA O ATENDIMENTO DE EMERGÊNCIA
+  ====================================================== -->
+  <section id="como-funciona" class="section-light">
+    <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Passo a Passo</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Como funciona a <span class="gold-text-italic">emergência</span>?</h2>
+      <p class="section-subtitle" data-aos="fade-up">Quando uma dor de dente surge de repente, o pânico é compreensível. Pode ser uma cárie profunda, um dente quebrado, uma infecção ou até um trauma. Independentemente da causa, você precisa de atendimento rápido, seguro e profissional.</p>
+
+      <div class="steps-grid" data-aos="fade-up" style="max-width: 900px; margin: 0 auto;">
+        <div class="step-card">
+          <span class="step-number">1</span>
+          <h3 class="step-title">Contato</h3>
+          <p class="step-desc">Ligue ou envie mensagem pelo WhatsApp</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">2</span>
+          <h3 class="step-title">Triagem</h3>
+          <p class="step-desc">Avaliação rápida da urgência</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">3</span>
+          <h3 class="step-title">Atendimento</h3>
+          <p class="step-desc">Tratamento imediato da emergência</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">4</span>
+          <h3 class="step-title">Acompanhamento</h3>
+          <p class="step-desc">Plano de tratamento pós-emergência</p>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="treatments-cta" data-aos="fade-up">
+        <p class="cta-sub-text">Ligue ou envie mensagem: atendemos a qualquer hora.</p>
+        <a href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20odontol%C3%B3gico%20de%20emerg%C3%AAncia."
+           id="cta-lp-steps-whatsapp"
+           class="btn-primary large" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+          Falar com a emergência no WhatsApp
+        </a>
+      </div>
     </div>
   </section>
 
-  <section class="page-section-light">
+  <!-- ======================================================
+       SEÇÃO 7 – AVALIAÇÕES DO GOOGLE
+  ====================================================== -->
+  <section id="avaliacoes" class="section-light">
     <div class="container">
-      <div class="treatment-layout">
-        <div class="treatment-main">
-          <div class="content-block">
-            <h2>O que é Emergência 24h?</h2>
-            <p>Quando uma dor de dente surge de repente, o pânico é compreensível. Pode ser uma cárie profunda, um dente quebrado, uma infecção ou até um trauma. Independentemente da causa, você precisa de atendimento <strong>rápido, seguro e profissional</strong>.</p><p>O Dr. Eduardo Martinusso foi pioneiro no atendimento de urgência odontológica em Alphaville, e há mais de 29 anos oferece esse serviço essencial para a região. Nosso compromisso é atender você em até 30 minutos após o contato.</p><p>Entre as situações mais comuns atendidas em regime de emergência estão: <strong>dor de dente intensa</strong>, <strong>dente quebrado ou lascado</strong>, <strong>abscesso dentário</strong>, <strong>sangramento gengival</strong>, <strong>restauração que caiu</strong> e <strong>trauma dental</strong> por acidentes.</p>
-
-            <h2 style="margin-top:48px;">Como funciona?</h2>
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Avaliações</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">O que nossos pacientes <span class="gold-text-italic">dizem</span></h2>
+      <div class="google-rating-banner" data-aos="zoom-in">
+        <div class="google-rating-inner">
+          <div class="google-logo-wrap">
+            <svg viewBox="0 0 48 48" class="google-svg">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+            </svg>
           </div>
-          <div class="steps-grid"><div class="step-card"><span class="step-number">1</span><h4 class="step-title">Contato</h4><p class="step-desc">Ligue ou envie mensagem pelo WhatsApp</p></div><div class="step-card"><span class="step-number">2</span><h4 class="step-title">Triagem</h4><p class="step-desc">Avaliação rápida da urgência</p></div><div class="step-card"><span class="step-number">3</span><h4 class="step-title">Atendimento</h4><p class="step-desc">Tratamento imediato da emergência</p></div><div class="step-card"><span class="step-number">4</span><h4 class="step-title">Acompanhamento</h4><p class="step-desc">Plano de tratamento pós-emergência</p></div></div>
-
-          <div class="content-block" style="margin-top:48px;">
-            <h2>Benefícios</h2>
+          <div class="google-rating-text">
+            <p class="google-score">5.0</p>
+            <div class="google-stars">★★★★★</div>
           </div>
-          <div class="benefits-grid"><div class="benefit-card"><div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="benefit-text"><h4>Atendimento em até 30 minutos</h4></div></div><div class="benefit-card"><div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="benefit-text"><h4>24h incluindo feriados</h4></div></div><div class="benefit-card"><div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="benefit-text"><h4>Alívio imediato da dor</h4></div></div><div class="benefit-card"><div class="benefit-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="benefit-text"><h4>Equipe especializada em urgências</h4></div></div></div>
-
-          <div class="content-block" style="margin-top:48px;">
-            <h2>Perguntas Frequentes</h2>
-          </div>
-          <div class="faq-list" style="max-width:100%;"><div class="faq-item"><button class="faq-question">Quais casos são atendidos na emergência?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">Dor de dente intensa, dente quebrado, trauma dental, abscesso, sangramento gengival, restauração que caiu, entre outros. Qualquer urgência odontológica.</div></div></div><div class="faq-item"><button class="faq-question">O atendimento de emergência custa mais caro?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">O valor é justo e acessível. O mais importante é cuidar da sua saúde bucal o quanto antes. Oferecemos diversas formas de pagamento.</div></div></div><div class="faq-item"><button class="faq-question">Preciso agendar para emergência?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">Não! Basta ligar ou enviar mensagem pelo WhatsApp (11) 97820-1000. Atendemos prontamente, sem necessidade de agendamento prévio.</div></div></div></div>
-
-          <div style="text-align:center;margin-top:48px;">
-            <a href="https://wa.me/5511978201000?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20Emerg%C3%AAncia%2024h" target="_blank" class="btn-primary large">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
-              Agendar Avaliação de Emergência 24h
-            </a>
+          <div class="google-badge-text">
+            <span>Classificação</span>
+            <strong>Excelente</strong>
           </div>
         </div>
-        <aside class="treatment-sidebar">
-          <div class="sidebar-card">
-            <h3 class="sidebar-card-title">Tratamentos</h3>
-          <a href="emergencia-24h.html" class="sidebar-treatment-link active-treatment"><span class="sidebar-link-dot"></span>Emergência 24h</a>
-          <a href="clinico-geral.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Clínico Geral</a>
-          <a href="odontologia-estetica.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Odontologia Estética</a>
-          <a href="implantes-dentarios.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Implantes Dentários</a>
-          <a href="tratamento-de-canal.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Tratamento de Canal</a>
-          <a href="clareamento-dental.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Clareamento Dental</a>
-          <a href="ortodontia.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Ortodontia</a>
-          <a href="protese-dentaria.html" class="sidebar-treatment-link"><span class="sidebar-link-dot"></span>Prótese Dentária</a>
+      </div>
+
+      <div class="carousel-wrapper" data-aos="fade-up">
+        <button class="carousel-btn prev" id="reviews-prev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <div class="carousel-track-outer">
+          <div class="carousel-track" id="reviews-track">
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#4285F4;color:#fff">D</div><div><p class="review-name">Davi Hammer</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Dr. Eduardo super simpático e me salvou na emergência. Super recomendo!"</p><span class="review-date">há 1 mês</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#EA4335;color:#fff">S</div><div><p class="review-name">Sergio Almeida</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Estou muito satisfeito com o tratamento de clareamento que fiz com o Dr Eduardo. Recomendo"</p><span class="review-date">há 9 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#FBBC05;color:#fff">T</div><div><p class="review-name">Tatiana Macedo Moura Neves</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Suuuper recomendo. ATENCIIOSO E muito profissional"</p><span class="review-date">há 5 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#34A853;color:#fff">R</div><div><p class="review-name">Rafael Moreira</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Excelente atendimento! Fui atendido pelo Dr Eduardo, foi claro e rápido no atendimento! Vale a pena."</p><span class="review-date">há 7 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#C2185B;color:#fff">A</div><div><p class="review-name">Andrea Nascimento</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Adorei o atendimento ! Dr Eduardo é ótimo !"</p><span class="review-date">há 4 semanas</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#7B1FA2;color:#fff">M</div><div><p class="review-name">Maria Luisa Neves</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"No meio da madrugada senti dor e ele me atendeu com todo respeito e gentileza!!! indico muito"</p><span class="review-date">há 5 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#FF5722;color:#fff">T</div><div><p class="review-name">T</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Faço questão de avaliar o atendimento do Dr. Eduardo!!! Cheguei ao consultório com muita dor!!!! Fui atendida prontamente com muito profissionalismo e carinho!!!!!"</p><span class="review-date">há 9 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#1976D2;color:#fff">G</div><div><p class="review-name">Gabriel Moura Neves</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Excelente atendimento do Dr. Eduardo! Fui num sábado a noite depois de quebrar o dente comendo pipoca no cinema. Fui super bem atendido e o dente foi resolvido na mesma noite!"</p><span class="review-date">há 6 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#0097A7;color:#fff">H</div><div><p class="review-name">Hellen Rodrigues</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Dr. Eduardo me atendeu em um sábado a noite, super atencioso e cuidadoso. Excelente profissional! Ainda bem que ele atende 24hrs aqui na regiao!"</p><span class="review-date">há 3 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#6A1B9A;color:#fff">C</div><div><p class="review-name">Caroline Oliveira</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Dr. Eduardo Martinusso é um excelente profissional, super atencioso e detalhista, muito correto. Preço justo e atendimento rápido."</p><span class="review-date">há 8 meses</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#2E7D32;color:#fff">L</div><div><p class="review-name">Luan Cardillo</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Adorei o atendimento do Dr.Eduardo, muito bom!"</p><span class="review-date">há 1 ano</span></div></div>
+            <div class="carousel-slide"><div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#E65100;color:#fff">E</div><div><p class="review-name">Elizete Rodrigues</p><div class="review-stars">★★★★★</div></div></div><p class="review-text">"Excelente atendimento do Dr. Eduardo. Prestou-me socorro de prontidão, em um dia que eu estava com uma dor de dente insuportável. Conseguiu um encaixe e esclareceu todas as minhas dúvidas. Super recomendo."</p><span class="review-date">há 2 dias</span></div></div>
           </div>
-          <div class="sidebar-cta-card">
-            <h3 class="sidebar-cta-title">Precisa de ajuda?</h3>
-            <p class="sidebar-cta-text">Fale com nossa equipe e agende sua avaliação sem compromisso.</p>
-            <a href="https://wa.me/5511978201000" target="_blank" class="sidebar-cta-btn">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
-              WhatsApp
-            </a>
-          </div>
-        </aside>
+        </div>
+        <button class="carousel-btn next" id="reviews-next" aria-label="Próximo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+      <div class="carousel-dots" id="reviews-dots"></div>
+
+      <div class="reviews-cta" data-aos="fade-up">
+        <a href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20odontol%C3%B3gico%20de%20emerg%C3%AAncia."
+           id="cta-lp-reviews-whatsapp"
+           class="btn-primary large" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
+          Falar com a emergência
+        </a>
       </div>
     </div>
   </section>
 
-  <a href="https://wa.me/5511978201000" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><div class="wpp-pulse"></div><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg></a>
+  <!-- ======================================================
+       SEÇÃO – BENEFÍCIOS
+  ====================================================== -->
+  <section id="beneficios" class="section-light">
+    <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Atendimento 24h</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Benefícios da <span class="gold-text-italic">emergência 24h</span></h2>
+      <p class="section-subtitle" data-aos="fade-up" style="color: rgba(1,14,48,0.55);">Dor de dente não escolhe hora. A Alphaville Odontologia oferece atendimento de emergência odontológica 24 horas por dia, 7 dias por semana — incluindo feriados e madrugadas.</p>
+      <div class="lp-benefits-grid is-four" data-aos="fade-up">
+        <div class="lp-benefit-card">
+          <div class="lp-benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Atendimento em até 30 minutos</h3>
+        </div>
+        <div class="lp-benefit-card">
+          <div class="lp-benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>24h incluindo feriados</h3>
+        </div>
+        <div class="lp-benefit-card">
+          <div class="lp-benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Alívio imediato da dor</h3>
+        </div>
+        <div class="lp-benefit-card">
+          <div class="lp-benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Equipe especializada em urgências</h3>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <script src="../components.js"></script>
+  <!-- ======================================================
+       SEÇÃO 6 – ESTRUTURA
+  ====================================================== -->
+  <section id="estrutura" class="section-light">
+    <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Nossa Clínica</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Nossa <span class="gold-text-italic">Estrutura</span></h2>
+      <p class="section-subtitle" data-aos="fade-up">Tecnologia de ponta em um ambiente pensado para seu conforto e segurança.</p>
+
+      <div class="carousel-wrapper" data-aos="fade-up">
+        <button class="carousel-btn prev" id="estrutura-prev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="carousel-track-outer" id="estrutura-track-outer">
+          <div class="carousel-track" id="estrutura-track">
+            <div class="carousel-slide">
+              <div class="estrutura-card">
+                <img src="../assets/images/estrutura_recepcao.jpg" alt="Recepção – Alphaville Odontologia" class="estrutura-img" loading="lazy" />
+                <div class="estrutura-overlay"><p>Recepção</p></div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="estrutura-card">
+                <img src="../assets/images/estrutura_cafe.jpg" alt="Cantinho do Café – Alphaville Odontologia" class="estrutura-img" loading="lazy" />
+                <div class="estrutura-overlay"><p>Cantinho do Café</p></div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="estrutura-card">
+                <img src="../assets/images/estrutura_escritorio.jpg" alt="Escritório – Alphaville Odontologia" class="estrutura-img" loading="lazy" />
+                <div class="estrutura-overlay"><p>Escritório</p></div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="estrutura-card">
+                <img src="../assets/images/estrutura_consultorio.jpg" alt="Consultório Odontológico – Alphaville Odontologia" class="estrutura-img" loading="lazy" />
+                <div class="estrutura-overlay"><p>Consultório Odontológico</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next" id="estrutura-next" aria-label="Próximo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="carousel-dots" id="estrutura-dots"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SEÇÃO 7 – REDES SOCIAIS
+  ====================================================== -->
+  <section id="redes-sociais" class="section-light">
+    <div class="container">
+      <!-- Redes Sociais -->
+      <div class="social-section" data-aos="fade-up">
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Siga-nos</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center;">Redes <span class="gold-text-italic">Sociais</span></h2>
+        <div class="social-grid">
+          <a href="https://instagram.com/dr.eduardomartinusso" id="social-instagram" class="social-card" target="_blank">
+            <div class="social-icon instagram-gradient">
+              <svg viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </div>
+            <div class="social-info">
+              <span class="social-handle">@dr.eduardomartinusso</span>
+              <span class="social-net">Instagram</span>
+            </div>
+          </a>
+          <a href="https://facebook.com/eduardomartinusso" id="social-facebook" class="social-card" target="_blank">
+            <div class="social-icon" style="background:#1877F2">
+              <svg viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <div class="social-info">
+              <span class="social-handle">@eduardomartinusso</span>
+              <span class="social-net">Facebook</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SEÇÃO – FAQ
+  ====================================================== -->
+  <section id="faq" class="section-light">
+    <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Dúvidas Frequentes</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Perguntas sobre <span class="gold-text-italic">Emergência 24h</span></h2>
+      <p class="section-subtitle" data-aos="fade-up">Respostas claras para as dúvidas mais comuns sobre o atendimento de emergência.</p>
+      <div class="faq-list" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-item">
+          <button class="faq-question">
+            Quais casos são atendidos na emergência?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Dor de dente intensa, dente quebrado, trauma dental, abscesso, sangramento gengival, restauração que caiu, entre outros. Qualquer urgência odontológica.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            O atendimento de emergência custa mais caro?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">O valor é justo e acessível. O mais importante é cuidar da sua saúde bucal o quanto antes. Oferecemos diversas formas de pagamento.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Preciso agendar para emergência?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Não! Basta ligar ou enviar mensagem pelo WhatsApp (11) 97820-1000. Atendemos prontamente, sem necessidade de agendamento prévio.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SEÇÃO 9 – CTA FINAL
+  ====================================================== -->
+  <section id="cta-final" class="lp-cta-final-section">
+    <div class="lp-cta-final-bg"></div>
+    <div class="container" style="position: relative; z-index: 2;">
+      <div class="lp-cta-final-content" data-aos="zoom-in">
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Atendimento 24h</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center; color: #fff;">Urgência odontológica <span class="gold-text-italic">a qualquer hora</span></h2>
+        <p class="lp-cta-final-sub">Ligue ou envie mensagem pelo WhatsApp. Atendemos 24 horas por dia, 7 dias por semana, incluindo feriados.</p>
+        <div class="lp-cta-final-buttons">
+          <a href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20odontol%C3%B3gico%20de%20emerg%C3%AAncia."
+             id="cta-lp-final-whatsapp"
+             class="btn-primary large" target="_blank">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"></path></svg>
+            Falar com a emergência
+          </a>
+          <a href="tel:+5511978201000" class="btn-phone-hero" style="font-size: 1.1rem; padding: 18px 38px;">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+            Ligar: (11) 97820-1000
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SEÇÃO 10 – CONTATO
+  ====================================================== -->
+  <section id="contato" class="section-contact">
+    <div class="contact-bg-overlay"></div>
+    <div class="container contact-container">
+      <div class="contact-items">
+        <div class="contact-item" data-aos="fade-up">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h3 class="contact-label">CONTATO</h3>
+          <p class="contact-value">WhatsApp: (11) 97820-1000</p>
+          <a href="https://wa.me/5511978201000" id="cta-lp-contact-whatsapp" class="contact-link" target="_blank">Enviar Mensagem →</a>
+        </div>
+        <div class="contact-divider-v"></div>
+        <div class="contact-item" data-aos="fade-up" data-delay="100">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3 class="contact-label">EMAIL</h3>
+          <p class="contact-value">contato@alphavilleodontologia.com.br</p>
+          <a href="mailto:contato@alphavilleodontologia.com.br" id="cta-lp-contact-email" class="contact-link">Enviar Email →</a>
+        </div>
+        <div class="contact-divider-v"></div>
+        <div class="contact-item" data-aos="fade-up" data-delay="200">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3 class="contact-label">ENDEREÇO</h3>
+          <p class="contact-value">Alameda Rio Negro, 967 – Sala 129<br />Edifício Alpha Premium, Alphaville</p>
+          <a href="https://maps.google.com/?q=Alphaville+Odontologia+24+horas+Al+Rio+Negro+967+Barueri" id="cta-lp-contact-maps" class="contact-link" target="_blank">Ver no Mapa →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       SEÇÃO 11 – LOCALIZAÇÃO (Mapa)
+  ====================================================== -->
+  <section id="localizacao" class="section-footer-map">
+    <div class="map-wrap">
+      <iframe
+        src="https://maps.google.com/maps?q=Alphaville+Odontologia+24+horas+Al+Rio+Negro+967+Barueri&t=&z=16&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="420"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        title="Localização Alphaville Odontologia – Clínico Geral Alphaville"
+      ></iframe>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       BOTÃO WHATSAPP FIXO
+  ====================================================== -->
+  <a href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20odontol%C3%B3gico%20de%20emerg%C3%AAncia."
+     id="whatsapp-float"
+     class="whatsapp-float"
+     target="_blank"
+     aria-label="WhatsApp – Emergência 24h">
+    <div class="wpp-pulse"></div>
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
+    <span class="wpp-tooltip">Emergência 24h</span>
+  </a>
+
+  <!-- ======================================================
+       STICKY CTA MOBILE
+  ====================================================== -->
+  <div class="lp-sticky-cta-mobile">
+    <a href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20odontol%C3%B3gico%20de%20emerg%C3%AAncia."
+       id="cta-lp-sticky-mobile" target="_blank">
+      <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
+      Falar com a emergência 24h
+    </a>
+  </div>
+
+  <!-- ======================================================
+       SCHEMA.ORG – FAQPage
+  ====================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quais casos são atendidos na emergência?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dor de dente intensa, dente quebrado, trauma dental, abscesso, sangramento gengival, restauração que caiu, entre outros. Qualquer urgência odontológica."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O atendimento de emergência custa mais caro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O valor é justo e acessível. O mais importante é cuidar da sua saúde bucal o quanto antes. Oferecemos diversas formas de pagamento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Preciso agendar para emergência?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não! Basta ligar ou enviar mensagem pelo WhatsApp (11) 97820-1000. Atendemos prontamente, sem necessidade de agendamento prévio."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script src="../components.js?v=9"></script>
   <script src="../pages.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const stickyCta = document.querySelector('.lp-sticky-cta-mobile');
+      if (stickyCta) {
+        const checkSticky = () => {
+          const hero = document.getElementById('hero-tratamento');
+          let triggerPoint = 500;
+          if (hero) {
+            triggerPoint = hero.offsetHeight * 0.8;
+          }
+          if (window.scrollY > triggerPoint) {
+            stickyCta.classList.add('show-sticky');
+            document.body.classList.add('has-sticky-cta');
+          } else {
+            stickyCta.classList.remove('show-sticky');
+            document.body.classList.remove('has-sticky-cta');
+          }
+        };
+        window.addEventListener('scroll', checkSticky, { passive: true });
+        checkSticky();
+      }
+    });
+  </script>
 </body>
 </html>

@@ -1,0 +1,104 @@
+/* ==========================================================
+   Páginas de tratamento – padrão visual da página de implantes
+   (títulos, seções claras, cartões creme, perguntas e contato).
+   Copiado dos estilos que estão dentro de implantes-dentarios.html,
+   para as outras páginas de tratamento ficarem iguais.
+   O topo (foto + "Qual é o seu caso?") está em tratamento-hero.css.
+   ========================================================== */
+
+/* ---------- Títulos das seções ---------- */
+.reviews-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.reviews-eyebrow .line {
+  height: 1px;
+  width: 30px;
+  background-color: #C09A6B;
+}
+.reviews-eyebrow .text {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #C09A6B;
+  text-transform: uppercase;
+}
+.reviews-eyebrow.is-left {
+  justify-content: flex-start;
+}
+.reviews-title-new {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 300;
+  color: #1a2332;
+  margin-bottom: 32px;
+  line-height: 1.2;
+}
+.reviews-title-new .gold-text-italic,
+.gold-text-italic {
+  color: #C09A6B;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 3.2rem;
+}
+/* "Quem somos": título à esquerda no computador, centralizado no celular */
+.reviews-title-new.is-left {
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .reviews-eyebrow.is-left {
+    justify-content: center;
+  }
+  .reviews-title-new.is-left {
+    text-align: center;
+  }
+  .reviews-title-new {
+    font-size: 2.2rem;
+  }
+  .reviews-title-new .gold-text-italic,
+  .gold-text-italic {
+    font-size: 2.5rem;
+  }
+}
+
+/* ---------- Cartões creme (passos, benefícios e perguntas) ---------- */
+.step-card,
+.lp-benefit-card,
+.faq-item {
+  background: linear-gradient(145deg, #FDF6ED 0%, #F8EFE2 100%) !important;
+  border: 1px solid rgba(229, 174, 108, 0.2) !important;
+  box-shadow: 0 12px 32px rgba(229, 174, 108, 0.1) !important;
+}
+
+/* "Quem somos": os itens ganham o mesmo creme dos outros cartões */
+#quem-somos .feature-item {
+  background: linear-gradient(145deg, #FDF6ED 0%, #F8EFE2 100%);
+  border: 1px solid rgba(229, 174, 108, 0.2);
+  box-shadow: 0 12px 32px rgba(229, 174, 108, 0.1);
+}
+
+/* Grade de benefícios com 4 itens (emergência): os 4 lado a lado no
+   computador, em vez de 3 + 1 sozinho */
+@media (min-width: 901px) {
+  .lp-benefits-grid.is-four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Perguntas: cores para fundo claro (o molde original era escuro) */
+.faq-question { color: #1a2332 !important; }
+.faq-answer p { color: #5A6475 !important; }
+.faq-icon line,
+.faq-icon polyline { stroke: #C09A6B !important; }
+
+/* Cartões de contato: peso mais leve, como o resto da página */
+#contato .contact-label {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+}

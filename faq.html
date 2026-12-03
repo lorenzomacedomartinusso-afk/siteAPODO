@@ -13,6 +13,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="pages.css" />
+  <link rel="stylesheet" href="navbar.css?v=9" />
+  <link rel="stylesheet" href="tratamento.css?v=3" />
+  <link rel="stylesheet" href="paginas.css?v=6" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,152 +35,262 @@
 </head>
 <body>
 
-  <section class="page-hero">
+  <!-- ======================================================
+       TOPO – FAQ: central de dúvidas com busca.
+       Estilos em paginas.css (seção FAQ)
+  ====================================================== -->
+  <section id="faq-topo" class="pg-hero faq-hero">
     <div class="container">
-      <div class="breadcrumbs">
-        <a href="/home" class="breadcrumb-link">Home</a>
-        <span class="breadcrumb-sep">›</span>
-        <span class="breadcrumb-current">Perguntas Frequentes</span>
-      </div>
-      <h1 class="page-hero-title">Perguntas <span class="gold-text">Frequentes</span></h1>
-      <p class="page-hero-subtitle">Tire suas dúvidas sobre nossos tratamentos, atendimento e como agendar sua consulta.</p>
-    </div>
-  </section>
-
-  <section class="page-section-light">
-    <div class="container">
-      <div class="faq-list">
-
-        <h2 class="faq-category-title">Atendimento e Agendamento</h2>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            O atendimento é realmente 24 horas?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Sim! Atendemos 24 horas por dia, 7 dias por semana, incluindo feriados, finais de semana e madrugadas. O Dr. Eduardo Martinusso é pioneiro no atendimento de urgência odontológica em Alphaville. Basta entrar em contato pelo WhatsApp <strong>(11) 97820-1000</strong> para atendimento imediato.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Como faço para agendar uma consulta?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">O agendamento é simples e rápido! Você pode entrar em contato pelo <strong>WhatsApp (11) 97820-1000</strong> ou pelo email <strong>contato@alphavilleodontologia.com.br</strong>. Nossa equipe retorna em poucos minutos para confirmar o melhor horário para você.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Preciso levar algo na primeira consulta?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Recomendamos trazer um documento de identificação. Se você tiver radiografias dentárias recentes ou exames anteriores, traga-os também – isso ajuda na avaliação. No caso de emergência, venha como estiver, o mais importante é cuidar de você o quanto antes.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Qual o tempo de espera para atendimento de emergência?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Em casos de emergência, priorizamos o atendimento imediato. Geralmente conseguimos atender em até 30 minutos após o contato. Basta ligar ou enviar mensagem pelo WhatsApp que respondemos rapidamente.</div></div>
-        </div>
-
-        <h2 class="faq-category-title">Tratamentos</h2>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Quais tratamentos são oferecidos na clínica?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Oferecemos uma gama completa de serviços: <strong>Emergência 24h</strong>, <strong>Clínico Geral</strong> (restaurações, limpezas, extrações), <strong>Odontologia Estética</strong> (lentes de contato, facetas), <strong>Implantes Dentários</strong>, <strong>Tratamento de Canal</strong>, <strong>Clareamento Dental</strong>, <strong>Ortodontia</strong> e <strong>Prótese Dentária</strong>. <a href="tratamentos.html" style="color:#F9BD7B;font-weight:600;">Conheça todos os tratamentos →’</a></div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            O clareamento dental dói?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">O clareamento dental moderno é um procedimento confortável e seguro. Alguns pacientes podem sentir uma leve sensibilidade temporária, que desaparece em 24-48 horas. Utilizamos técnicas e produtos que minimizam qualquer desconforto.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Quanto tempo dura um implante dentário?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Um implante dentário bem cuidado pode durar <strong>a vida inteira</strong>. A taxa de sucesso dos implantes é superior a 95%. A chave para a longevidade é manter uma boa higiene oral e realizar consultas de manutenção regulares.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            O tratamento de canal é doloroso?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Com as técnicas modernas de anestesia e endodontia, o tratamento de canal é realizado de forma <strong>praticamente indolor</strong>. Muitos pacientes relatam que é semelhante a fazer uma restauração simples. O objetivo do tratamento é justamente eliminar a dor que você está sentindo.</div></div>
-        </div>
-
-        <h2 class="faq-category-title">Pagamentos e Valores</h2>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            A clínica aceita convênio?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Atendemos particular com condições especiais de pagamento. Trabalhamos com diversas formas de pagamento para facilitar seu tratamento. Entre em contato para saber mais sobre as opções disponíveis.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Quais formas de pagamento são aceitas?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Aceitamos diversas formas de pagamento: dinheiro, PIX, cartões de débito e crédito (com parcelamento), e transferência bancária. Para tratamentos mais extensos, oferecemos condições especiais de parcelamento.</div></div>
-        </div>
-
-        <h2 class="faq-category-title">Estrutura e Localização</h2>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            Qual o endereço da clínica?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Estamos localizados na <strong>Alameda Rio Negro, 967 – Sala 129, Edifício Alpha Premium, Alphaville, Barueri – SP</strong>. O prédio possui estacionamento e é de fácil acesso pela Castelo Branco e Rodoanel. <a href="contato.html" style="color:#F9BD7B;font-weight:600;">Ver no mapa →’</a></div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            A clínica possui estacionamento?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Sim! O Edifício Alpha Premium possui estacionamento disponível para os pacientes. O acesso é fácil e conveniente, com vagas cobertas para seu conforto.</div></div>
-        </div>
-
-        <div class="faq-item" data-aos="fade-up">
-          <button class="faq-question">
-            A estrutura da clínica é moderna?
-            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-          </button>
-          <div class="faq-answer"><div class="faq-answer-inner">Sim! Nossa clínica conta com equipamentos de última geração, ambiente climatizado, recepção confortável com cantinho do café, e consultórios projetados para proporcionar máximo conforto e segurança durante todos os procedimentos.</div></div>
-        </div>
-
+      <p class="pg-kicker is-center">Central de dúvidas</p>
+      <h1 class="pg-title">Como podemos <em>ajudar</em>?</h1>
+      <p class="pg-lead">Respostas rápidas sobre atendimento, tratamentos, pagamentos e localização da clínica.</p>
+      <form class="faq-busca" role="search" id="faq-busca">
+        <label class="pg-sr" for="faq-campo">Buscar uma dúvida</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        <input id="faq-campo" type="search" placeholder="Busque por implante, convênio, 24 horas…" autocomplete="off" enterkeyhint="search" />
+        <button type="button" class="faq-limpar" id="faq-limpar" aria-label="Limpar busca" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </form>
+      <div class="faq-populares">
+        <span>Mais procuradas:</span>
+        <button type="button" data-abrir="faq-o-atendimento-e-realmente-24-horas">Atende 24 horas?</button>
+        <button type="button" data-abrir="faq-a-clinica-aceita-convenio">Aceita convênio?</button>
+        <button type="button" data-abrir="faq-quanto-tempo-dura-um-implante-dentario">Quanto dura um implante?</button>
+        <button type="button" data-abrir="faq-a-clinica-possui-estacionamento">Tem estacionamento?</button>
       </div>
     </div>
   </section>
+  <script>
+    (function () {
+      var topo = document.getElementById('faq-topo');
+      if (!topo || !('IntersectionObserver' in window)) return;
+      new IntersectionObserver(function (e) {
+        document.body.classList.toggle('pg-hero-visible', e[0].isIntersecting);
+      }, { threshold: 0.35 }).observe(topo);
+    })();
+  </script>
 
-  <section class="cta-section">
-    <div class="container" data-aos="fade-up">
-      <h2 class="cta-title">Ainda tem <span class="gold-text">dúvidas?</span></h2>
-      <p class="cta-subtitle">Fale diretamente com nossa equipe. Estamos prontos para ajudar!</p>
-      <a href="https://wa.me/5511978201000?text=Olá%2C%20tenho%20uma%20dúvida" target="_blank" class="btn-primary large">
-        <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
-        Falar no WhatsApp
-      </a>
+  <!-- Perguntas, por assunto -->
+  <section id="duvidas" class="faq-corpo">
+    <div class="container faq-layout">
+      <aside class="faq-nav" aria-label="Assuntos">
+        <p class="faq-nav-titulo">Assuntos</p>
+        <ul id="faq-nav-lista">
+          <li><a class="faq-nav-link is-active" href="#atendimento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Atendimento e agendamento<span>4</span></a></li>
+          <li><a class="faq-nav-link" href="#tratamentos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>Tratamentos<span>4</span></a></li>
+          <li><a class="faq-nav-link" href="#pagamentos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>Pagamentos e valores<span>2</span></a></li>
+          <li><a class="faq-nav-link" href="#estrutura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Estrutura e localização<span>3</span></a></li>
+        </ul>
+        <div class="faq-nav-ajuda">
+          <strong>Não encontrou?</strong>
+          Pergunte direto para a nossa equipe, a qualquer hora.
+          <a class="pg-btn pg-btn--gold" id="cta-faq-lateral" href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>Perguntar no WhatsApp</a>
+        </div>
+      </aside>
+      <div class="faq-conteudo">
+        <p class="faq-resultado" id="faq-resultado" aria-live="polite" hidden></p>
+        <section class="faq-grupo" id="atendimento" aria-labelledby="faq-t-atendimento">
+          <div class="faq-grupo-topo"><span class="faq-grupo-num">01</span><h2 id="faq-t-atendimento">Atendimento e agendamento</h2></div>
+          <div class="faq-lista">
+            <details class="faq-q" id="faq-o-atendimento-e-realmente-24-horas">
+              <summary><span class="faq-q-txt">O atendimento é realmente 24 horas?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Sim! Atendemos 24 horas por dia, 7 dias por semana, incluindo feriados, finais de semana e madrugadas. O Dr. Eduardo Martinusso é pioneiro no atendimento de urgência odontológica em Alphaville. Basta entrar em contato pelo WhatsApp <strong>(11) 97820-1000</strong> para atendimento imediato.</div>
+            </details>
+            <details class="faq-q" id="faq-como-faco-para-agendar-uma-consulta">
+              <summary><span class="faq-q-txt">Como faço para agendar uma consulta?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">O agendamento é simples e rápido! Você pode entrar em contato pelo <strong>WhatsApp (11) 97820-1000</strong> ou pelo email <strong>contato@alphavilleodontologia.com.br</strong>. Nossa equipe retorna em poucos minutos para confirmar o melhor horário para você.</div>
+            </details>
+            <details class="faq-q" id="faq-preciso-levar-algo-na-primeira-consulta">
+              <summary><span class="faq-q-txt">Preciso levar algo na primeira consulta?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Recomendamos trazer um documento de identificação. Se você tiver radiografias dentárias recentes ou exames anteriores, traga-os também – isso ajuda na avaliação. No caso de emergência, venha como estiver, o mais importante é cuidar de você o quanto antes.</div>
+            </details>
+            <details class="faq-q" id="faq-qual-o-tempo-de-espera-para">
+              <summary><span class="faq-q-txt">Qual o tempo de espera para atendimento de emergência?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Em casos de emergência, priorizamos o atendimento imediato. Geralmente conseguimos atender em até 30 minutos após o contato. Basta ligar ou enviar mensagem pelo WhatsApp que respondemos rapidamente.</div>
+            </details>
+          </div>
+        </section>
+        <section class="faq-grupo" id="tratamentos" aria-labelledby="faq-t-tratamentos">
+          <div class="faq-grupo-topo"><span class="faq-grupo-num">02</span><h2 id="faq-t-tratamentos">Tratamentos</h2></div>
+          <div class="faq-lista">
+            <details class="faq-q" id="faq-quais-tratamentos-sao-oferecidos-na-clinica">
+              <summary><span class="faq-q-txt">Quais tratamentos são oferecidos na clínica?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Oferecemos uma gama completa de serviços: <strong>Emergência 24h</strong>, <strong>Clínico Geral</strong> (restaurações, limpezas, extrações), <strong>Odontologia Estética</strong> (lentes de contato, facetas), <strong>Implantes Dentários</strong>, <strong>Tratamento de Canal</strong>, <strong>Clareamento Dental</strong>, <strong>Ortodontia</strong> e <strong>Prótese Dentária</strong>. <a href="tratamentos.html" style="color:#F9BD7B;font-weight:600;">Conheça todos os tratamentos →’</a></div>
+            </details>
+            <details class="faq-q" id="faq-o-clareamento-dental-doi">
+              <summary><span class="faq-q-txt">O clareamento dental dói?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">O clareamento dental moderno é um procedimento confortável e seguro. Alguns pacientes podem sentir uma leve sensibilidade temporária, que desaparece em 24-48 horas. Utilizamos técnicas e produtos que minimizam qualquer desconforto.</div>
+            </details>
+            <details class="faq-q" id="faq-quanto-tempo-dura-um-implante-dentario">
+              <summary><span class="faq-q-txt">Quanto tempo dura um implante dentário?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Um implante dentário bem cuidado pode durar <strong>a vida inteira</strong>. A taxa de sucesso dos implantes é superior a 95%. A chave para a longevidade é manter uma boa higiene oral e realizar consultas de manutenção regulares.</div>
+            </details>
+            <details class="faq-q" id="faq-o-tratamento-de-canal-e-doloroso">
+              <summary><span class="faq-q-txt">O tratamento de canal é doloroso?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Com as técnicas modernas de anestesia e endodontia, o tratamento de canal é realizado de forma <strong>praticamente indolor</strong>. Muitos pacientes relatam que é semelhante a fazer uma restauração simples. O objetivo do tratamento é justamente eliminar a dor que você está sentindo.</div>
+            </details>
+          </div>
+        </section>
+        <section class="faq-grupo" id="pagamentos" aria-labelledby="faq-t-pagamentos">
+          <div class="faq-grupo-topo"><span class="faq-grupo-num">03</span><h2 id="faq-t-pagamentos">Pagamentos e valores</h2></div>
+          <div class="faq-lista">
+            <details class="faq-q" id="faq-a-clinica-aceita-convenio">
+              <summary><span class="faq-q-txt">A clínica aceita convênio?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Atendemos particular com condições especiais de pagamento. Trabalhamos com diversas formas de pagamento para facilitar seu tratamento. Entre em contato para saber mais sobre as opções disponíveis.</div>
+            </details>
+            <details class="faq-q" id="faq-quais-formas-de-pagamento-sao-aceitas">
+              <summary><span class="faq-q-txt">Quais formas de pagamento são aceitas?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Aceitamos diversas formas de pagamento: dinheiro, PIX, cartões de débito e crédito (com parcelamento), e transferência bancária. Para tratamentos mais extensos, oferecemos condições especiais de parcelamento.</div>
+            </details>
+          </div>
+        </section>
+        <section class="faq-grupo" id="estrutura" aria-labelledby="faq-t-estrutura">
+          <div class="faq-grupo-topo"><span class="faq-grupo-num">04</span><h2 id="faq-t-estrutura">Estrutura e localização</h2></div>
+          <div class="faq-lista">
+            <details class="faq-q" id="faq-qual-o-endereco-da-clinica">
+              <summary><span class="faq-q-txt">Qual o endereço da clínica?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Estamos localizados na <strong>Alameda Rio Negro, 967 – Sala 129, Edifício Alpha Premium, Alphaville, Barueri – SP</strong>. O prédio possui estacionamento e é de fácil acesso pela Castelo Branco e Rodoanel. <a href="contato.html" style="color:#F9BD7B;font-weight:600;">Ver no mapa →’</a></div>
+            </details>
+            <details class="faq-q" id="faq-a-clinica-possui-estacionamento">
+              <summary><span class="faq-q-txt">A clínica possui estacionamento?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Sim! O Edifício Alpha Premium possui estacionamento disponível para os pacientes. O acesso é fácil e conveniente, com vagas cobertas para seu conforto.</div>
+            </details>
+            <details class="faq-q" id="faq-a-estrutura-da-clinica-e-moderna">
+              <summary><span class="faq-q-txt">A estrutura da clínica é moderna?</span><span class="faq-mais" aria-hidden="true"></span></summary>
+              <div class="faq-r">Sim! Nossa clínica conta com equipamentos de última geração, ambiente climatizado, recepção confortável com cantinho do café, e consultórios projetados para proporcionar máximo conforto e segurança durante todos os procedimentos.</div>
+            </details>
+          </div>
+        </section>
+        <div class="faq-vazio" id="faq-vazio" hidden>
+          <strong>Nenhuma pergunta encontrada</strong>
+          Envie sua dúvida para a nossa equipe e respondemos pelo WhatsApp.<br />
+          <a class="pg-btn pg-btn--gold" id="faq-vazio-wa" href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>Perguntar no WhatsApp</a>
+        </div>
+      </div>
     </div>
   </section>
+
+  <!-- Fim: canais de atendimento -->
+  <section class="faq-fim">
+    <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Fale com a Gente</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up">Ainda tem <span class="gold-text-italic">dúvidas?</span></h2>
+      <p class="faq-fim-sub" data-aos="fade-up">Fale diretamente com a nossa equipe. Atendemos 24 horas, todos os dias.</p>
+      <div class="faq-canais" data-aos="fade-up">
+        <a class="faq-canal is-gold" id="cta-faq-whatsapp" href="https://wa.me/5511978201000?text=Olá%2C%20tenho%20uma%20dúvida" target="_blank" rel="noopener"><span class="faq-canal-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg></span><strong>WhatsApp</strong><span>Resposta em poucos minutos</span></a>
+        <a class="faq-canal" id="cta-faq-ligar" href="tel:+5511978201000"><span class="faq-canal-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg></span><strong>Telefone</strong><span>(11) 97820-1000</span></a>
+        <a class="faq-canal" id="cta-faq-email" href="mailto:contato@alphavilleodontologia.com.br"><span class="faq-canal-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></span><strong>E-mail</strong><span>contato@alphavilleodontologia.com.br</span></a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var campo = document.getElementById('faq-campo');
+      var limpar = document.getElementById('faq-limpar');
+      var resultado = document.getElementById('faq-resultado');
+      var vazio = document.getElementById('faq-vazio');
+      var vazioWa = document.getElementById('faq-vazio-wa');
+      var itens = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+      var grupos = Array.prototype.slice.call(document.querySelectorAll('.faq-grupo'));
+      if (!campo || !itens.length) return;
+      var waBase = 'https://wa.me/5511978201000?text=';
+      function norm(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+      function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+      itens.forEach(function (d) {
+        d._q = d.querySelector('.faq-q-txt');
+        d._orig = d._q.textContent;
+        d._txt = norm(d.textContent);
+      });
+      // destaca os trechos encontrados no texto da pergunta
+      function marca(orig, partes) {
+        var n = orig.split('').map(norm).join('');
+        if (n.length !== orig.length) return esc(orig);
+        var faixas = [];
+        partes.forEach(function (p) {
+          var i = n.indexOf(p);
+          while (i >= 0) { faixas.push([i, i + p.length]); i = n.indexOf(p, i + p.length); }
+        });
+        if (!faixas.length) return esc(orig);
+        faixas.sort(function (a, b) { return a[0] - b[0]; });
+        var html = '', pos = 0;
+        faixas.forEach(function (f) {
+          if (f[0] < pos) { if (f[1] > pos) { html += '<mark>' + esc(orig.slice(pos, f[1])) + '</mark>'; pos = f[1]; } return; }
+          html += esc(orig.slice(pos, f[0])) + '<mark>' + esc(orig.slice(f[0], f[1])) + '</mark>';
+          pos = f[1];
+        });
+        return html + esc(orig.slice(pos));
+      }
+      function buscar() {
+        var termo = campo.value.trim();
+        var partes = norm(termo).split(/\s+/).filter(function (p) { return p.length > 1; });
+        limpar.hidden = !termo;
+        var achados = [];
+        itens.forEach(function (d) {
+          var ok = !partes.length || partes.every(function (p) { return d._txt.indexOf(p) >= 0; });
+          d.hidden = !ok;
+          d._q.innerHTML = ok && partes.length ? marca(d._orig, partes) : esc(d._orig);
+          if (d._auto) { d.open = false; d._auto = false; }
+          if (ok) achados.push(d);
+        });
+        if (partes.length && achados.length && achados.length <= 3) {
+          achados.forEach(function (d) { if (!d.open) { d.open = true; d._auto = true; } });
+        }
+        grupos.forEach(function (g) { g.hidden = !g.querySelector('.faq-q:not([hidden])'); });
+        if (!partes.length) { resultado.hidden = true; vazio.hidden = true; return; }
+        vazio.hidden = achados.length > 0;
+        resultado.hidden = achados.length === 0;
+        resultado.innerHTML = '<strong>' + achados.length + '</strong> ' + (achados.length === 1 ? 'pergunta encontrada' : 'perguntas encontradas') + ' para “' + esc(termo) + '”';
+        vazioWa.href = waBase + encodeURIComponent('Olá! Tenho uma dúvida: ' + termo);
+      }
+      campo.addEventListener('input', buscar);
+      document.getElementById('faq-busca').addEventListener('submit', function (e) {
+        e.preventDefault();
+        campo.blur();
+        var alvo = document.getElementById('duvidas');
+        window.scrollTo({ top: alvo.getBoundingClientRect().top + window.scrollY - 20, behavior: 'smooth' });
+      });
+      limpar.addEventListener('click', function () { campo.value = ''; buscar(); campo.focus(); });
+
+      // "Mais procuradas": abre a pergunta e desce até ela
+      Array.prototype.forEach.call(document.querySelectorAll('[data-abrir]'), function (b) {
+        b.addEventListener('click', function () {
+          if (campo.value) { campo.value = ''; buscar(); }
+          var d = document.getElementById(b.getAttribute('data-abrir'));
+          if (!d) return;
+          d.open = true;
+          window.scrollTo({ top: d.getBoundingClientRect().top + window.scrollY - 110, behavior: 'smooth' });
+          d.querySelector('summary').focus({ preventScroll: true });
+        });
+      });
+
+      // assunto ativo no menu lateral (ou nos botões, no celular)
+      var links = Array.prototype.slice.call(document.querySelectorAll('.faq-nav-link'));
+      var listaNav = document.getElementById('faq-nav-lista');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entradas) {
+          entradas.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            links.forEach(function (a) {
+              var ativo = a.getAttribute('href') === '#' + en.target.id;
+              a.classList.toggle('is-active', ativo);
+              if (ativo && listaNav.scrollWidth > listaNav.clientWidth) {
+                listaNav.scrollTo({ left: a.offsetLeft - 20, behavior: 'smooth' });
+              }
+            });
+          });
+        }, { rootMargin: '-120px 0px -60% 0px' });
+        grupos.forEach(function (g) { io.observe(g); });
+      }
+    })();
+  </script>
 
   <a href="https://wa.me/5511978201000" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><div class="wpp-pulse"></div><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg></a>
 
-  <script src="components.js"></script>
+  <script src="components.js?v=9"></script>
   <script src="pages.js"></script>
 </body>
 </html>

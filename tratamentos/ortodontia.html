@@ -23,6 +23,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../style.css?v=2" />
   <link rel="stylesheet" href="../pages.css?v=2" />
+  <link rel="stylesheet" href="../navbar.css?v=9" />
+  <link rel="stylesheet" href="../tratamento.css?v=3" />
+  <link rel="stylesheet" href="../tratamento-hero.css?v=8" />
   <style>
     #resultados, #quem-somos { 
       border: none !important; 
@@ -43,173 +46,87 @@
       height: 0 !important;
       margin: 40px 0 !important;
     }
-    #hero-mobile { display: none; }
-    @media (max-width: 768px) {
-      #lp-hero { display: none !important; }
-      #hero-mobile { display: flex !important; }
-      #hero-mobile .hero-stats-new {
-        margin-top: 14px;
-      }
-    }
-    .hero-img-desktop {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: right 20%;
-      opacity: 1;
-    }
-    @media (min-width: 1600px) {
-      .hero-img-desktop {
-        object-position: right 40%;
-        transform: scale(1.1) translateY(-2%);
-      }
-      #lp-hero {
-        height: auto !important;
-        min-height: auto !important;
-        padding-top: 100px !important;
-        padding-bottom: 40px !important;
-      }
-      #lp-hero .container {
-        height: auto !important;
-        padding-bottom: 0 !important;
-      }
-      .hero-content-wrapper {
-        max-width: 700px !important;
-        transform: translate(-100px, -90px);
-      }
-      .hero-content-wrapper > img {
-        width: 360px !important;
-      }
-      .hero-content-wrapper h1 {
-        font-size: 4.2rem !important;
-      }
-      .hero-content-wrapper p {
-        font-size: 1.25rem !important;
-        max-width: 550px !important;
-      }
-      .hero-content-wrapper a[target="_blank"] {
-        font-size: 1.1rem !important;
-        padding: 20px 40px !important;
-      }
-      .hero-content-wrapper a[href="#como-funciona"] {
-        font-size: 1rem !important;
-      }
-      #lp-hero .custom-shape-divider-bottom {
-        display: none !important;
-      }
-    }
   </style>
 </head>
 <body>
 
   <!-- ======================================================
-       SEÇÃO 1 – HERO (Landing Page Clínico Geral - MOBILE)
+       SEÇÃO 1 – TOPO (Ortodontia) – foto da recepção + "Qual é o seu caso?"
+       Mesmo topo da página de implantes. Estilos em ../tratamento-hero.css
   ====================================================== -->
-  <section id="hero-mobile" class="hero-section">
-    <div class="doctor-photo-wrap">
-      <div class="doctor-bg-effect">
-        <div class="bg-orb main-orb"></div>
-        <div class="bg-orb accent-orb"></div>
-        <div class="bg-ring ring-1"></div>
-        <div class="bg-ring ring-2"></div>
-        <div class="bg-particles"></div>
-      </div>
-      <img src="../assets/images/doctor_main_mobile.png" alt="Dr. Eduardo Martinusso – Dentista Alphaville" class="doctor-photo" />
+  <section id="hero-tratamento" class="hi">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="hi-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></symbol>
+    </svg>
+
+    <div class="hi-photo">
+      <img src="../assets/images/estrutura_recepcao.jpg" alt="Recepção da Alphaville Odontologia, com poltronas azuis e luminária dourada" width="768" height="1024" fetchpriority="high" />
+      <span class="hi-caption">Nossa recepção, na Al. Rio Negro, 967</span>
     </div>
 
-    <div class="hero-inner">
-      <div class="hero-left">
-        <div class="logo-wrap">
-          <img src="../assets/images/logo.png" alt="Alphaville Odontologia" class="logo-img" />
-        </div>
+    <div class="hi-wrap">
+      <a href="/" class="hi-logo" data-hero-logo>
+        <img src="../assets/images/logo.png" alt="Alphaville Odontologia – Dr. Eduardo Martinusso" width="1000" height="1000" />
+      </a>
 
-        <h1 class="hero-headline-new">
-          <span class="orange-text">Ortodontia<br />em Alphaville.</span><br /><span class="white-text-sub">Dentes alinhados com conforto e mais de 29 anos de experiência</span>
-        </h1>
-
-        <div class="hero-actions-wrap">
-          <div class="hero-ctas-new">
-            <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20uma%20avaliação%20ortodôntica"
-               id="cta-hero-whatsapp"
-               class="btn-whatsapp-hero" target="_blank">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"></path>
-              </svg>
-              Agende sua consulta
-            </a>
-          </div>
-  
-          <div class="hero-stats-new">
-            <div class="stat-item">
-              <span class="stat-number">29+</span>
-              <span class="stat-label">Anos de experiência</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number">10.000+</span>
-              <span class="stat-label">Pacientes atendidos</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-number">24h</span>
-              <span class="stat-label">Todos os dias</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <div class="hero-right"></div>
-    </div>
-
-    <div class="custom-shape-divider-bottom">
-      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
-          <path fill="#FFFFFF" d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z" class="shape-fill"></path>
-      </svg>
-    </div>
-  </section>
-
-  <!-- ======================================================
-       SEÇÃO 1 – HERO (Landing Page Clínico Geral - DESKTOP)
-  ====================================================== -->
-  <section id="lp-hero" style="position: relative; width: 100%; height: 100vh; min-height: 600px; background-color: #020B1C; overflow: hidden;">
-
-    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; overflow: hidden;">
-      <picture>
-        <source media="(min-width: 1600px)" srcset="../assets/images/hero%20implantes%2022%2B.png">
-        <img src="../assets/images/hero_bg_doctor.png" alt="Dr. Eduardo Martinusso" class="hero-img-desktop" />
-      </picture>
-    </div>
-
-    <div class="container" style="position: relative; z-index: 5; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-bottom: 80px;">
-      
-      <div class="hero-content-wrapper" style="max-width: 600px;">
-        <img src="../assets/images/logo.png" alt="Alphaville Odontologia - Dr. Eduardo Martinusso" style="width: 300px; max-width: 100%; margin-bottom: 30px; position: relative; top: 40px;" />
-
-        <h1 style="color: #ffffff; font-family: 'Outfit', sans-serif; font-size: 3.5rem; font-weight: 800; line-height: 1.05; margin: 0 0 15px 0; letter-spacing: -1px;">
-          Ortodontia<br>em Alphaville
-        </h1>
-
-        <p style="color: #9BA3B5; font-family: 'Outfit', sans-serif; font-size: 1.05rem; font-weight: 400; line-height: 1.6; margin: 0 0 30px 0; max-width: 450px;">
-          Dentes alinhados com conforto e tecnologia. Aparelhos<br>modernos, planejamento digital e mais de 29 anos de<br>experiência em Alphaville.
-        </p>
-
-        <div style="display: flex; align-items: center; gap: 30px; flex-wrap: wrap;">
-          <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20uma%20avaliação%20ortodôntica" target="_blank" style="display: inline-block; background-color: #E5AE6C; color: #020B1C; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.95rem; padding: 16px 32px; border-radius: 8px; text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px; transition: transform 0.3s ease;">
-            AGENDE SUA AVALIAÇÃO
-          </a>
-          <a href="#como-funciona" style="display: inline-block; color: #9BA3B5; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.85rem; text-decoration: none; text-transform: uppercase; letter-spacing: 2px; transition: color 0.3s ease;">
-            SAIBA MAIS &gt;
+      <div class="hi-content">
+        <div class="hi-meta">
+          <a href="#avaliacoes" class="hi-rating"><span class="hi-stars" aria-hidden="true">★★★★★</span>5,0 no Google</a>
+          <a href="tel:+5511978201000" class="hi-call" id="cta-hero-ligar" aria-label="Ligar para (11) 97820-1000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>
+            <span class="hi-call-short">Ligar</span><span class="hi-call-long">(11) 97820-1000</span>
           </a>
         </div>
+
+        <h1 class="hi-title">Ortodontia em Alphaville</h1>
+        <p class="hi-lead">Alinhadores transparentes e aparelhos estéticos com planejamento digital, numa clínica aberta 24 horas.</p>
+
+        <div class="hi-cases">
+          <p class="hi-q" id="hi-q">Qual é o seu caso?</p>
+          <p class="hi-help">Abre o WhatsApp com a mensagem pronta.</p>
+          <ul class="hi-list" aria-labelledby="hi-q">
+            <li>
+              <a class="hi-case" id="cta-hero-caso-alinhadores" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Tenho%20interesse%20em%20alinhadores%20transparentes%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20ortod%C3%B4ntica.">
+                <span>Quero alinhadores transparentes</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="hi-case" id="cta-hero-caso-tortos" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Meus%20dentes%20est%C3%A3o%20tortos%20ou%20separados%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20ortod%C3%B4ntica.">
+                <span>Meus dentes estão tortos ou separados</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="hi-case" id="cta-hero-caso-adulto" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Sou%20adulto%2C%20quero%20alinhar%20os%20dentes%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20ortod%C3%B4ntica.">
+                <span>Sou adulto e quero alinhar os dentes</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="hi-case" id="cta-hero-caso-outro" target="_blank" rel="noopener"
+                 href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20ortod%C3%B4ntica.">
+                <span>Outra situação</span>
+                <span class="hi-case-icon" aria-hidden="true"><svg><use href="#hi-wa" /></svg></span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
-
-    <div class="custom-shape-divider-bottom">
-      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
-        <path fill="#f8f9fa" d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z" class="shape-fill"></path>
-      </svg>
-    </div>
   </section>
+  <script>
+    (function () {
+      var hero = document.getElementById('hero-tratamento');
+      if (!hero || !('IntersectionObserver' in window)) return;
+      new IntersectionObserver(function (entries) {
+        document.body.classList.toggle('hi-hero-visible', entries[0].isIntersecting);
+      }, { threshold: 0.35 }).observe(hero);
+    })();
+  </script>
 
 
 
@@ -219,8 +136,12 @@
   <section id="resultados" class="section-light">
     <div class="container">
       <div class="patients-section" data-aos="fade-up">
-        <div class="section-label center">Resultados Reais</div>
-        <h2 class="section-title center">Sorrisos Alinhados que <span class="gold-text">Falam por Si</span></h2>
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Resultados Reais</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center;">Sorrisos Alinhados que <span class="gold-text-italic">Falam por Si</span></h2>
         <p class="section-subtitle">Cada sorriso alinhado é uma história de transformação. Conheça pacientes que corrigiram o sorriso com tratamentos ortodônticos modernos.</p>
 
         <div class="carousel-wrapper">
@@ -274,8 +195,12 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-text" data-aos="fade-right">
-          <div class="section-label center">Quem Somos</div>
-          <h2 class="section-title">Referência em <span class="gold-text">Ortodontia</span> em Alphaville</h2>
+          <div class="reviews-eyebrow is-left">
+            <span class="line"></span>
+            <span class="text">Quem Somos</span>
+            <span class="line"></span>
+          </div>
+          <h2 class="reviews-title-new is-left">Referência em <span class="gold-text-italic">Ortodontia</span> em Alphaville</h2>
           <div class="about-features">
             <div class="feature-item">
               <div class="feature-icon">
@@ -317,9 +242,12 @@
 
       <!-- Redes Sociais -->
       <div class="social-section" data-aos="fade-up">
-        <div class="section-divider"></div>
-        <div class="section-label center">Siga-nos</div>
-        <h2 class="section-title center">Redes Sociais</h2>
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Siga-nos</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center;">Redes <span class="gold-text-italic">Sociais</span></h2>
         <div class="social-grid">
           <a href="https://instagram.com/dr.eduardomartinusso" id="lp-social-instagram" class="social-card" target="_blank">
             <div class="social-icon instagram-gradient">
@@ -348,10 +276,14 @@
   <!-- ======================================================
        SEÇÃO 4 – COMO FUNCIONA A CONSULTA CLÍNICA
   ====================================================== -->
-  <section id="como-funciona" class="section-dark">
+  <section id="como-funciona" class="section-light">
     <div class="container">
-      <div class="section-label center" data-aos="fade-up">Passo a Passo</div>
-      <h2 class="section-title center" data-aos="fade-up">Como Funciona o <span class="gold-text">Tratamento Ortodôntico</span>?</h2>
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Passo a Passo</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Como Funciona o <span class="gold-text-italic">Tratamento Ortodôntico</span>?</h2>
       <p class="section-subtitle" data-aos="fade-up">Conheça cada etapa do tratamento, do planejamento ao sorriso perfeitamente alinhado.</p>
 
       <div class="steps-grid" data-aos="fade-up" style="max-width: 900px; margin: 0 auto;">
@@ -396,8 +328,12 @@
   ====================================================== -->
   <section id="beneficios" class="section-light">
     <div class="container">
-      <div class="section-label center" data-aos="fade-up">Por Que Escolher a Ortodontia</div>
-      <h2 class="section-title center" data-aos="fade-up">Benefícios do <span class="gold-text">Tratamento Ortodôntico</span></h2>
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Por Que Escolher a Ortodontia</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Benefícios do <span class="gold-text-italic">Tratamento Ortodôntico</span></h2>
       <p class="section-subtitle" data-aos="fade-up" style="color: rgba(1,14,48,0.55);">Descubra por que alinhar os dentes vai muito além da estética — é saúde e qualidade de vida.</p>
 
       <div class="lp-benefits-grid" data-aos="fade-up">
@@ -451,10 +387,14 @@
   <!-- ======================================================
        SEÇÃO 6 – ESTRUTURA
   ====================================================== -->
-  <section id="estrutura" class="section-dark">
+  <section id="estrutura" class="section-light">
     <div class="container">
-      <div class="section-label center" data-aos="fade-up">Nossa Clínica</div>
-      <h2 class="section-title center" data-aos="fade-up">Estrutura</h2>
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Nossa Clínica</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Nossa <span class="gold-text-italic">Estrutura</span></h2>
       <p class="section-subtitle" data-aos="fade-up">Tecnologia de ponta em um ambiente pensado para seu conforto e segurança.</p>
 
       <div class="carousel-wrapper" data-aos="fade-up">
@@ -503,6 +443,12 @@
   ====================================================== -->
   <section id="avaliacoes" class="section-light">
     <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Avaliações</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">O que nossos pacientes <span class="gold-text-italic">dizem</span></h2>
       <div class="google-rating-banner" data-aos="zoom-in">
         <div class="google-rating-inner">
           <div class="google-logo-wrap">
@@ -565,10 +511,14 @@
   <!-- ======================================================
        SEÇÃO 8 – FAQ
   ====================================================== -->
-  <section id="faq" class="section-dark">
+  <section id="faq" class="section-light">
     <div class="container">
-      <div class="section-label center" data-aos="fade-up">Dúvidas Frequentes</div>
-      <h2 class="section-title center" data-aos="fade-up">Perguntas sobre <span class="gold-text">Ortodontia</span></h2>
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Dúvidas Frequentes</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Perguntas sobre <span class="gold-text-italic">Ortodontia</span></h2>
       <p class="section-subtitle" data-aos="fade-up">Respostas claras para as dúvidas mais comuns sobre tratamentos ortodônticos.</p>
 
       <div class="faq-list" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
@@ -643,13 +593,17 @@
     <div class="lp-cta-final-bg"></div>
     <div class="container" style="position: relative; z-index: 2;">
       <div class="lp-cta-final-content" data-aos="zoom-in">
-        <div class="section-label center">Agende Agora</div>
-        <h2 class="section-title center" style="color: #fff;">Alinhe Seu Sorriso <span class="gold-text">com Quem Entende</span></h2>
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Agende Agora</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center; color: #fff;">Alinhe Seu Sorriso <span class="gold-text-italic">com Quem Entende</span></h2>
         <p class="lp-cta-final-sub">Agende sua avaliação ortodôntica e descubra como dentes alinhados podem transformar sua saúde e autoestima. Sem compromisso.</p>
         <div class="lp-cta-final-buttons">
           <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20uma%20avaliação%20ortodôntica"
              id="cta-lp-final-whatsapp"
-             class="btn-whatsapp-hero" target="_blank" style="font-size: 1.1rem; padding: 18px 38px;">
+             class="btn-primary large" target="_blank">
             <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"></path></svg>
             Agendar Minha Avaliação
           </a>
@@ -823,14 +777,14 @@
   }
   </script>
 
-  <script src="../components.js"></script>
+  <script src="../components.js?v=9"></script>
   <script src="../pages.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       const stickyCta = document.querySelector('.lp-sticky-cta-mobile');
       if (stickyCta) {
         const checkSticky = () => {
-          const hero = document.getElementById('hero-mobile') || document.getElementById('lp-hero');
+          const hero = document.getElementById('hero-tratamento');
           let triggerPoint = 500;
           if (hero) {
             triggerPoint = hero.offsetHeight * 0.8;

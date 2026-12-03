@@ -17,175 +17,236 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="pages.css" />
+  <link rel="stylesheet" href="navbar.css?v=9" />
+  <link rel="stylesheet" href="tratamento.css?v=3" />
+  <link rel="stylesheet" href="paginas.css?v=6" />
   <!-- Preload logos -->
   <link rel="preload" as="image" href="assets/images/logo.png" />
   <link rel="preload" as="image" href="assets/images/logo-scrolled.png" />
 </head>
 <body>
 
-  <!-- Page Hero -->
-  <section class="page-hero">
+  <!-- ======================================================
+       TOPO – Sobre o Doutor: credenciais + retrato.
+       Estilos em paginas.css (seção SOBRE O DOUTOR)
+  ====================================================== -->
+  <section id="sb-topo" class="pg-hero sb-hero">
+    <figure class="sb-foto">
+      <img src="assets/images/dr-eduardo-retrato.jpg" alt="Dr. Eduardo Martinusso, de jaleco, no consultório" width="900" height="1200" fetchpriority="high" />
+    </figure>
     <div class="container">
-      <div class="breadcrumbs">
-        <a href="/home" class="breadcrumb-link">Home</a>
-        <span class="breadcrumb-sep">›</span>
-        <span class="breadcrumb-current">Sobre o Doutor</span>
-      </div>
-      <h1 class="page-hero-title">Dr. Eduardo Martinusso<br><span class="gold-text">Dentista em Alphaville</span></h1>
-      <p class="page-hero-subtitle">Mais de 29 anos transformando sorrisos com excelência, cuidado humanizado e dedicação ao paciente.</p>
-    </div>
-  </section>
-
-  <!-- Profile Section -->
-  <section class="page-section-dark">
-    <div class="container">
-      <div class="doctor-profile-grid">
-        <div class="doctor-profile-img-wrap" data-aos="fade-right">
-          <img src="assets/images/doctor_novo.png" alt="Dr. Eduardo Martinusso – Dentista Alphaville" class="doctor-profile-img" />
-          <div class="doctor-profile-badge">CRO: 61.226</div>
-        </div>
-        <div class="doctor-profile-info" data-aos="fade-left">
-          <div class="section-label">Quem Sou</div>
-          <h2>Dr. Eduardo Martinusso</h2>
-          <span class="doctor-profile-cro">Cirurgião-Dentista • CRO/SP 61.226</span>
-          <p class="doctor-profile-bio">Com uma trajetória de mais de 29 anos dedicados à odontologia, atuo nas áreas de <strong>clínica geral</strong>, <strong>dentística estética</strong> e <strong>endodontia</strong>. Minha missão é oferecer um atendimento que vai além do técnico — humanizado, acolhedor e pensado para o conforto de cada paciente.</p>
-          <p class="doctor-profile-bio">Fui pioneiro no <strong>atendimento de urgência odontológica 24 horas em Alphaville</strong>, porque acredito que a dor não escolhe horário. Seja de madrugada, em feriados ou finais de semana, estou disponível para cuidar do seu sorriso com a mesma dedicação e excelência de sempre.</p>
-          <div class="doctor-usp-grid">
-            <div class="doctor-usp-item">
-              <span class="doctor-usp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-              29+ anos de experiência
-            </div>
-            <div class="doctor-usp-item">
-              <span class="doctor-usp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-              Atendimento 24 horas
-            </div>
-            <div class="doctor-usp-item">
-              <span class="doctor-usp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
-              Atendimento humanizado
-            </div>
-            <div class="doctor-usp-item">
-              <span class="doctor-usp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
-              5.0 ★ no Google
-            </div>
-          </div>
+      <div class="sb-hero-texto">
+        <p class="pg-kicker">Sobre o doutor</p>
+        <h1 class="pg-title">Dr. Eduardo <em>Martinusso</em></h1>
+        <p class="pg-lead">Cirurgião-dentista há mais de 29 anos, dedicado à clínica geral, à dentística estética e à endodontia, e pioneiro no atendimento de urgência 24 horas em Alphaville.</p>
+        <ul class="sb-selos">
+          <li><b>CRO/SP</b>61.226</li>
+          <li><b>29+</b>anos de experiência</li>
+          <li><b>5,0</b>no Google <span class="pac-estrelas" aria-hidden="true">★★★★★</span></li>
+          <li><b>24h</b>urgência todos os dias</li>
+        </ul>
+        <div class="sb-hero-actions">
+          <a class="pg-btn pg-btn--gold" id="cta-hero-agendar" href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Eduardo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>Agendar consulta</a>
+          <a class="pg-btn pg-btn--line" href="#trajetoria">Ver a trajetória <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
         </div>
       </div>
     </div>
   </section>
+  <script>
+    (function () {
+      var topo = document.getElementById('sb-topo');
+      if (!topo || !('IntersectionObserver' in window)) return;
+      new IntersectionObserver(function (e) {
+        document.body.classList.toggle('pg-hero-visible', e[0].isIntersecting);
+      }, { threshold: 0.35 }).observe(topo);
+    })();
+  </script>
 
-  <!-- Philosophy Section -->
-  <section class="page-section-light">
-    <div class="container">
-      <div class="content-block" style="max-width:900px;" data-aos="fade-up">
-        <div class="section-label center">Filosofia de Atendimento</div>
-        <h2 class="section-title center">Por que escolher a <span class="gold-text">Alphaville Odontologia</span>?</h2>
-
-        <div class="benefits-grid" style="margin-top:40px;">
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <div class="benefit-text">
-              <h4>Disponibilidade Total</h4>
-              <p>Atendimento com hora marcada e de emergência 24 horas, incluindo feriados, finais de semana e madrugadas.</p>
-            </div>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-            </div>
-            <div class="benefit-text">
-              <h4>Estrutura Premium</h4>
-              <p>Consultório moderno no Edifício Alpha Premium, com tecnologia de ponta e ambiente acolhedor.</p>
-            </div>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </div>
-            <div class="benefit-text">
-              <h4>Cuidado Humanizado</h4>
-              <p>Cada paciente é tratado com atenção individual, reduzindo ansiedade e proporcionando máximo conforto.</p>
-            </div>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#F9BD7B" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <div class="benefit-text">
-              <h4>Experiência Comprovada</h4>
-              <p>Mais de 10.000 pacientes atendidos, avaliação 5 estrelas no Google.</p>
-            </div>
-          </div>
+  <!-- Quem sou: a frase dele e o texto -->
+  <section class="sb-porque">
+    <div class="container sb-porque-grid">
+      <div data-aos="fade-up">
+        <div class="reviews-eyebrow is-left" data-aos="fade-up">
+          <span class="line"></span>
+          <span class="text">Quem Sou</span>
+          <span class="line"></span>
         </div>
+        <blockquote class="sb-citacao">Minha missão é oferecer um atendimento que vai além do técnico.</blockquote>
+        <p class="sb-assinatura">Dr. Eduardo Martinusso</p>
+      </div>
+      <div class="sb-bio" data-aos="fade-up">
+        <p>Com uma trajetória de mais de 29 anos dedicados à odontologia, atuo nas áreas de <strong>clínica geral</strong>, <strong>dentística estética</strong> e <strong>endodontia</strong>. Minha missão é oferecer um atendimento que vai além do técnico — humanizado, acolhedor e pensado para o conforto de cada paciente.</p>
+        <p>Fui pioneiro no <strong>atendimento de urgência odontológica 24 horas em Alphaville</strong>, porque acredito que a dor não escolhe horário. Seja de madrugada, em feriados ou finais de semana, estou disponível para cuidar do seu sorriso com a mesma dedicação e excelência de sempre.</p>
       </div>
     </div>
   </section>
 
-  <!-- Team Section -->
-  <section class="page-section-dark">
+  <!-- Trajetória: linha do tempo -->
+  <section id="trajetoria" class="sb-trajetoria">
     <div class="container">
-      <div class="section-label center" data-aos="fade-up">Nossa Equipe</div>
-      <h2 class="section-title center" data-aos="fade-up">Profissionais <span class="gold-text">Especializados</span></h2>
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Trajetória</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Uma carreira dedicada ao seu <span class="gold-text-italic">sorriso</span></h2>
+      <ol class="sb-linha">
+        <li class="sb-marco" data-aos="fade-up">
+          <span class="sb-ano">1998</span>
+          <div class="sb-cartao">
+            <h3>Formado em Odontologia</h3>
+            <p>Graduação em Odontologia pela <span class="sb-pendente">faculdade</span>.</p>
+          </div>
+        </li>
+        <li class="sb-marco" data-aos="fade-up">
+          <span class="sb-ano">2000</span>
+          <div class="sb-cartao">
+            <h3>Registro no CRO/SP</h3>
+            <p>Cirurgião-dentista inscrito no Conselho Regional de Odontologia de São Paulo sob o nº 61.226.</p>
+          </div>
+        </li>
+        <li class="sb-marco" data-aos="fade-up">
+          <span class="sb-ano"><span class="sb-pendente">ano</span></span>
+          <div class="sb-cartao">
+            <h3>Especialização em endodontia</h3>
+            <p>Tratamento de canal, área que pratica até hoje. Instituição: <span class="sb-pendente">a confirmar</span>.</p>
+          </div>
+        </li>
+        <li class="sb-marco" data-aos="fade-up">
+          <span class="sb-ano">+20 anos</span>
+          <div class="sb-cartao">
+            <h3>Três clínicas 24 horas em São Paulo</h3>
+            <p>Por mais de 20 anos, manteve três clínicas com atendimento de urgência 24 horas na capital.</p>
+          </div>
+        </li>
+        <li class="sb-marco" data-aos="fade-up">
+          <span class="sb-ano">2022</span>
+          <div class="sb-cartao">
+            <h3>Pioneiro na urgência 24h em Alphaville</h3>
+            <p>Traz o atendimento a qualquer hora para Alphaville, inclusive madrugadas, feriados e fins de semana, porque a dor não escolhe horário.</p>
+          </div>
+        </li>
+        <li class="sb-marco is-hoje" data-aos="fade-up">
+          <span class="sb-ano">Hoje</span>
+          <div class="sb-cartao">
+            <h3>Mais de 10.000 pacientes</h3>
+            <p>Consultório no Edifício Alpha Premium, equipe multidisciplinar e nota 5,0 no Google.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Áreas de atuação -->
+  <section class="sb-areas">
+    <div class="container sb-areas-grid">
+      <div data-aos="fade-up">
+        <div class="reviews-eyebrow is-left" data-aos="fade-up">
+          <span class="line"></span>
+          <span class="text">Áreas de Atuação</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new is-left">Onde o Dr. Eduardo <span class="gold-text-italic">atua</span></h2>
+        <ol class="sb-areas-lista">
+          <li>
+            <a href="tratamentos/clinico-geral.html">
+              <span class="sb-num">01</span>
+              <span class="sb-area-txt"><strong>Clínica geral</strong><span>Prevenção, diagnóstico e os tratamentos do dia a dia, com atendimento de urgência 24 horas.</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tratamentos/odontologia-estetica.html">
+              <span class="sb-num">02</span>
+              <span class="sb-area-txt"><strong>Dentística estética</strong><span>Restaurações, facetas e ajustes que deixam o sorriso natural e harmônico.</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tratamentos/tratamento-de-canal.html">
+              <span class="sb-num">03</span>
+              <span class="sb-area-txt"><strong>Endodontia</strong><span>Tratamento de canal para aliviar a dor e preservar o dente natural.</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </li>
+        </ol>
+      </div>
+      <figure class="sb-areas-foto" data-aos="fade-up">
+        <img src="assets/images/estrutura_consultorio.jpg" alt="Consultório da Alphaville Odontologia, com cadeira azul e luz quente" width="768" height="1024" loading="lazy" />
+        <figcaption>Nosso consultório, no Edifício Alpha Premium</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Equipe -->
+  <section id="equipe" class="sb-equipe">
+    <div class="container">
+      <div class="reviews-eyebrow" data-aos="fade-up">
+        <span class="line"></span>
+        <span class="text">Nossa Equipe</span>
+        <span class="line"></span>
+      </div>
+      <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Profissionais <span class="gold-text-italic">especializados</span></h2>
       <p class="section-subtitle" data-aos="fade-up">Uma equipe multidisciplinar dedicada a oferecer o melhor da odontologia.</p>
-
-      <div class="team-grid-modern" data-aos="fade-up">
-        <div class="team-card-modern">
-          <div class="team-image-container">
-            <img src="assets/images/dr_eduardo.png" alt="Dr. Eduardo Martinusso" class="team-photo-modern" loading="lazy" />
-          </div>
-          <div class="team-info-modern">
-            <h3 class="team-name-modern">Dr. Eduardo Martinusso</h3>
-            <span class="team-cro-modern">CRO: 61.226</span>
-            <div class="team-specialties-modern">
-              <span class="specialty-tag-modern">Clínico Geral</span>
-              <span class="specialty-tag-modern">Dentística Estética</span>
-              <span class="specialty-tag-modern">Endodontia</span>
-            </div>
-            <p class="team-bio-modern">Pioneiro no atendimento de urgência em Alphaville, com mais de 29 anos de dedicação à excelência clínica.</p>
-          </div>
-        </div>
-        <div class="team-card-modern">
-          <div class="team-image-container">
-            <img src="assets/images/dr_luis.jpg" alt="Dr. Luis Marcos Carrijo" class="team-photo-modern" loading="lazy" />
-          </div>
-          <div class="team-info-modern">
-            <h3 class="team-name-modern">Dr. Luis Marcos Carrijo</h3>
-            <span class="team-cro-modern">CRO: 84.569</span>
-            <div class="team-specialties-modern">
-              <span class="specialty-tag-modern">Implantodontia</span>
-              <span class="specialty-tag-modern">Endodontia</span>
-            </div>
-            <p class="team-bio-modern">Especialista em reabilitação oral e implantes, unindo tecnologia e precisão para resultados duradouros.</p>
-          </div>
-        </div>
-        <div class="team-card-modern">
-          <div class="team-image-container">
-            <img src="assets/images/dra_clery.jpg" alt="Dra. Clery Saad Abboud" class="team-photo-modern" loading="lazy" />
-          </div>
-          <div class="team-info-modern">
-            <h3 class="team-name-modern">Dra. Clery Saad Abboud</h3>
-            <span class="team-cro-modern">CRO: 44.596</span>
-            <div class="team-specialties-modern">
-              <span class="specialty-tag-modern">Mestre em Laserterapia</span>
-              <span class="specialty-tag-modern">Acupuntura</span>
-            </div>
-            <p class="team-bio-modern">Referência em tratamentos humanizados, integrando laserterapia e acupuntura para o máximo conforto.</p>
-          </div>
-        </div>
+      <div class="sb-equipe-grid">
+        <figure class="sb-membro" data-aos="fade-up">
+          <img src="assets/images/dr_eduardo.png" alt="Dr. Eduardo Martinusso" loading="lazy" />
+          <figcaption>
+            <h3>Dr. Eduardo Martinusso</h3>
+            <span class="sb-membro-cro">CRO/SP 61.226</span>
+            <ul class="sb-tags"><li>Clínico Geral</li><li>Dentística Estética</li><li>Endodontia</li></ul>
+            <p>Pioneiro no atendimento de urgência em Alphaville, com mais de 29 anos de dedicação à excelência clínica.</p>
+          </figcaption>
+        </figure>
+        <figure class="sb-membro" data-aos="fade-up">
+          <img src="assets/images/dr_luis.jpg" alt="Dr. Luis Marcos Carrijo" loading="lazy" />
+          <figcaption>
+            <h3>Dr. Luis Marcos Carrijo</h3>
+            <span class="sb-membro-cro">CRO/SP 84.569</span>
+            <ul class="sb-tags"><li>Implantodontia</li><li>Endodontia</li></ul>
+            <p>Especialista em reabilitação oral e implantes, unindo tecnologia e precisão para resultados duradouros.</p>
+          </figcaption>
+        </figure>
+        <figure class="sb-membro" data-aos="fade-up">
+          <img src="assets/images/dra_clery.jpg" alt="Dra. Clery Saad Abboud" loading="lazy" />
+          <figcaption>
+            <h3>Dra. Clery Saad Abboud</h3>
+            <span class="sb-membro-cro">CRO/SP 44.596</span>
+            <ul class="sb-tags"><li>Mestre em Laserterapia</li><li>Acupuntura</li></ul>
+            <p>Referência em tratamentos humanizados, integrando laserterapia e acupuntura para o máximo conforto.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- CTA Section -->
-  <section class="cta-section">
-    <div class="container" data-aos="fade-up">
-      <h2 class="cta-title">Agende sua <span class="gold-text">consulta</span></h2>
-      <p class="cta-subtitle">Estamos prontos para cuidar do seu sorriso com a atenção e excelência que você merece.</p>
-      <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Eduardo" target="_blank" class="btn-primary large" id="cta-sobre-whatsapp">
-        <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
-        Agendar Consulta pelo WhatsApp
-      </a>
+  <!-- ======================================================
+       CONVITE FINAL
+  ====================================================== -->
+  <section id="cta-final" class="lp-cta-final-section">
+    <div class="lp-cta-final-bg"></div>
+    <div class="container" style="position: relative; z-index: 2;">
+      <div class="lp-cta-final-content" data-aos="zoom-in">
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Agende Agora</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center; color: #fff;">Agende sua <span class="gold-text-italic">consulta</span></h2>
+        <p class="lp-cta-final-sub">Estamos prontos para cuidar do seu sorriso com a atenção e excelência que você merece.</p>
+        <div class="lp-cta-final-buttons">
+          <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Eduardo"
+             id="cta-sobre-whatsapp"
+             class="btn-primary large" target="_blank">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"></path></svg>
+            Agendar consulta pelo WhatsApp
+          </a>
+          <a href="tel:+5511978201000" class="btn-phone-hero" style="font-size: 1.1rem; padding: 18px 38px;">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+            Ligar: (11) 97820-1000
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -196,7 +257,7 @@
     <span class="wpp-tooltip">Fale Conosco</span>
   </a>
 
-  <script src="components.js"></script>
+  <script src="components.js?v=9"></script>
   <script src="pages.js"></script>
 
 </body>

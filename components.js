@@ -25,159 +25,302 @@
       currentPath.includes('protese') || window.location.pathname.includes('/tratamentos/');
   }
 
-  // ── Build Navbar ──
+  // ── Build Navbar ("ilha flutuante"; estilos em navbar.css) ──
   function buildNavbar() {
-    const nav = document.createElement('nav');
-    nav.className = 'site-navbar';
-    nav.id = 'site-navbar';
+    const WA_URL = 'https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20um%20horário';
+    const TEL_URL = 'tel:+5511978201000';
 
-    const tratamentosLinks = [
-      { href: `${basePath}tratamentos.html`, label: 'Visão Geral' },
-      { href: `${basePath}tratamentos/emergencia-24h.html`, label: 'Emergência 24h' },
-      { href: `${basePath}tratamentos/clinico-geral.html`, label: 'Clínico Geral' },
-      { href: `${basePath}tratamentos/odontologia-estetica.html`, label: 'Odontologia Estética' },
-      { href: `${basePath}tratamentos/implantes-dentarios.html`, label: 'Implantes Dentários' },
-      { href: `${basePath}tratamentos/tratamento-de-canal.html`, label: 'Tratamento de Canal' },
-      { href: `${basePath}tratamentos/clareamento-dental.html`, label: 'Clareamento Dental' },
-      { href: `${basePath}tratamentos/ortodontia.html`, label: 'Ortodontia' },
-      { href: `${basePath}tratamentos/protese-dentaria.html`, label: 'Prótese Dentária' },
+    const ICON_CHEV = '<svg class="sn-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>';
+    const ICON_PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>';
+    const ICON_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>';
+
+    const tratamentos = [
+      { href: `${basePath}tratamentos/emergencia-24h.html`, label: 'Emergência 24h', text: 'Dor e urgências, a qualquer hora', live: true },
+      { href: `${basePath}tratamentos/clinico-geral.html`, label: 'Clínico Geral', text: 'Prevenção, limpeza e diagnóstico' },
+      { href: `${basePath}tratamentos/implantes-dentarios.html`, label: 'Implantes Dentários', text: 'Dentes fixos no lugar dos perdidos' },
+      { href: `${basePath}tratamentos/odontologia-estetica.html`, label: 'Odontologia Estética', text: 'Lentes, facetas e design do sorriso' },
+      { href: `${basePath}tratamentos/tratamento-de-canal.html`, label: 'Tratamento de Canal', text: 'Trata a infecção e preserva o dente' },
+      { href: `${basePath}tratamentos/clareamento-dental.html`, label: 'Clareamento Dental', text: 'Dentes mais claros, com segurança' },
+      { href: `${basePath}tratamentos/ortodontia.html`, label: 'Ortodontia', text: 'Alinhadores e aparelhos estéticos' },
+      { href: `${basePath}tratamentos/protese-dentaria.html`, label: 'Prótese Dentária', text: 'Fixas, removíveis e sobre implantes' },
     ];
+    const visaoGeral = `${basePath}tratamentos.html`;
 
     const navLinks = [
       { href: `/`, label: 'Home' },
       { href: `${basePath}sobre-o-doutor.html`, label: 'Sobre o Doutor' },
-      { href: `${basePath}tratamentos.html`, label: 'Tratamentos', dropdown: tratamentosLinks },
+      { label: 'Tratamentos', menu: true },
       { href: `${basePath}pacientes.html`, label: 'Pacientes' },
       { href: `${basePath}faq.html`, label: 'FAQ' },
       { href: `${basePath}contato.html`, label: 'Contato' },
     ];
 
-    let dropdownHTML = '';
-    let mobileDropdownHTML = '';
-    const tratLink = navLinks.find(l => l.dropdown);
-    if (tratLink) {
-      dropdownHTML = `<div class="nav-dropdown">${tratLink.dropdown.map(d =>
-        `<a href="${d.href}" class="dropdown-item${isActive(d.href) ? ' active' : ''}">${d.label}</a>`
-      ).join('')}</div>`;
-      mobileDropdownHTML = `<div class="mobile-dropdown">${tratLink.dropdown.map(d =>
-        `<a href="${d.href}" class="mobile-dropdown-item${isActive(d.href) ? ' active' : ''}">${d.label}</a>`
-      ).join('')}</div>`;
-    }
+    const cur = (href) => (isActive(href) ? ' is-active" aria-current="page' : '');
+    const items = tratamentos.map(t =>
+      `<li><a href="${t.href}" class="sn-item${cur(t.href)}">
+        <span class="sn-item-title">${t.live ? '<span class="sn-live" aria-hidden="true"></span>' : ''}${t.label}</span>
+        <span class="sn-item-text">${t.text}</span>
+      </a></li>`).join('');
 
-    const linksHTML = navLinks.map(link => {
-      const activeClass = link.dropdown
-        ? (isTratamentoActive() ? ' active' : '')
-        : (isActive(link.href) ? ' active' : '');
-      if (link.dropdown) {
-        return `<div class="nav-item-dropdown">
-          <a href="${link.href}" class="nav-link${activeClass}">
-            ${link.label}
-            <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          ${dropdownHTML}
-        </div>`;
-      }
-      return `<a href="${link.href}" class="nav-link${activeClass}">${link.label}</a>`;
-    }).join('');
-
-    const mobileLinksHTML = navLinks.map(link => {
-      const activeClass = link.dropdown
-        ? (isTratamentoActive() ? ' active' : '')
-        : (isActive(link.href) ? ' active' : '');
-      if (link.dropdown) {
-        return `<div class="mobile-nav-group">
-          <a href="${link.href}" class="mobile-nav-link${activeClass}">
-            ${link.label}
-            <svg class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          ${mobileDropdownHTML}
-        </div>`;
-      }
-      return `<a href="${link.href}" class="mobile-nav-link${activeClass}">${link.label}</a>`;
-    }).join('');
-
-    nav.innerHTML = `
-      <div class="navbar-inner">
-        <div class="nav-left-spacer">
-          <a href="/" class="scrolled-logo-link">
-            <img src="${basePath}assets/images/logo-scrolled.png" alt="Alphaville Odontologia" class="scrolled-logo" />
-          </a>
-        </div>
-        <div class="nav-glass-wrap">
-          <div class="nav-links-desktop">
-            ${linksHTML}
+    const desktopLinks = navLinks.map(l => {
+      if (l.menu) {
+        return `<li class="sn-has-menu">
+          <button type="button" class="sn-link${isTratamentoActive() ? ' is-active' : ''}" aria-expanded="false" aria-controls="sn-panel">${l.label}${ICON_CHEV}</button>
+          <div class="sn-panel" id="sn-panel">
+            <ul class="sn-grid">${items}</ul>
+            <div class="sn-panel-foot">
+              <a href="${visaoGeral}">Ver todos os tratamentos</a>
+              <span>Emergência agora? <a href="${TEL_URL}">(11) 97820-1000</a></span>
+            </div>
           </div>
-          <div class="nav-right-actions">
-            <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20um%20horário" target="_blank" class="nav-cta-btn" id="nav-cta-agendar">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="nav-cta-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
-              Agendar Consulta
-            </a>
-            <button class="hamburger-btn" id="hamburger-btn" aria-label="Menu">
-              <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
-            </button>
+        </li>`;
+      }
+      return `<li><a href="${l.href}" class="sn-link${cur(l.href)}">${l.label}</a></li>`;
+    }).join('');
+
+    const mobileLinks = navLinks.map((l, i) => {
+      if (l.menu) {
+        return `<li style="--i:${i}">
+          <button type="button" class="sn-mlink${isTratamentoActive() ? ' is-active' : ''}" aria-expanded="false" aria-controls="sn-msub">${l.label}${ICON_CHEV}</button>
+          <div class="sn-msub" id="sn-msub"><div>
+            <ul>${items}</ul>
+            <a class="sn-mall" href="${visaoGeral}">Ver todos os tratamentos</a>
+          </div></div>
+        </li>`;
+      }
+      return `<li style="--i:${i}"><a href="${l.href}" class="sn-mlink${cur(l.href)}">${l.label}</a></li>`;
+    }).join('');
+
+    // No topo da página o menu fixo (a cápsula) fica escondido; quem aparece é
+    // o cabeçalho da própria página (logo + menu/botões), que rola junto.
+    // A cápsula só desliza para dentro quando a pessoa sobe no meio da página.
+    const mobileMQ = window.matchMedia('(max-width: 1023px)');
+
+    const nav = document.createElement('nav');
+    nav.className = 'sn is-hidden';
+    nav.id = 'site-navbar';
+    nav.setAttribute('aria-label', 'Menu principal');
+    // .sn-main é a cápsula dos links e botões. No celular ela fica dentro da
+    // ilha junto com o logo; no computador o logo fica separado, fixo à esquerda.
+    nav.innerHTML = `
+      <div class="sn-bar">
+        <a href="/" class="sn-brand" aria-label="Alphaville Odontologia, página inicial">
+          <span class="sn-mark" aria-hidden="true"></span><span class="sn-word" aria-hidden="true"></span>
+        </a>
+        <div class="sn-main">
+          <div class="sn-nav">
+            <span class="sn-pill" aria-hidden="true"></span>
+            <ul class="sn-links">${desktopLinks}</ul>
+          </div>
+          <div class="sn-actions">
+            <a href="${TEL_URL}" class="sn-call" aria-label="Ligar, atendimento 24 horas: (11) 97820-1000">${ICON_PHONE}<span class="sn-call-label">24h</span></a>
+            <a href="${WA_URL}" target="_blank" rel="noopener" class="sn-cta" id="nav-cta-agendar">${ICON_WA}<span class="sn-cta-short">Agendar</span><span class="sn-cta-long">Agendar consulta</span></a>
+            <button type="button" class="sn-burger" aria-expanded="false" aria-controls="sn-sheet" aria-label="Abrir menu"><span></span><span></span></button>
           </div>
         </div>
       </div>
-      <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
-      <div class="mobile-nav-panel" id="mobile-nav-panel">
-        <div class="mobile-nav-header">
-          <a href="/" class="mobile-nav-logo-link">
-            <img src="${basePath}assets/images/logo-scrolled.png" alt="Alphaville Odontologia" class="mobile-nav-logo" />
-          </a>
-          <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Fechar menu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
+      <div class="sn-scrim"></div>
+      <div class="sn-sheet" id="sn-sheet">
+        <ul class="sn-mlist">${mobileLinks}</ul>
+        <div class="sn-mfoot">
+          <a href="${WA_URL}" target="_blank" rel="noopener" class="sn-cta" id="nav-mobile-cta-agendar">${ICON_WA}Agendar</a>
+          <a href="${TEL_URL}" class="sn-call">${ICON_PHONE}<span class="sn-call-label">Ligar</span></a>
+          <p class="sn-mnote"><span class="sn-live" aria-hidden="true"></span>Aberto 24 horas, todos os dias. Al. Rio Negro, 967, Alphaville.</p>
         </div>
-        <div class="mobile-nav-links">
-          ${mobileLinksHTML}
-        </div>
-        <a href="https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20um%20horário" target="_blank" class="mobile-nav-cta">
-          Agendar Consulta
-        </a>
       </div>
     `;
-
     document.body.prepend(nav);
 
-    // ── Navbar Scroll Effect ──
-    window.addEventListener('scroll', () => {
-      const scrollY = window.scrollY;
-      nav.classList.toggle('scrolled', scrollY > 60);
-    }, { passive: true });
+    // ── Cabeçalho do topo da página (rola junto; não acompanha a tela) ──
+    // Celular: três botões à direita (ligar, WhatsApp e menu).
+    // Computador: a mesma cápsula do menu, sem o símbolo do logo.
+    // A cápsula fixa (com o símbolo) só desliza para dentro ao subir pelo
+    // conteúdo; no topo quem aparece é este cabeçalho. Nenhuma peça muda de forma.
+    const pageTop = document.createElement('div');
+    pageTop.className = 'sn-top';
+    pageTop.innerHTML = `
+      <div class="sn-top-m">
+        <a href="${TEL_URL}" class="sn-call" aria-label="Ligar, atendimento 24 horas: (11) 97820-1000">${ICON_PHONE}</a>
+        <a href="${WA_URL}" target="_blank" rel="noopener" class="sn-wa" id="nav-top-whatsapp" aria-label="Agendar pelo WhatsApp">${ICON_WA}</a>
+        <button type="button" class="sn-burger" aria-expanded="false" aria-controls="sn-sheet" aria-label="Abrir menu"><span></span><span></span></button>
+      </div>
+      <div class="sn-top-d"></div>`;
+    const topMain = nav.querySelector('.sn-main').cloneNode(true);
+    topMain.querySelector('.sn-burger').remove();
+    topMain.querySelector('#sn-panel').id = 'sn-panel-top';
+    topMain.querySelector('[aria-controls="sn-panel"]').setAttribute('aria-controls', 'sn-panel-top');
+    topMain.querySelector('#nav-cta-agendar').id = 'nav-top-cta-agendar';
+    pageTop.querySelector('.sn-top-d').appendChild(topMain);
+    nav.after(pageTop);
 
-    // ── Mobile Menu ──
-    const hamburger = document.getElementById('hamburger-btn');
-    const overlay = document.getElementById('mobile-nav-overlay');
-    const panel = document.getElementById('mobile-nav-panel');
-    const closeBtn = document.getElementById('mobile-nav-close');
-
-    function openMobile() {
-      panel.classList.add('open');
-      overlay.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      hamburger.classList.add('active');
+    // Logo original (empilhado) no canto esquerdo, nas páginas que ainda não têm
+    // o logo grande no topo. Celular: inicial, tratamentos e implantes já têm.
+    // Computador: inicial e tratamentos já têm (implantes não).
+    const needMobileLogo = !document.querySelector('[data-hero-logo], .hero-section .logo-wrap');
+    const needDesktopLogo = !document.querySelector('#hero .logo-wrap, .hero-content-wrapper > img[src*="logo"]');
+    if (needMobileLogo || needDesktopLogo) {
+      const pageLogo = document.createElement('a');
+      pageLogo.href = '/';
+      pageLogo.className = 'sn-pagelogo' + (needMobileLogo ? ' for-mobile' : '') + (needDesktopLogo ? ' for-desktop' : '');
+      pageLogo.innerHTML = `<img src="${basePath}assets/images/logo.png" alt="Alphaville Odontologia – Dr. Eduardo Martinusso" width="1000" height="1000" />`;
+      nav.after(pageLogo);
     }
-    function closeMobile() {
-      panel.classList.remove('open');
-      overlay.classList.remove('open');
-      document.body.style.overflow = '';
-      hamburger.classList.remove('active');
-    }
 
-    hamburger.addEventListener('click', openMobile);
-    overlay.addEventListener('click', closeMobile);
-    closeBtn.addEventListener('click', closeMobile);
+    // ── Painel de tratamentos e realce dos links (computador) ──
+    // Vale para as duas cápsulas: a do topo da página e a que aparece ao subir.
+    const canHover = window.matchMedia('(hover: hover)').matches;
+    function wireMenu(root) {
+      const item = root.querySelector('.sn-has-menu');
+      const btn = item.querySelector('.sn-link');
+      let closeTimer = null;
+      let openedByHover = false;
 
-    // Mobile dropdown toggle
-    const mobileGroups = panel.querySelectorAll('.mobile-nav-group');
-    mobileGroups.forEach(group => {
-      const link = group.querySelector('.mobile-nav-link');
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        group.classList.toggle('open');
+      function open(byHover) {
+        clearTimeout(closeTimer);
+        openedByHover = !!byHover;
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+      function close() {
+        clearTimeout(closeTimer);
+        item.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+      item.addEventListener('mouseenter', () => { if (canHover) open(true); });
+      item.addEventListener('mouseleave', () => { if (canHover) closeTimer = setTimeout(close, 160); });
+      btn.addEventListener('click', () => {
+        if (item.classList.contains('is-open')) {
+          if (openedByHover) { openedByHover = false; return; }
+          close();
+        } else {
+          open(false);
+        }
       });
+      item.addEventListener('focusout', (e) => { if (!item.contains(e.relatedTarget)) close(); });
+      document.addEventListener('click', (e) => { if (!item.contains(e.target)) close(); });
+
+      // realce que desliza entre os links
+      const navWrap = root.querySelector('.sn-nav');
+      const pill = root.querySelector('.sn-pill');
+      function movePill(el) {
+        const x = el.getBoundingClientRect().left - navWrap.getBoundingClientRect().left;
+        if (!pill.classList.contains('is-on')) {
+          pill.style.transition = 'none';
+          pill.style.width = el.offsetWidth + 'px';
+          pill.style.transform = `translateX(${x}px)`;
+          void pill.offsetWidth;
+          pill.style.transition = '';
+        }
+        pill.style.width = el.offsetWidth + 'px';
+        pill.style.transform = `translateX(${x}px)`;
+        pill.classList.add('is-on');
+      }
+      navWrap.querySelectorAll('.sn-link').forEach(el => {
+        el.addEventListener('mouseenter', () => movePill(el));
+        el.addEventListener('focus', () => movePill(el));
+      });
+      navWrap.addEventListener('mouseleave', () => pill.classList.remove('is-on'));
+      navWrap.addEventListener('focusout', (e) => { if (!navWrap.contains(e.relatedTarget)) pill.classList.remove('is-on'); });
+
+      return { item, btn, close, isOpen: () => item.classList.contains('is-open') };
+    }
+    const menus = [wireMenu(nav), wireMenu(pageTop)];
+    const closePanel = () => menus.forEach(m => m.close());
+    const anyPanelOpen = () => menus.some(m => m.isOpen());
+
+    // ── Folha de menu (celular) ──
+    // Abre pelo botão de menu da cápsula ou pelo do cabeçalho do topo.
+    const burgers = [nav.querySelector('.sn-burger'), pageTop.querySelector('.sn-top-m .sn-burger')];
+    const scrim = nav.querySelector('.sn-scrim');
+    const sheet = nav.querySelector('.sn-sheet');
+    const subBtn = sheet.querySelector('.sn-mlink[aria-controls="sn-msub"]');
+    const sub = sheet.querySelector('#sn-msub');
+    let sheetOpener = burgers[0];
+
+    function setBurgers(open) {
+      burgers.forEach(b => {
+        b.setAttribute('aria-expanded', String(open));
+        b.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      });
+    }
+    function openSheet(opener) {
+      sheetOpener = opener || burgers[0];
+      nav.classList.add('is-menu-open');
+      nav.classList.remove('is-hidden');
+      setBurgers(true);
+      document.body.classList.add('sn-lock');
+      document.documentElement.style.overflow = 'hidden';
+    }
+    function closeSheet() {
+      if (!nav.classList.contains('is-menu-open')) return;
+      nav.classList.remove('is-menu-open');
+      setBurgers(false);
+      document.body.classList.remove('sn-lock');
+      document.documentElement.style.overflow = '';
+      onScroll(); // no topo da página, a cápsula volta a se esconder
+    }
+    burgers.forEach(b => b.addEventListener('click', () => (nav.classList.contains('is-menu-open') ? closeSheet() : openSheet(b))));
+    scrim.addEventListener('click', closeSheet);
+    sheet.querySelectorAll('a').forEach(a => a.addEventListener('click', closeSheet));
+    subBtn.addEventListener('click', () => {
+      const open = !sub.classList.contains('is-open');
+      sub.classList.toggle('is-open', open);
+      subBtn.setAttribute('aria-expanded', String(open));
     });
+
+    // ── Esc fecha o que estiver aberto ──
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape') return;
+      menus.forEach(m => { if (m.isOpen()) { m.close(); m.btn.focus(); } });
+      if (nav.classList.contains('is-menu-open')) {
+        const opener = sheetOpener;
+        closeSheet();
+        // se o menu foi aberto pelo cabeçalho do topo e a cápsula voltou a se
+        // esconder, o foco volta para o botão do cabeçalho
+        (nav.classList.contains('is-hidden') ? burgers[1] : opener).focus();
+      }
+    });
+
+    // ── Quando a cápsula fixa aparece (celular e computador) ──
+    // Nunca no topo da página: lá estão o logo e o menu da própria página.
+    // Mais abaixo, ela desce deslizando quando a pessoa rola para cima e sobe
+    // quando rola para baixo. Dentro da primeira tela ela não surge ao subir
+    // (o cabeçalho da página já está logo ali); se já estava visível, fica até
+    // perto do topo, onde dá lugar ao cabeçalho. Nenhuma peça muda de forma.
+    const TOP_ZONE_MOBILE = 90;   // altura dos botões do topo no celular
+    const TOP_ZONE_DESKTOP = 140; // altura do logo e da cápsula do topo no computador
+    let lastY = window.scrollY;
+    let ticking = false;
+    function onScroll() {
+      ticking = false;
+      const y = Math.max(0, window.scrollY);
+      nav.classList.toggle('is-scrolled', y > 8);
+
+      if (nav.classList.contains('is-menu-open') || menus[0].isOpen() || nav.querySelector(':focus-visible')) {
+        nav.classList.remove('is-hidden');
+        lastY = y;
+        return;
+      }
+      if (y < (mobileMQ.matches ? TOP_ZONE_MOBILE : TOP_ZONE_DESKTOP)) {
+        nav.classList.add('is-hidden');
+        lastY = y;
+        return;
+      }
+      if (y > lastY + 6) {
+        nav.classList.add('is-hidden');
+        closePanel();
+        lastY = y;
+      } else if (y < lastY - 6) {
+        const canAppear = !nav.classList.contains('is-hidden') || y > window.innerHeight;
+        if (canAppear) nav.classList.remove('is-hidden');
+        lastY = y;
+      }
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+    }, { passive: true });
+    mobileMQ.addEventListener('change', () => { closeSheet(); onScroll(); });
+    onScroll();
   }
 
   // ── Build Footer ──

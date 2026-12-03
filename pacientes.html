@@ -13,477 +13,359 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="pages.css" />
+  <link rel="stylesheet" href="navbar.css?v=9" />
+  <link rel="stylesheet" href="tratamento.css?v=3" />
+  <link rel="stylesheet" href="paginas.css?v=6" />
   <!-- Preload logos -->
   <link rel="preload" as="image" href="assets/images/logo.png" />
   <link rel="preload" as="image" href="assets/images/logo-scrolled.png" />
 </head>
 <body>
 
-  <section class="page-hero">
+  <!-- ======================================================
+       TOPO – Pacientes: título + carrossel de fotos.
+       Estilos em paginas.css (seção PACIENTES)
+  ====================================================== -->
+  <section id="pac-topo" class="pg-hero pac-hero">
     <div class="container">
-      <div class="breadcrumbs">
-        <a href="/home" class="breadcrumb-link">Home</a>
-        <span class="breadcrumb-sep">›</span>
-        <span class="breadcrumb-current">Pacientes</span>
+      <p class="pg-kicker is-center">Pacientes</p>
+      <h1 class="pg-title">Histórias que terminam em <em>sorriso</em></h1>
+      <p class="pg-lead">Uma tradição da clínica: registrar, ao lado do Dr. Eduardo, o sorriso de quem passa pelo consultório.</p>
+
+      <div class="pac-car" id="pac-car" tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Fotos de pacientes com o Dr. Eduardo">
+        <ul class="pac-car-lista">
+          <li class="pac-slide is-centro" aria-label="Foto 1 de 39"><img src="assets/images/mural/prime_patient_2.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="640" height="821" fetchpriority="high" /></li>
+          <li class="pac-slide is-prox" aria-label="Foto 2 de 39"><img src="assets/images/mural/prime_patient_4.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="900" height="900" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 3 de 39"><img src="assets/images/mural/prime_patient_3.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="900" height="900" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 4 de 39"><img data-src="assets/images/mural/patient_v1.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 5 de 39"><img data-src="assets/images/mural/patient_v2.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 6 de 39"><img data-src="assets/images/mural/patient_v3.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 7 de 39"><img data-src="assets/images/mural/patient_v4.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 8 de 39"><img data-src="assets/images/mural/patient_v5.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 9 de 39"><img data-src="assets/images/mural/patient_v6.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 10 de 39"><img data-src="assets/images/mural/patient_v7.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 11 de 39"><img data-src="assets/images/mural/patient_v8.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 12 de 39"><img data-src="assets/images/mural/patient_v9.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 13 de 39"><img data-src="assets/images/mural/patient_v10.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 14 de 39"><img data-src="assets/images/mural/patient_v11.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 15 de 39"><img data-src="assets/images/mural/patient_v12.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 16 de 39"><img data-src="assets/images/mural/patient_v13.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 17 de 39"><img data-src="assets/images/mural/patient_v14.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 18 de 39"><img data-src="assets/images/mural/patient_v15.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 19 de 39"><img data-src="assets/images/mural/patient_v16.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 20 de 39"><img data-src="assets/images/mural/patient_v17.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 21 de 39"><img data-src="assets/images/mural/patient_v18.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 22 de 39"><img data-src="assets/images/mural/patient_v19.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 23 de 39"><img data-src="assets/images/mural/patient_v20.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 24 de 39"><img data-src="assets/images/mural/patient_v21.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 25 de 39"><img data-src="assets/images/mural/patient_v22.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 26 de 39"><img data-src="assets/images/mural/patient_v23.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 27 de 39"><img data-src="assets/images/mural/patient_v24.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 28 de 39"><img data-src="assets/images/mural/patient_v25.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 29 de 39"><img data-src="assets/images/mural/patient_v26.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 30 de 39"><img data-src="assets/images/mural/patient_v27.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 31 de 39"><img data-src="assets/images/mural/patient_v28.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 32 de 39"><img data-src="assets/images/mural/patient_v29.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 33 de 39"><img data-src="assets/images/mural/patient_v30.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 34 de 39"><img data-src="assets/images/mural/patient_v31.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 35 de 39"><img data-src="assets/images/mural/patient_v32.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 36 de 39"><img data-src="assets/images/mural/patient_v33.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 37 de 39"><img data-src="assets/images/mural/patient_v34.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-fora-dir" aria-label="Foto 38 de 39"><img data-src="assets/images/mural/patient_v35.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="768" height="1024" /></li>
+          <li class="pac-slide is-ant" aria-label="Foto 39 de 39"><img src="assets/images/mural/prime_patient_1.jpg" alt="Paciente ao lado do Dr. Eduardo Martinusso, no consultório" width="900" height="900" /></li>
+        </ul>
+        <button type="button" class="pac-car-btn pac-car-ant" id="pac-car-ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <button type="button" class="pac-car-btn pac-car-prox" id="pac-car-prox" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+        <p class="pg-sr" id="pac-car-conta" aria-live="polite">Foto 1 de 39</p>
       </div>
-      <h1 class="page-hero-title">Resultados <span class="gold-text">Reais</span></h1>
-      <p class="page-hero-subtitle">Sorrisos transformados com cuidado, precisão e dedicação. Conheça as histórias dos nossos pacientes.</p>
     </div>
   </section>
+  <script>
+    (function () {
+      var topo = document.getElementById('pac-topo');
+      if (topo && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (e) {
+          document.body.classList.toggle('pg-hero-visible', e[0].isIntersecting);
+        }, { threshold: 0.35 }).observe(topo);
+      }
 
-  <!-- Gallery Section -->
-  <section class="section-light">
-    <div class="container">
-      <div class="section-label center" data-aos="fade-up">Galeria</div>
-      <h2 class="section-title center" data-aos="fade-up" style="color:#010E30;">Nossos <span class="gold-text">Pacientes</span></h2>
-      <p class="section-subtitle center" data-aos="fade-up" style="color:rgba(1,14,48,0.55);margin-bottom:40px;">Resultados reais que falam por si.</p>
+      // carrossel: centro grande; vizinhas menores e mais baixas
+      var car = document.getElementById('pac-car');
+      if (!car) return;
+      var slides = Array.prototype.slice.call(car.querySelectorAll('.pac-slide'));
+      var n = slides.length, atual = 0;
+      var conta = document.getElementById('pac-car-conta');
+      var CLASSES = ['is-centro', 'is-ant', 'is-prox', 'is-fora-esq', 'is-fora-dir'];
+      function carrega(i) {
+        var img = slides[(i + n) % n].querySelector('img');
+        if (img.getAttribute('data-src')) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+      }
+      function mostra(i) {
+        atual = (i + n) % n;
+        slides.forEach(function (sl, k) {
+          var d = (k - atual + n) % n;
+          if (d > n / 2) d -= n;
+          CLASSES.forEach(function (c) { sl.classList.remove(c); });
+          sl.classList.add(d === 0 ? 'is-centro' : d === -1 ? 'is-ant' : d === 1 ? 'is-prox' : d < 0 ? 'is-fora-esq' : 'is-fora-dir');
+        });
+        for (var j = -2; j <= 3; j++) carrega(atual + j);
+        conta.textContent = 'Foto ' + (atual + 1) + ' de ' + n;
+      }
+      document.getElementById('pac-car-ant').addEventListener('click', function () { mostra(atual - 1); });
+      document.getElementById('pac-car-prox').addEventListener('click', function () { mostra(atual + 1); });
+      slides.forEach(function (sl, k) {
+        sl.addEventListener('click', function () {
+          if (sl.classList.contains('is-ant') || sl.classList.contains('is-prox')) mostra(k);
+        });
+      });
+      car.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); mostra(atual - 1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); mostra(atual + 1); }
+      });
+      var x0 = null, y0 = null;
+      car.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      car.addEventListener('touchend', function (e) {
+        if (x0 === null) return;
+        var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) mostra(atual + (dx < 0 ? 1 : -1));
+        x0 = null;
+      });
+      mostra(0);
+    })();
+  </script>
 
-      <div class="carousel-wrapper" data-aos="fade-up">
-        <button class="carousel-btn prev" id="patients-prev" aria-label="Anterior">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <div class="carousel-track-outer" id="patients-track-outer">
-          <div class="carousel-track" id="patients-track">
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/prime_patient_1.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/prime_patient_2.jpg" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/prime_patient_4.jpg" alt="Paciente com Dr. Eduardo Martinusso" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/prime_patient_3.jpg" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v1.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v2.jpg" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v3.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v4.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v5.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v6.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v7.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v8.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v9.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v10.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v11.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v12.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v13.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v14.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v15.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v16.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v17.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v18.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v19.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v20.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v21.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v22.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v23.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v24.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v25.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v26.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v27.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v28.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v29.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v30.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v31.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v32.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v33.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v34.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-              <div class="carousel-slide">
-                <div class="patient-card">
-                  <img src="assets/images/patient_v35.png" alt="Paciente Alphaville Odontologia" class="patient-img" loading="lazy" />
-                </div>
-              </div>
-            </div>
+  <!-- Avaliações do Google -->
+  <section id="avaliacoes" class="pac-avaliacoes">
+    <div class="container pac-av-grid">
+      <div class="pac-av-resumo">
+        <div class="reviews-eyebrow is-left" data-aos="fade-up">
+          <span class="line"></span>
+          <span class="text">Avaliações</span>
+          <span class="line"></span>
         </div>
-        <button class="carousel-btn next" id="patients-next" aria-label="Próximo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
+        <h2 class="reviews-title-new is-left">O que nossos pacientes <span class="gold-text-italic">dizem</span></h2>
+        <div class="pac-nota">
+          <span class="pac-nota-num">5,0</span>
+          <span class="pac-nota-txt"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>de <span class="sb-pendente">nº</span> avaliações no Google</span>
+        </div>
+        <p class="pac-av-nota">Depoimentos escritos por pacientes no Google, publicados aqui do jeito que foram escritos. Cada um tem o link para a avaliação original.</p>
+        <div class="pac-av-botoes">
+          <span class="pg-btn pg-btn--line on-light is-pendente"><svg class="pac-btn-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Ver todas no Google <span class="sb-pendente">link</span></span>
+          <a class="pg-btn pg-btn--gold" id="cta-avaliacoes-agendar" href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Vi%20as%20fotos%20dos%20pacientes%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>Quero agendar também</a>
+        </div>
+        <span class="pac-avaliar">Já é paciente? Deixe sua avaliação <span class="sb-pendente">link</span></span>
       </div>
-      <div class="carousel-dots" id="patients-dots"></div>
+      <div>
+        <div class="pac-av-lista" id="pac-av-lista">
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#4285F4" aria-hidden="true">D</span>
+              <div>
+                <p class="pac-review-nome">Davi Hammer</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Dr. Eduardo super simpático e me salvou na emergência. Super recomendo!</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#EA4335" aria-hidden="true">S</span>
+              <div>
+                <p class="pac-review-nome">Sergio Almeida</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Estou muito satisfeito com o tratamento de clareamento que fiz com o Dr Eduardo. Recomendo</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#FBBC05" aria-hidden="true">T</span>
+              <div>
+                <p class="pac-review-nome">Tatiana Macedo Moura Neves</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Suuuper recomendo. ATENCIIOSO E muito profissional</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#34A853" aria-hidden="true">R</span>
+              <div>
+                <p class="pac-review-nome">Rafael Moreira</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Excelente atendimento! Fui atendido pelo Dr Eduardo, foi claro e rápido no atendimento! Vale a pena.</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#C2185B" aria-hidden="true">A</span>
+              <div>
+                <p class="pac-review-nome">Andrea Nascimento</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Adorei o atendimento ! Dr Eduardo é ótimo !</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#7B1FA2" aria-hidden="true">M</span>
+              <div>
+                <p class="pac-review-nome">Maria Luisa Neves</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>No meio da madrugada senti dor e ele me atendeu com todo respeito e gentileza!!! indico muito</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#FF5722" aria-hidden="true">T</span>
+              <div>
+                <p class="pac-review-nome">T</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Faço questão de avaliar o atendimento do Dr. Eduardo!!! Cheguei ao consultório com muita dor!!!! Fui atendida prontamente com muito profissionalismo e carinho!!!!!</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#1976D2" aria-hidden="true">G</span>
+              <div>
+                <p class="pac-review-nome">Gabriel Moura Neves</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Excelente atendimento do Dr. Eduardo! Fui num sábado a noite depois de quebrar o dente comendo pipoca no cinema. Fui super bem atendido e o dente foi resolvido na mesma noite!</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#0097A7" aria-hidden="true">H</span>
+              <div>
+                <p class="pac-review-nome">Hellen Rodrigues</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Dr. Eduardo me atendeu em um sábado a noite, super atencioso e cuidadoso. Excelente profissional! Ainda bem que ele atende 24hrs aqui na regiao!</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#6A1B9A" aria-hidden="true">C</span>
+              <div>
+                <p class="pac-review-nome">Caroline Oliveira</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Dr. Eduardo Martinusso é um excelente profissional, super atencioso e detalhista, muito correto. Preço justo e atendimento rápido.</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#2E7D32" aria-hidden="true">L</span>
+              <div>
+                <p class="pac-review-nome">Luan Cardillo</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Adorei o atendimento do Dr.Eduardo, muito bom!</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <span class="pac-avatar" style="background:#E65100" aria-hidden="true">E</span>
+              <div>
+                <p class="pac-review-nome">Elizete Rodrigues</p>
+                <span class="pac-review-data"><span class="sb-pendente">data</span></span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <p>Excelente atendimento do Dr. Eduardo. Prestou-me socorro de prontidão, em um dia que eu estava com uma dor de dente insuportável. Conseguiu um encaixe e esclareceu todas as minhas dúvidas. Super recomendo.</p>
+            <span class="pac-review-link"><span class="sb-pendente">link da avaliação</span></span>
+          </article>
+        </div>
+        <div class="pac-av-mais">
+          <button type="button" class="pg-btn pg-btn--line on-light" id="pac-av-mais" aria-controls="pac-av-lista" aria-expanded="false">Ver todas as avaliações</button>
+        </div>
+      </div>
     </div>
   </section>
+  <script>
+    (function () {
+      var b = document.getElementById('pac-av-mais'), l = document.getElementById('pac-av-lista');
+      if (!b || !l) return;
+      b.addEventListener('click', function () {
+        var quinto = l.querySelectorAll('.pac-review')[4];
+        l.classList.add('is-open');
+        b.parentNode.remove();
+        if (quinto) { quinto.setAttribute('tabindex', '-1'); quinto.focus({ preventScroll: true }); }
+      });
+    })();
+  </script>
 
-  <!-- Google Rating -->
-  <section class="section-dark">
-    <div class="container">
-      <div class="google-rating-banner" data-aos="zoom-in" style="max-width:600px;margin:0 auto 48px;">
-        <div class="google-rating-inner">
-          <div class="google-logo-wrap">
-            <svg viewBox="0 0 48 48" class="google-svg"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-          </div>
-          <div class="google-rating-text">
-            <p class="google-score">5.0</p>
-            <div class="google-stars">★★★★★</div>
-          </div>
-          <div class="google-badge-text">
-            <span>Classificação</span>
-            <strong>Excelente</strong>
-          </div>
+  <!-- ======================================================
+       CONVITE FINAL
+  ====================================================== -->
+  <section id="cta-final" class="lp-cta-final-section">
+    <div class="lp-cta-final-bg"></div>
+    <div class="container" style="position: relative; z-index: 2;">
+      <div class="lp-cta-final-content" data-aos="zoom-in">
+        <div class="reviews-eyebrow">
+          <span class="line"></span>
+          <span class="text">Agende Agora</span>
+          <span class="line"></span>
+        </div>
+        <h2 class="reviews-title-new" style="text-align: center; color: #fff;">Seu sorriso pode ser a <span class="gold-text-italic">próxima foto</span></h2>
+        <p class="lp-cta-final-sub">Agende sua consulta e descubra como podemos transformar seu sorriso.</p>
+        <div class="lp-cta-final-buttons">
+          <a href="https://wa.me/5511978201000?text=Olá%2C%20vi%20os%20resultados%20e%20gostaria%20de%20agendar"
+             id="cta-pacientes-whatsapp"
+             class="btn-primary large" target="_blank">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"></path></svg>
+            Agendar minha consulta
+          </a>
+          <a href="tel:+5511978201000" class="btn-phone-hero" style="font-size: 1.1rem; padding: 18px 38px;">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+            Ligar: (11) 97820-1000
+          </a>
         </div>
       </div>
-
-      <!-- Reviews Carousel -->
-      <div class="section-label center" data-aos="fade-up">Depoimentos Verificados</div>
-      <h2 class="section-title center" data-aos="fade-up" style="color:#fff;">O que nossos <span class="gold-text">pacientes</span> dizem</h2>
-      <p class="section-subtitle center" data-aos="fade-up" style="color:rgba(255,255,255,0.7);margin-bottom:40px;">Avaliações reais do Google Reviews. Cada depoimento representa uma história de confiança e cuidado.</p>
-
-      <div class="carousel-wrapper" data-aos="fade-up">
-        <button class="carousel-btn prev" id="reviews-prev" aria-label="Anterior">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
-        </button>
-        
-        <div class="carousel-track-outer">
-          <div class="carousel-track" id="reviews-track">
-            <!-- Slide 1: Davi Hammer -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#4285F4;color:#fff">D</div>
-                  <div>
-                    <p class="review-name">Davi Hammer</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Dr. Eduardo super simpático e me salvou na emergência. Super recomendo!"</p>
-                <span class="review-date">há 1 mês</span>
-              </div>
-            </div>
-            
-            <!-- Slide 2: Sergio Almeida -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#EA4335;color:#fff">S</div>
-                  <div>
-                    <p class="review-name">Sergio Almeida</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Estou muito satisfeito com o tratamento de clareamento que fiz com o Dr Eduardo. Recomendo"</p>
-                <span class="review-date">há 9 meses</span>
-              </div>
-            </div>
-            
-            <!-- Slide 3: Tatiana Macedo -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#FBBC05;color:#fff">T</div>
-                  <div>
-                    <p class="review-name">Tatiana Macedo Moura Neves</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Suuuper recomendo. ATENCIIOSO E muito profissional"</p>
-                <span class="review-date">há 5 meses</span>
-              </div>
-            </div>
-            
-            <!-- Slide 4: Rafael Moreira -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#34A853;color:#fff">R</div>
-                  <div>
-                    <p class="review-name">Rafael Moreira</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Excelente atendimento! Fui atendido pelo Dr Eduardo, foi claro e rápido no atendimento! Vale a pena."</p>
-                <span class="review-date">há 7 meses</span>
-              </div>
-            </div>
-
-            <!-- Slide 5: andrea nascimento11 -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#C2185B;color:#fff">A</div>
-                  <div>
-                    <p class="review-name">Andrea Nascimento</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Adorei o atendimento ! Dr Eduardo é ótimo !"</p>
-                <span class="review-date">há 4 semanas</span>
-              </div>
-            </div>
-
-            <!-- Slide 6: Maria Luisa Neves -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#7B1FA2;color:#fff">M</div>
-                  <div>
-                    <p class="review-name">Maria Luisa Neves</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"No meio da madrugada senti dor e ele me atendeu com todo respeito e gentileza!!! indico muito"</p>
-                <span class="review-date">há 5 meses</span>
-              </div>
-            </div>
-
-            <!-- Slide 7: T -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#FF5722;color:#fff">T</div>
-                  <div>
-                    <p class="review-name">T</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Faço questão de avaliar o atendimento do Dr. Eduardo!!! Cheguei ao consultório com muita dor!!!! Fui atendida prontamente com muito profissionalismo e carinho!!!!!"</p>
-                <span class="review-date">há 9 meses</span>
-              </div>
-            </div>
-
-            <!-- Slide 8: Gabriel Moura Neves -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#1976D2;color:#fff">G</div>
-                  <div>
-                    <p class="review-name">Gabriel Moura Neves</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Excelente atendimento do Dr. Eduardo! Fui num sábado a noite depois de quebrar o dente comendo pipoca no cinema. Fui super bem atendido e o dente foi resolvido na mesma noite!"</p>
-                <span class="review-date">há 6 meses</span>
-              </div>
-            </div>
-
-            <!-- Slide 9: Hellen Rodrigues -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#0097A7;color:#fff">H</div>
-                  <div>
-                    <p class="review-name">Hellen Rodrigues</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Dr. Eduardo me atendeu em um sábado a noite, super atencioso e cuidadoso. Excelente profissional! Ainda bem que ele atende 24hrs aqui na regiao!"</p>
-                <span class="review-date">há 3 meses</span>
-              </div>
-            </div>
-
-            <!-- Slide 10: Caroline Oliveira -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#6A1B9A;color:#fff">C</div>
-                  <div>
-                    <p class="review-name">Caroline Oliveira</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Dr. Eduardo Martinusso é um excelente profissional, super atencioso e detalhista, muito correto. Preço justo e atendimento rápido."</p>
-                <span class="review-date">há 8 meses</span>
-              </div>
-            </div>
-
-            <!-- Slide 11: Luan Cardillo -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#2E7D32;color:#fff">L</div>
-                  <div>
-                    <p class="review-name">Luan Cardillo</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Adorei o atendimento do Dr.Eduardo, muito bom!"</p>
-                <span class="review-date">há 1 ano</span>
-              </div>
-            </div>
-
-            <!-- Slide 12: Elizete Rodrigues -->
-            <div class="carousel-slide">
-              <div class="review-card">
-                <div class="review-header">
-                  <div class="review-avatar" style="background:#E65100;color:#fff">E</div>
-                  <div>
-                    <p class="review-name">Elizete Rodrigues</p>
-                    <div class="review-stars">★★★★★</div>
-                  </div>
-                </div>
-                <p class="review-text">"Excelente atendimento do Dr. Eduardo. Prestou-me socorro de prontidão, em um dia que eu estava com uma dor de dente insuportável. Conseguiu um encaixe e esclareceu todas as minhas dúvidas. Super recomendo."</p>
-                <span class="review-date">há 2 dias</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <button class="carousel-btn next" id="reviews-next" aria-label="Próximo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
-        </button>
-      </div>
-      <div class="carousel-dots" id="reviews-dots"></div>
-    </div>
-  </section>
-
-  <section class="cta-section">
-    <div class="container" data-aos="fade-up">
-      <h2 class="cta-title">Quer ser nosso <span class="gold-text">próximo caso de sucesso?</span></h2>
-      <p class="cta-subtitle">Agende sua consulta e descubra como podemos transformar seu sorriso.</p>
-      <a href="https://wa.me/5511978201000?text=Olá%2C%20vi%20os%20resultados%20e%20gostaria%20de%20agendar" target="_blank" class="btn-primary large">
-        <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg>
-        Agendar Minha Consulta
-      </a>
     </div>
   </section>
 
   <a href="https://wa.me/5511978201000" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><div class="wpp-pulse"></div><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.532 5.862L.057 23.486a.5.5 0 0 0 .602.602l5.783-1.452A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.66-.52-5.178-1.427l-.372-.223-3.85.967.984-3.756-.245-.388A9.942 9.942 0 0 1 2 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z"/></svg></a>
 
-  <script src="components.js"></script>
+  <script src="components.js?v=9"></script>
   <script src="pages.js"></script>
 </body>
 </html>

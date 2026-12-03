@@ -1,0 +1,736 @@
+/* ==========================================================
+   MENU DO SITE – "ilha flutuante" (montado por components.js)
+
+   Peças:
+   - .sn          a cápsula fixa (menu). Some ao rolar para baixo e volta
+                  deslizando ao rolar para cima.
+   - .sn-top      celular: botões no topo da página (ligar, WhatsApp, menu).
+                  Fazem parte da página e rolam junto com ela.
+   - .sn-pagelogo logo original no canto do topo, também rolando com a página.
+   No celular a cápsula nunca aparece no topo da página: lá ficam o logo e
+   os botões da própria página. Nenhuma peça muda de forma.
+   ========================================================== */
+
+.sn,
+.sn-top,
+.sn-pagelogo {
+  --sn-ink: #020B1C;
+  --sn-gold: #E5AE6C;
+  --sn-ivory: #F6F2EC;
+  --sn-mist: #A9B1C2;
+  --sn-line: rgba(229, 174, 108, 0.22);
+  --sn-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.sn {
+  position: fixed;
+  top: 10px;
+  left: 0;
+  right: 0;
+  z-index: 9000;
+  pointer-events: none;
+  font-family: 'Outfit', sans-serif;
+  transition: transform 0.45s var(--sn-ease);
+}
+/* Saída: a ilha desliza para cima e esmaece; na volta faz o caminho inverso */
+.sn.is-hidden {
+  transform: translateY(calc(-100% - 20px));
+}
+.sn.is-hidden .sn-bar {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---------- A cápsula ---------- */
+.sn-bar {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(1200px, calc(100% - 20px));
+  height: 56px;
+  margin: 0 auto;
+  padding: 0 6px 0 16px;
+  border: 1px solid var(--sn-line);
+  border-radius: 999px;
+  background: rgba(2, 11, 28, 0.72);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+          backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 14px 32px -14px rgba(0, 0, 0, 0.55);
+  transition:
+    opacity 0.35s ease,
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    -webkit-backdrop-filter 0.35s ease,
+    backdrop-filter 0.35s ease;
+}
+.sn.is-scrolled .sn-bar,
+.sn.is-menu-open .sn-bar {
+  background: rgba(2, 11, 28, 0.9);
+  border-color: rgba(229, 174, 108, 0.28);
+}
+
+/* ---------- Logo horizontal (recortes do próprio logo) ---------- */
+.sn-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  border-radius: 8px;
+  transition: opacity 0.3s ease, visibility 0.3s;
+}
+.sn-mark,
+.sn-word {
+  display: block;
+  flex: none;
+  background: url('assets/images/logo-scrolled.png') no-repeat;
+}
+/* símbolo: x 67–433, y 15–141 do arquivo de 500 x 287 */
+.sn-mark {
+  --h: 26px;
+  height: var(--h);
+  width: calc(var(--h) * 367 / 127);
+  background-size: calc(var(--h) * 500 / 127) auto;
+  background-position: calc(var(--h) * -67 / 127) calc(var(--h) * -15 / 127);
+}
+/* nome: x 10–483, y 166–266 */
+.sn-word {
+  --h: 26px;
+  display: none;
+  height: var(--h);
+  width: calc(var(--h) * 474 / 101);
+  background-size: calc(var(--h) * 500 / 101) auto;
+  background-position: calc(var(--h) * -10 / 101) calc(var(--h) * -166 / 101);
+}
+
+/* Logo original no topo da página: só no computador (ver abaixo) */
+.sn-pagelogo {
+  display: none;
+}
+
+/* Cápsula dos links e botões. No celular ela fica dentro da ilha, à direita. */
+.sn-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  margin-left: auto;
+}
+
+/* ---------- Links (computador) ---------- */
+.sn-nav {
+  display: none;
+  position: relative;
+  margin: 0 auto;
+}
+.sn-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sn-links > li {
+  position: relative;
+}
+.sn-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  font: 500 0.9375rem/1 'Outfit', sans-serif;
+  color: rgba(246, 242, 236, 0.8);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.sn-link:hover,
+.sn-link[aria-expanded='true'] {
+  color: var(--sn-ivory);
+}
+.sn-link.is-active {
+  color: var(--sn-gold);
+}
+/* ponto discreto embaixo da página atual */
+.sn-link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--sn-gold);
+  transform: translateX(-50%);
+}
+.sn-chev {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.25s var(--sn-ease);
+}
+.sn-link[aria-expanded='true'] .sn-chev {
+  transform: rotate(180deg);
+}
+/* realce que desliza de um link para o outro */
+.sn-pill {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 40px;
+  width: 0;
+  margin-top: -20px;
+  border-radius: 999px;
+  background: rgba(229, 174, 108, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.3s var(--sn-ease), width 0.3s var(--sn-ease), opacity 0.2s ease;
+}
+.sn-pill.is-on {
+  opacity: 1;
+}
+
+/* ---------- Painel de tratamentos (computador) ---------- */
+.sn-panel {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 50%;
+  width: 620px;
+  padding: 10px;
+  border: 1px solid var(--sn-line);
+  border-radius: 24px;
+  background: rgba(2, 11, 28, 0.95);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+          backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 28px 56px -20px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, -6px);
+  transition: opacity 0.18s ease, transform 0.22s var(--sn-ease), visibility 0s linear 0.22s;
+}
+/* ponte invisível para o mouse não "cair" no vão entre o link e o painel */
+.sn-panel::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -18px;
+  height: 18px;
+}
+.sn-has-menu.is-open .sn-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+  transition-delay: 0s;
+}
+.sn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sn-item {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 14px;
+  transition: background-color 0.15s ease;
+}
+.sn-item:hover {
+  background: rgba(229, 174, 108, 0.08);
+}
+.sn-item-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--sn-ivory);
+}
+.sn-item.is-active .sn-item-title {
+  color: var(--sn-gold);
+}
+.sn-item-text {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--sn-mist);
+}
+.sn-live {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3CCF7A;
+  box-shadow: 0 0 0 3px rgba(60, 207, 122, 0.18);
+}
+.sn-panel-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 6px;
+  padding: 12px 14px 6px;
+  border-top: 1px solid rgba(229, 174, 108, 0.16);
+  font-size: 0.875rem;
+}
+.sn-panel-foot a {
+  color: var(--sn-ivory);
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 174, 108, 0.55);
+  text-underline-offset: 4px;
+}
+.sn-panel-foot a:hover {
+  text-decoration-color: var(--sn-gold);
+}
+.sn-panel-foot span {
+  color: var(--sn-mist);
+}
+
+/* ---------- Ações ---------- */
+.sn-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  flex: none;
+}
+.sn-call,
+.sn-cta,
+.sn-burger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  border-radius: 999px;
+  font: 600 0.9rem/1 'Outfit', sans-serif;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.sn-call {
+  width: 42px;
+  border: 1px solid rgba(229, 174, 108, 0.55);
+  color: var(--sn-ivory);
+}
+.sn-call-label {
+  display: none;
+}
+.sn-call:hover {
+  border-color: var(--sn-gold);
+  background: rgba(229, 174, 108, 0.1);
+}
+.sn-cta {
+  padding: 0 16px;
+  background: var(--sn-gold);
+  color: var(--sn-ink);
+}
+.sn-actions .sn-cta {
+  transition: background-color 0.2s ease, padding 0.35s var(--sn-ease), gap 0.35s var(--sn-ease);
+}
+.sn-actions .sn-cta-short {
+  display: inline-block;
+  max-width: 6em;
+  overflow: hidden;
+  transition: max-width 0.35s var(--sn-ease), opacity 0.25s ease;
+}
+.sn-cta:hover {
+  background: #EEBF85;
+}
+.sn-call svg,
+.sn-cta svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.sn-cta-long {
+  display: none;
+}
+.sn-burger {
+  position: relative;
+  width: 42px;
+  border: 0;
+  background: rgba(246, 242, 236, 0.08);
+  cursor: pointer;
+}
+.sn-burger span {
+  position: absolute;
+  left: 13px;
+  width: 16px;
+  height: 1.5px;
+  border-radius: 2px;
+  background: var(--sn-ivory);
+  transition: transform 0.3s var(--sn-ease), top 0.3s var(--sn-ease);
+}
+.sn-burger span:nth-child(1) { top: 17px; }
+.sn-burger span:nth-child(2) { top: 23px; }
+.sn-burger[aria-expanded='true'] span:nth-child(1) { top: 20px; transform: rotate(45deg); }
+.sn-burger[aria-expanded='true'] span:nth-child(2) { top: 20px; transform: rotate(-45deg); }
+
+/* ---------- Folha de menu (celular) ---------- */
+.sn-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(2, 11, 28, 0.55);
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+.sn.is-menu-open .sn-scrim {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+/* fora do fluxo: assim a ilha tem só a altura da cápsula e a animação de
+   sair/voltar percorre uma distância curta e visível */
+.sn-sheet {
+  pointer-events: auto;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  width: min(1200px, calc(100% - 20px));
+  max-height: calc(100svh - 86px);
+  margin: 0 auto;
+  padding: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--sn-line);
+  border-radius: 24px;
+  background: rgba(2, 11, 28, 0.97);
+  box-shadow: 0 28px 56px -20px rgba(0, 0, 0, 0.6);
+  transform-origin: top center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px) scale(0.98);
+  transition: opacity 0.2s ease, transform 0.28s var(--sn-ease), visibility 0s linear 0.28s;
+}
+.sn.is-menu-open .sn-sheet {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+.sn-mlist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sn-mlink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  font: 500 1.0625rem/1.2 'Outfit', sans-serif;
+  color: var(--sn-ivory);
+  text-align: left;
+  cursor: pointer;
+}
+.sn-mlink:hover {
+  background: rgba(229, 174, 108, 0.07);
+}
+.sn-mlink.is-active {
+  color: var(--sn-gold);
+}
+.sn-mlink[aria-expanded='true'] .sn-chev {
+  transform: rotate(180deg);
+}
+.sn-msub {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s var(--sn-ease);
+}
+.sn-msub.is-open {
+  grid-template-rows: 1fr;
+}
+.sn-msub > div {
+  overflow: hidden;
+}
+.sn-msub ul {
+  margin: 0 0 6px;
+  padding: 0 0 0 8px;
+  list-style: none;
+}
+.sn-msub .sn-item {
+  padding: 10px 14px;
+}
+.sn-mall {
+  display: block;
+  padding: 10px 14px 12px;
+  font-size: 0.875rem;
+  color: var(--sn-ivory);
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 174, 108, 0.55);
+  text-underline-offset: 4px;
+}
+/* entrada em cascata dos itens quando a folha abre */
+.sn-mlist > li {
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.25s ease, transform 0.3s var(--sn-ease);
+}
+.sn.is-menu-open .sn-mlist > li {
+  opacity: 1;
+  transform: none;
+  transition-delay: calc(60ms + var(--i, 0) * 35ms);
+}
+.sn-mfoot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 12px 6px 6px;
+  border-top: 1px solid rgba(229, 174, 108, 0.16);
+}
+.sn-mfoot .sn-cta,
+.sn-mfoot .sn-call {
+  width: auto;
+  height: 50px;
+  font-size: 0.975rem;
+}
+.sn-mfoot .sn-call .sn-call-label {
+  display: inline;
+}
+.sn-mnote {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 4px 2px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--sn-mist);
+}
+
+/* Foco visível pelo teclado */
+.sn a:focus-visible,
+.sn button:focus-visible,
+.sn-top a:focus-visible,
+.sn-top button:focus-visible {
+  outline: 2px solid var(--sn-ivory);
+  outline-offset: 2px;
+}
+
+/* Com o menu aberto no celular, os botões flutuantes da página saem da frente */
+body.sn-lock .whatsapp-float,
+body.sn-lock .lp-sticky-cta-mobile,
+body.sn-lock .scroll-top-btn {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* ---------- Cabeçalho do topo da página ----------
+   Parte da página: rola junto com ela e não acompanha a tela.
+   Celular: três botões (.sn-top-m) no mesmo lugar dos da cápsula.
+   Computador: a mesma cápsula do menu, sem o símbolo (.sn-top-d). */
+.sn-top {
+  display: none;
+}
+.sn-top-m {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.sn-top-d {
+  display: none;
+}
+.sn-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: var(--sn-gold);
+  color: var(--sn-ink);
+  transition: background-color 0.2s ease;
+}
+.sn-wa:hover {
+  background: #EEBF85;
+}
+.sn-wa svg {
+  width: 20px;
+  height: 20px;
+}
+@media (max-width: 1023px) {
+  .sn-top {
+    position: absolute;
+    top: 17px;
+    right: 16px;
+    z-index: 8998;
+    display: block;
+  }
+  .sn-top-m .sn-call,
+  .sn-top-m .sn-burger {
+    background: rgba(2, 11, 28, 0.55);
+    -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+  }
+  /* logo original no canto, nas páginas que não têm o logo grande no topo */
+  .sn-pagelogo.for-mobile {
+    display: block;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    z-index: 8998;
+    width: clamp(112px, calc(100vw - 190px), 140px);
+    border-radius: 6px;
+  }
+  .sn-pagelogo.for-mobile img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1000 / 605;
+    object-fit: cover;
+    object-position: 50% 47%;
+    content-visibility: visible;
+  }
+}
+
+/* Espaço para a ilha nos topos antigos (página inicial e tratamentos),
+   onde o logo grande da página começava colado no alto */
+@media (max-width: 768px) {
+  .hero-section .logo-wrap { margin-top: 36px; }
+}
+/* no tablet o logo já começava 40 px acima da tela */
+@media (min-width: 769px) and (max-width: 1023px) {
+  .hero-section .logo-wrap { margin-top: 100px; }
+}
+@media (min-width: 1024px) {
+  .hero-section .logo-wrap { margin-top: 72px; }
+}
+
+/* ---------- Celular um pouco mais largo: mostra o nome ---------- */
+@media (min-width: 420px) {
+  .sn-word { display: block; --h: 22px; }
+  .sn-mark { --h: 24px; }
+}
+
+/* ---------- Computador ---------- */
+@media (min-width: 1024px) {
+  /* Coluna do cabeçalho = coluna do conteúdo das páginas (.container:
+     até 1200 px, com 24 px de margem interna). Logo e cápsulas alinham nela. */
+  .sn,
+  .sn-top,
+  .sn-pagelogo {
+    --sn-col: max(24px, calc((100% - 1200px) / 2 + 24px));
+  }
+
+  .sn { top: 14px; }
+
+  /* Cápsula fixa: só aparece ao subir pelo conteúdo. Símbolo do logo no
+     canto esquerdo e depois o menu, encostada na borda direita da coluna,
+     exatamente onde fica a cápsula do topo (os links não mudam de lugar). */
+  .sn-bar,
+  .sn.is-scrolled .sn-bar,
+  .sn.is-menu-open .sn-bar {
+    width: max-content;
+    max-width: calc(100% - 48px);
+    height: 64px;
+    margin: 0 var(--sn-col) 0 auto;
+    padding: 0 8px 0 22px;
+    gap: 14px;
+    border-color: rgba(229, 174, 108, 0.28);
+    background: rgba(2, 11, 28, 0.9);
+  }
+  .sn-word { display: none; }
+  .sn-mark { --h: 30px; }
+  .sn-main { margin-left: 0; }
+
+  /* Cabeçalho do topo da página: o mesmo menu, sem o símbolo, do tamanho
+     exato do conteúdo (sem espaço sobrando). Rola junto com a página. */
+  .sn-top {
+    display: block;
+    position: absolute;
+    top: 14px;
+    right: var(--sn-col);
+    z-index: 8998;
+  }
+  .sn-top-m { display: none; }
+  .sn-top-d {
+    display: flex;
+    align-items: center;
+    height: 64px;
+    padding: 0 8px 0 10px;
+    border: 1px solid var(--sn-line);
+    border-radius: 999px;
+    background: rgba(2, 11, 28, 0.72);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+            backdrop-filter: blur(18px) saturate(150%);
+    box-shadow: 0 14px 32px -14px rgba(0, 0, 0, 0.55);
+  }
+
+  /* Logo original no topo da página (rola com ela). A linha mais larga do
+     logo alinha com a borda do conteúdo, e o símbolo fica centrado na altura
+     da cápsula. */
+  .sn-pagelogo.for-desktop {
+    display: block;
+    position: absolute;
+    top: 24px;
+    left: calc(var(--sn-col) - 5px);
+    z-index: 8999;
+    width: 176px;
+    border-radius: 6px;
+  }
+  .sn-pagelogo.for-desktop img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1000 / 605;
+    object-fit: cover;
+    object-position: 50% 47%;
+    content-visibility: visible;
+  }
+  .sn-pagelogo:focus-visible {
+    outline: 2px solid var(--sn-ivory, #F6F2EC);
+    outline-offset: 4px;
+  }
+
+  .sn-nav { display: block; margin: 0; }
+  .sn-burger,
+  .sn-sheet,
+  .sn-scrim { display: none; }
+  .sn-link { padding: 0 11px; }
+  .sn-call { width: auto; padding: 0 14px; }
+  .sn-call-label { display: inline; }
+  .sn-cta { padding: 0 18px; }
+}
+/* computador estreito: logo do topo um pouco menor para respirar ao lado do menu */
+@media (min-width: 1024px) and (max-width: 1239px) {
+  .sn-pagelogo.for-desktop { width: 156px; }
+}
+@media (min-width: 1240px) {
+  .sn-link { padding: 0 14px; }
+  .sn-cta-short,
+  .sn-actions .sn-cta-short { display: none; }
+  .sn-cta-long { display: inline; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sn,
+  .sn *,
+  .sn *::before,
+  .sn *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}
