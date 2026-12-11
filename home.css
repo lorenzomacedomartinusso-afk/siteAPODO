@@ -17,6 +17,26 @@
 }
 .home-topo .pg-lead { max-width: 38em; margin-left: auto; margin-right: auto; }
 .home-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+/* linha discreta do 24h, logo abaixo dos botões */
+.home-24h {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 10px;
+  margin: 22px 0 0;
+  font-size: 0.9rem;
+  color: rgba(246, 242, 236, 0.72);
+}
+.home-24h-txt { display: inline-flex; align-items: center; gap: 10px; }
+.home-24h-sep { color: rgba(246, 242, 236, 0.35); }
+.home-24h a {
+  color: var(--pg-gold);
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 174, 108, 0.45);
+  text-underline-offset: 3px;
+}
+.home-24h a:hover { color: #EEBF85; text-decoration-color: currentColor; }
 
 .home-janela-wrap { position: relative; z-index: 2; margin-top: 48px; margin-bottom: -200px; }
 .home-janela {
@@ -397,6 +417,9 @@
 }
 @media (max-width: 600px) {
   .home-acoes .pg-btn { flex: 1 1 100%; }
+  .home-24h { flex-direction: column; gap: 6px; }
+  .home-24h-sep { display: none; }
+  .home-24h-extra { display: none; }
   .home-car--pac .home-car-trilho > li { width: 62%; }
   .home-car--est .home-car-trilho > figure { width: 82%; }
   .home-car--rev .home-car-trilho > .pac-review { width: 86%; }
