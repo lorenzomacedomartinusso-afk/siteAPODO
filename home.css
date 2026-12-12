@@ -359,7 +359,7 @@
 .home-rev-todas svg { width: 16px; height: 16px; }
 .home-rev-todas:hover { color: var(--pg-ink); }
 .home-car--rev { margin-top: 18px; }
-.home-car--rev .home-car-trilho { gap: 18px; }
+.home-car--rev .home-car-trilho { gap: 18px; align-items: flex-start; } /* cada cartão com a altura do próprio texto */
 .home-car--rev .home-car-trilho > .pac-review { width: calc((100% - 2 * 18px) / 3); margin: 0; }
 .home-pacientes-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px; }
 
