@@ -243,7 +243,8 @@
 .pac-nota-txt { display: grid; gap: 4px; font-size: 0.9rem; color: var(--pg-mist); }
 .pac-nota-txt .pac-estrelas { font-size: 1.15rem; }
 .pac-av-nota { margin: 18px 0 26px; font-size: 0.95rem; line-height: 1.65; color: var(--pg-mist); }
-.pac-av-lista { columns: 2; column-gap: 18px; }
+/* grade, e não colunas: abrir um "Ler mais" não muda os outros cartões de lugar */
+.pac-av-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; column-gap: 18px; }
 .pac-review {
   break-inside: avoid;
   margin: 0 0 18px;
@@ -266,6 +267,27 @@
 .pac-review-nota .pac-review-data { font-size: 0.82rem; color: var(--pg-mist); }
 .pac-review-trad { display: block; margin-top: 8px; font-size: 0.78rem; font-style: italic; color: var(--pg-mist); }
 .pac-review p { margin: 0; font-size: 1rem; line-height: 1.65; color: var(--pg-text); }
+.pac-review-texto.is-curto { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--linhas, 5); line-clamp: var(--linhas, 5); overflow: hidden; }
+.pac-ler-mais {
+  display: block;
+  margin: 4px 0 0;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--pg-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--pg-gold-soft);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.pac-ler-mais[hidden] { display: none; }
+.pac-ler-mais:hover { text-decoration-color: var(--pg-gold-dark); }
+.pac-ler-mais:focus-visible { outline: 2px solid var(--pg-gold-dark); outline-offset: 3px; border-radius: 4px; }
+.pac-ler-mais ~ .pac-review-link { margin-top: 8px; }
 /* verificação: link de cada avaliação, resposta do doutor, botões do perfil */
 img.pac-avatar { object-fit: cover; }
 .pac-review-link {
@@ -321,7 +343,7 @@ a.pac-review-link:hover { color: var(--pg-ink); text-decoration: underline; text
 @media (max-width: 768px) {
   .pac-av-resumo { text-align: center; }
   .pac-nota { justify-content: center; }
-  .pac-av-lista { columns: 1; }
+  .pac-av-lista { grid-template-columns: minmax(0, 1fr); }
   .pac-av-lista:not(.is-open) > .pac-review:nth-child(n+5) { display: none; }
   .pac-av-mais { display: flex; justify-content: center; margin-top: 8px; }
 }
