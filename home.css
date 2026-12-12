@@ -296,7 +296,7 @@
 .home-estrutura { background: var(--pg-light); padding: 110px 0; }
 .home-car--est .home-car-trilho > figure {
   position: relative;
-  width: calc((100% - 2 * 14px) / 2.6);
+  width: calc((100% - 2 * 14px) / 2.2);
   margin: 0;
   overflow: hidden;
   border-radius: 22px;
@@ -350,7 +350,7 @@
 .home-car-btn:hover:not(:disabled) { border-color: var(--pg-gold); background: var(--pg-gold); color: var(--pg-navy); }
 .home-car-btn:focus-visible { outline: 2px solid var(--pg-gold); outline-offset: 3px; }
 .home-car-btn:disabled { opacity: 0.35; cursor: default; }
-.home-car--pac .home-car-trilho > li { width: calc((100% - 3 * 14px) / 4); }
+.home-car--pac .home-car-trilho > li { width: calc((100% - 3 * 14px) / 3.2); }
 .home-car--pac img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; }
 .home-rev-topo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 20px; margin-top: 64px; }
 .home-rev-titulo { margin: 0; font-family: var(--pg-serif); font-size: 1.9rem; font-weight: 600; line-height: 1.2; color: var(--pg-ink); }
@@ -394,8 +394,8 @@
   .home-casos { grid-template-columns: minmax(0, 1fr); max-width: 460px; margin-left: auto; margin-right: auto; }
   /* carrosséis no tablet e no celular: vão de ponta a ponta da tela */
   .home-car-trilho { margin: 0 -20px; padding-left: 20px; padding-right: 20px; scroll-padding-left: 20px; }
-  .home-car--pac .home-car-trilho > li { width: calc((100% - 2 * 14px) / 2.6); }
-  .home-car--est .home-car-trilho > figure { width: 62%; }
+  .home-car--pac .home-car-trilho > li { width: calc((100% - 2 * 14px) / 2.1); }
+  .home-car--est .home-car-trilho > figure { width: 70%; }
   .home-car--rev .home-car-trilho > .pac-review { width: calc((100% - 18px) / 1.6); }
 }
 @media (max-width: 768px) {
@@ -420,8 +420,8 @@
   .home-24h { flex-direction: column; gap: 6px; }
   .home-24h-sep { display: none; }
   .home-24h-extra { display: none; }
-  .home-car--pac .home-car-trilho > li { width: 62%; }
-  .home-car--est .home-car-trilho > figure { width: 82%; }
+  .home-car--pac .home-car-trilho > li { width: 74%; }
+  .home-car--est .home-car-trilho > figure { width: 89%; }
   .home-car--rev .home-car-trilho > .pac-review { width: 86%; }
   .home-rev-topo { justify-content: center; text-align: center; margin-top: 48px; }
   .home-porque-grid { grid-template-columns: minmax(0, 1fr); }
