@@ -22,12 +22,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/images/logo.png" />
-  <link rel="preload" as="image" href="assets/images/home/doutor-mesa.jpg" />
+  <link rel="preload" as="image" href="assets/video/consultorio-provisorio.jpg" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="pages.css" />
   <link rel="stylesheet" href="navbar.css?v=9" />
   <link rel="stylesheet" href="tratamento.css?v=3" />
-  <link rel="stylesheet" href="paginas.css?v=6" />
+  <link rel="stylesheet" href="paginas.css?v=7" />
   <link rel="stylesheet" href="home.css?v=7" />
 </head>
 <body>
@@ -46,15 +46,12 @@
         <a class="pg-btn pg-btn--gold" id="cta-hero-agendar" href="https://wa.me/5511978201000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>Agendar avaliação</a>
         <a class="pg-btn pg-btn--line" id="cta-hero-ligar" href="tel:+5511978201000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>Ligar: (11) 97820-1000</a>
       </div>
-      <p class="home-24h"><span class="home-24h-txt"><span class="ct-ponto" aria-hidden="true"></span>Atendimento 24 horas, todos os dias<span class="home-24h-extra">, inclusive feriados</span></span><span class="home-24h-sep" aria-hidden="true">·</span><a href="tratamentos/emergencia-24h.html" id="cta-hero-24h">Atendimento de urgência</a></p>
+      <p class="home-24h"><span class="home-24h-txt"><span class="ct-ponto" aria-hidden="true"></span><span>Atendimento 24 horas, todos os dias<span class="home-24h-extra">, inclusive feriados</span></span></span><span class="home-24h-sep" aria-hidden="true">·</span><a href="tratamentos/emergencia-24h.html" id="cta-hero-24h">Atendimento de urgência</a></p>
     </div>
     <div class="container home-janela-wrap">
       <figure class="home-janela">
-        <div class="home-janela-fotos">
-          <img src="assets/images/home/recepcao.jpg" alt="Recepção da Alphaville Odontologia, com poltronas azuis" width="768" height="1024" />
-          <img src="assets/images/home/doutor-mesa.jpg" alt="Dr. Eduardo Martinusso sorrindo em sua sala no consultório" width="1000" height="876" fetchpriority="high" />
-          <img src="assets/images/home/consultorio.jpg" alt="Consultório com cadeira odontológica azul" width="768" height="1024" />
-        </div>
+        <video class="home-video" id="home-video" src="assets/video/consultorio-provisorio.mp4" poster="assets/video/consultorio-provisorio.jpg" muted loop playsinline preload="auto" aria-label="Vídeo: recepção, cantinho do café, consultório e o Dr. Eduardo na Alphaville Odontologia"></video>
+        <button type="button" class="home-video-btn" id="home-video-btn" aria-label="Pausar o vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/></svg></button>
         <a class="home-selo home-selo--nota" href="pacientes.html#avaliacoes"><svg class="home-selo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="pac-estrelas" aria-hidden="true">★★★★★</span>5,0 no Google</a>
         <span class="home-selo home-selo--individual">Só você e o especialista na sala</span>
       </figure>
@@ -233,7 +230,7 @@
       <h2 class="reviews-title-new" data-aos="fade-up" style="text-align: center;">Um consultório pensado para o seu <span class="gold-text-italic">conforto</span></h2>
       <div class="home-car home-car--est" data-hc data-aos="fade-up">
         <div class="home-car-trilho" tabindex="0" role="region" aria-label="Fotos da estrutura da clínica">
-          <figure><img src="assets/images/home/recepcao.jpg" alt="Recepção com poltronas azuis e luminária dourada" width="768" height="1024" loading="lazy" /><figcaption>Recepção</figcaption></figure>
+          <figure><img src="assets/images/home/recepcao.jpg" alt="Recepção com poltronas de madeira e luminária dourada" width="768" height="1024" loading="lazy" /><figcaption>Recepção</figcaption></figure>
           <figure><img src="assets/images/home/consultorio.jpg" alt="Consultório com cadeira odontológica azul" width="768" height="1024" loading="lazy" /><figcaption>Consultório</figcaption></figure>
           <figure><img src="assets/images/home/cafe.jpg" alt="Cantinho do café na recepção" width="768" height="1024" loading="lazy" /><figcaption>Cantinho do café</figcaption></figure>
           <figure><img src="assets/images/home/escritorio.jpg" alt="Sala do Dr. Eduardo, com quadros de dentes na parede" width="768" height="1024" loading="lazy" /><figcaption>Sala do Dr. Eduardo</figcaption></figure>
@@ -298,141 +295,270 @@
       </div>
       <div class="home-rev-topo">
         <h3 class="home-rev-titulo"><span class="pac-estrelas" aria-hidden="true">★★★★★</span>5,0 no Google</h3>
-        <a class="home-rev-todas" href="pacientes.html#avaliacoes">Ver todas as avaliações <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <a class="home-rev-todas" id="cta-home-google" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver todas no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
       </div>
       <div class="home-car home-car--rev" data-hc>
         <div class="home-car-trilho" tabindex="0" role="region" aria-label="Avaliações de pacientes no Google">
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#4285F4" aria-hidden="true">D</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/luis-serdeiro.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
-                <p class="pac-review-nome">Davi Hammer</p>
+                <p class="pac-review-nome">Luís Serdeiro</p>
+                <span class="pac-review-info">11 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Dr. Eduardo super simpático e me salvou na emergência. Super recomendo!</p>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2026-11-20">há 3 semanas</time></div>
+            <p>O médico é incrível, eu tinha um problema urgente para resolver antes da minha viagem de volta ao exterior. A resposta à consulta via WhatsApp…</p>
+            <span class="pac-review-trad">Traduzido do inglês pelo Google</span>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ler mais no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#EA4335" aria-hidden="true">S</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/tatiana-macedo.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">tatiana macedo</p>
+                <span class="pac-review-info">6 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Suuuper recomendo.<br />ATENCIIOSO E muito profissional</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/sergio-almeida.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
                 <p class="pac-review-nome">Sergio Almeida</p>
+                <span class="pac-review-info">1 avaliação</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
             <p>Estou muito satisfeito com o tratamento de clareamento que fiz com o Dr Eduardo. Recomendo</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#FBBC05" aria-hidden="true">T</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/davi-hammer.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
-                <p class="pac-review-nome">Tatiana Macedo Moura Neves</p>
+                <p class="pac-review-nome">Davi Hammer</p>
+                <span class="pac-review-info">Local Guide · 105 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Suuuper recomendo. ATENCIIOSO E muito profissional</p>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Dr. Eduardo super simpático e me salvou na emergência. Super recomendo!</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#34A853" aria-hidden="true">R</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/fabiola-fabi.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
-                <p class="pac-review-nome">Rafael Moreira</p>
+                <p class="pac-review-nome">Fabiola Fabi</p>
+                <span class="pac-review-info">4 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Excelente atendimento! Fui atendido pelo Dr Eduardo, foi claro e rápido no atendimento! Vale a pena.</p>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11" data-editado="1">Editado há 2 anos</time></div>
+            <p>Fui atendida em um domingo a noite, excelente profissional, tanto que iniciei um tratamento e fiquei muito satisfeita com o resultado,…</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ler mais no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#C2185B" aria-hidden="true">A</span>
-              <div>
-                <p class="pac-review-nome">Andrea Nascimento</p>
-              </div>
-              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-            </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Adorei o atendimento ! Dr Eduardo é ótimo !</p>
-          </article>
-          <article class="pac-review">
-            <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#7B1FA2" aria-hidden="true">M</span>
-              <div>
-                <p class="pac-review-nome">Maria Luisa Neves</p>
-              </div>
-              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-            </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>No meio da madrugada senti dor e ele me atendeu com todo respeito e gentileza!!! indico muito</p>
-          </article>
-          <article class="pac-review">
-            <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#FF5722" aria-hidden="true">T</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/t.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
                 <p class="pac-review-nome">T</p>
+                <span class="pac-review-info">Local Guide · 130 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Faço questão de avaliar o atendimento do Dr. Eduardo!!! Cheguei ao consultório com muita dor!!!! Fui atendida prontamente com muito profissionalismo e carinho!!!!!</p>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Faço questão de avaliar o atendimento do Dr. Eduardo!!! Cheguei ao consultório com muita dor!!!! Fui atendida prontamente com muito…</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ler mais no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#1976D2" aria-hidden="true">G</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/rafael-moreira.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
-                <p class="pac-review-nome">Gabriel Moura Neves</p>
+                <p class="pac-review-nome">Rafael Moreira</p>
+                <span class="pac-review-info">3 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Excelente atendimento do Dr. Eduardo! Fui num sábado a noite depois de quebrar o dente comendo pipoca no cinema. Fui super bem atendido e o dente foi resolvido na mesma noite!</p>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Excelente atendimento! Fui atendido pelo Dr Eduardo, foi claro e rápido no atendimento! Me arrependo de não ter conhecido antes. Vale a pena.</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#0097A7" aria-hidden="true">H</span>
-              <div>
-                <p class="pac-review-nome">Hellen Rodrigues</p>
-              </div>
-              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-            </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Dr. Eduardo me atendeu em um sábado a noite, super atencioso e cuidadoso. Excelente profissional! Ainda bem que ele atende 24hrs aqui na regiao!</p>
-          </article>
-          <article class="pac-review">
-            <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#6A1B9A" aria-hidden="true">C</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/caroline-oliveira.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
                 <p class="pac-review-nome">Caroline Oliveira</p>
+                <span class="pac-review-info">2 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2025-12-11">há 1 ano</time></div>
             <p>Dr. Eduardo Martinusso é um excelente profissional, super atencioso e detalhista, muito correto. Preço justo e atendimento rápido.</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#2E7D32" aria-hidden="true">L</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/lucas-ramos.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Lucas ramos</p>
+                <span class="pac-review-info">11 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2025-12-11">há 1 ano</time></div>
+            <p>Excelente! Dr Eduardo me atendeu super bem, além de resolver o problema é me orientar foi super didático sobre os problemas. Podem confiar</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/rodrigo-macedo.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Rodrigo Macedo</p>
+                <span class="pac-review-info">10 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2026-11-20">há 3 semanas</time></div>
+            <p>Profissional experiente, ambiente limpo e organizado e equipamentos bons. Recomendo.</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/elzi-salgado.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Elzi Salgado</p>
+                <span class="pac-review-info">3 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2026-11-11">há 1 mês</time></div>
+            <p>Excelente profissional. Atendeu todas minhas expectativas.</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/ostelina-macedo.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Ostelina Macedo</p>
+                <span class="pac-review-info">1 avaliação</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2026-11-20">há 3 semanas</time></div>
+            <p>Fui atendida pelo Dr Eduardo Martinusso.<br />Super recomendo,excelente profissional,ética e preciso!!</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/rebeca-cardillo.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">REBECA CARDILLO</p>
+                <span class="pac-review-info">4 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2025-12-11">há 1 ano</time></div>
+            <p>Profissional excepcional!</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/luan-cardillo.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
                 <p class="pac-review-nome">Luan Cardillo</p>
+                <span class="pac-review-info">Local Guide · 18 avaliações</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
             <p>Adorei o atendimento do Dr.Eduardo, muito bom!</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
           <article class="pac-review">
             <div class="pac-review-topo">
-              <span class="pac-avatar" style="background:#E65100" aria-hidden="true">E</span>
+              <img class="pac-avatar" src="assets/images/avaliacoes/andrea-nascimento.jpg" alt="" width="42" height="42" loading="lazy" />
               <div>
-                <p class="pac-review-nome">Elizete Rodrigues</p>
+                <p class="pac-review-nome">andrea nascimento11</p>
+                <span class="pac-review-info">1 avaliação</span>
               </div>
               <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
             </div>
-            <span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span>
-            <p>Excelente atendimento do Dr. Eduardo. Prestou-me socorro de prontidão, em um dia que eu estava com uma dor de dente insuportável. Conseguiu um encaixe e esclareceu todas as minhas dúvidas. Super recomendo.</p>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Adorei o atendimento ! Dr Eduardo é ótimo !</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/maria-luisa-neves.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Maria Luisa Neves</p>
+                <span class="pac-review-info">11 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>No meio da madrugada senti dor e ele me atendeu com todo respeito e gentileza!!! indico muito</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/enzo-marques.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">enzo marques</p>
+                <span class="pac-review-info">1 avaliação</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2026-10-11" data-editado="1">Editado há 2 meses</time></div>
+            <p>Dr Eduardo, excelente profissional, me recebeu as 23 horas de braços abertos, muito simpático e tirou minha dor! Muito grato.</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ver no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/gabriel-moura-neves.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Gabriel Moura Neves</p>
+                <span class="pac-review-info">Local Guide · 158 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Excelente atendimento do Dr. Eduardo! Fui num sábado a noite depois de quebrar o dente comendo pipoca no cinema, estava muito preocupado…</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ler mais no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/tatiana-mika.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Tatiana Mika</p>
+                <span class="pac-review-info">1 avaliação</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2025-12-11">há 1 ano</time></div>
+            <p>Minha filha estava com muita dor, arrisquei e fui positivamente surpreendida: desde o atendimento cordial, respeitoso a higiene do local.…</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ler mais no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </article>
+          <article class="pac-review">
+            <div class="pac-review-topo">
+              <img class="pac-avatar" src="assets/images/avaliacoes/hellen-rodrigues.jpg" alt="" width="42" height="42" loading="lazy" />
+              <div>
+                <p class="pac-review-nome">Hellen Rodrigues</p>
+                <span class="pac-review-info">Local Guide · 15 avaliações</span>
+              </div>
+              <svg class="pac-review-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <div class="pac-review-nota"><span class="pac-estrelas" role="img" aria-label="5 estrelas">★★★★★</span><time class="pac-review-data" datetime="2024-12-11">há 2 anos</time></div>
+            <p>Dr. Eduardo me atendeu em um sábado a noite, super atencioso e cuidadoso. Excelente profissional e o consultório super equipado! Foi possível…</p>
+            <a class="pac-review-link" href="https://maps.app.goo.gl/t3S4bqvSZDt36Vfc8" target="_blank" rel="noopener">Ler mais no Google <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
         </div>
         <div class="home-car-controles"><button type="button" class="home-car-btn home-car-ant" aria-label="Ver anteriores (avaliações)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button><button type="button" class="home-car-btn home-car-prox" aria-label="Ver próximas (avaliações)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div>
@@ -559,6 +685,23 @@
       }
       if (!calmo) { v.play().then(function () { marca(true); }).catch(function () { marca(false); }); } else { marca(false); }
       b.addEventListener('click', function () { if (v.paused) { v.play(); marca(true); } else { v.pause(); marca(false); } });
+    })();
+  </script>
+  <!-- avaliações: recalcula o "há X" a partir da data aproximada (como o Google mostra) -->
+  <script>
+    (function () {
+      function rel(iso) {
+        var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+        var d = Math.round((hoje - new Date(iso + 'T00:00:00')) / 864e5);
+        if (d < 1) return 'hoje';
+        if (d < 7) return d === 1 ? 'há 1 dia' : 'há ' + d + ' dias';
+        if (d < 30) { var s = Math.floor(d / 7); return s === 1 ? 'há 1 semana' : 'há ' + s + ' semanas'; }
+        if (d < 365) { var m = Math.max(1, Math.floor(d / 30.44)); return m === 1 ? 'há 1 mês' : 'há ' + m + ' meses'; }
+        var a = Math.floor(d / 365); return a === 1 ? 'há 1 ano' : 'há ' + a + ' anos';
+      }
+      Array.prototype.forEach.call(document.querySelectorAll('time.pac-review-data[datetime]'), function (t) {
+        t.textContent = (t.getAttribute('data-editado') ? 'Editado ' : '') + rel(t.getAttribute('datetime'));
+      });
     })();
   </script>
 

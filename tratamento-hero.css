@@ -32,6 +32,9 @@
      a folga de 2px deixa o degradê cobrir a borda */
   overflow: clip;
   overflow-clip-margin: 2px;
+  /* some com os últimos pixels da moldura, que viravam uma linha fina */
+  -webkit-mask-image: linear-gradient(0deg, transparent 1px, #000 8px);
+          mask-image: linear-gradient(0deg, transparent 1px, #000 8px);
 }
 .hi-photo img {
   display: block;
@@ -50,7 +53,7 @@
     rgba(2, 11, 28, 0.6) 0%,
     rgba(2, 11, 28, 0.25) 28%,
     rgba(2, 11, 28, 0.7) 60%,
-    var(--hi-ink) 100%);
+    var(--hi-ink) 97%); /* fecha antes do fim: sem linha na borda da foto */
 }
 .hi-caption {
   display: none;
@@ -268,13 +271,15 @@
     left: auto;
     width: 46%;
     height: auto;
+    -webkit-mask-image: linear-gradient(90deg, transparent 1px, #000 8px);
+            mask-image: linear-gradient(90deg, transparent 1px, #000 8px);
   }
   .hi-photo img { object-position: 50% 50%; }
   .hi-photo::after {
     left: -2px; /* cobre a borda da foto e evita uma linha fina na emenda */
     background:
       linear-gradient(90deg,
-        var(--hi-ink) 0%,
+        var(--hi-ink) 1.5%,
         rgba(2, 11, 28, 0.94) 6%,
         rgba(2, 11, 28, 0.82) 12%,
         rgba(2, 11, 28, 0.62) 20%,

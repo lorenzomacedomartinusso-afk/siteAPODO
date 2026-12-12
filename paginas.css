@@ -259,6 +259,12 @@
 .pac-review-data { font-size: 0.8rem; color: var(--pg-mist); }
 .pac-review-g { width: 20px; height: 20px; margin-left: auto; flex: none; }
 .pac-review .pac-estrelas { display: block; margin: 14px 0 8px; font-size: 0.95rem; }
+/* como no Google: "Local Guide · N avaliações" sob o nome; estrelas e data na mesma linha */
+.pac-review-info { display: block; font-size: 0.8rem; line-height: 1.35; color: var(--pg-mist); }
+.pac-review-nota { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 14px 0 8px; }
+.pac-review-nota .pac-estrelas { display: inline; margin: 0; }
+.pac-review-nota .pac-review-data { font-size: 0.82rem; color: var(--pg-mist); }
+.pac-review-trad { display: block; margin-top: 8px; font-size: 0.78rem; font-style: italic; color: var(--pg-mist); }
 .pac-review p { margin: 0; font-size: 1rem; line-height: 1.65; color: var(--pg-text); }
 /* verificação: link de cada avaliação, resposta do doutor, botões do perfil */
 img.pac-avatar { object-fit: cover; }
