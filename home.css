@@ -29,7 +29,6 @@
   color: rgba(246, 242, 236, 0.72);
 }
 .home-24h-txt { display: inline-flex; align-items: center; gap: 10px; }
-.home-24h-sep { color: rgba(246, 242, 236, 0.35); }
 .home-24h a {
   color: var(--pg-gold);
   text-decoration: underline;
@@ -419,7 +418,6 @@
 @media (max-width: 600px) {
   .home-acoes .pg-btn { flex: 1 1 100%; }
   .home-24h { flex-direction: column; gap: 6px; }
-  .home-24h-sep { display: none; }
   /* no celular, duas linhas com a bolinha junto do texto */
   .home-24h-txt { display: block; text-align: center; line-height: 1.5; }
   .home-24h-txt .ct-ponto { display: inline-block; margin-right: 10px; vertical-align: 1px; }
