@@ -240,8 +240,10 @@
   background: var(--pg-cream);
 }
 .pac-nota-num { font-family: var(--pg-serif); font-size: 3.6rem; font-weight: 600; line-height: 0.9; color: var(--pg-ink); }
-.pac-nota-txt { display: grid; gap: 4px; font-size: 0.9rem; color: var(--pg-mist); }
-.pac-nota-txt .pac-estrelas { font-size: 1.15rem; }
+.pac-nota-txt { display: grid; gap: 8px; text-align: left; padding-left: 20px; border-left: 1px solid rgba(229, 174, 108, 0.45); font-size: 0.95rem; color: var(--pg-text); }
+.pac-nota-g { display: inline-flex; align-items: center; gap: 8px; line-height: 1.3; }
+.pac-nota-g svg { width: 20px; height: 20px; flex: none; }
+.pac-nota-txt .pac-estrelas { font-size: 1.25rem; line-height: 1; }
 .pac-av-nota { margin: 18px 0 26px; font-size: 0.95rem; line-height: 1.65; color: var(--pg-mist); }
 /* grade, e não colunas: abrir um "Ler mais" não muda os outros cartões de lugar */
 .pac-av-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; column-gap: 18px; }

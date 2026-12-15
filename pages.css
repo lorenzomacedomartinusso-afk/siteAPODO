@@ -1783,6 +1783,8 @@
   gap: 28px;
 }
 
+.treatments-hub-grid > :first-child { grid-column: 1 / -1; } /* 7 cards: emergency takes the first row */
+
 .treatment-hub-card {
   background: #fff;
   border: 1px solid rgba(1, 14, 48, 0.06);

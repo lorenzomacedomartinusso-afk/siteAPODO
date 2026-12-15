@@ -21,7 +21,7 @@
     return currentPath.includes('tratamento') || currentPath.includes('emergencia') ||
       currentPath.includes('clinico') || currentPath.includes('estetica') ||
       currentPath.includes('implante') || currentPath.includes('canal') ||
-      currentPath.includes('clareamento') || currentPath.includes('ortodontia') ||
+      currentPath.includes('clareamento') ||
       currentPath.includes('protese') || window.location.pathname.includes('/tratamentos/');
   }
 
@@ -41,7 +41,6 @@
       { href: `${basePath}tratamentos/odontologia-estetica.html`, label: 'Odontologia Estética', text: 'Lentes, facetas e design do sorriso' },
       { href: `${basePath}tratamentos/tratamento-de-canal.html`, label: 'Tratamento de Canal', text: 'Trata a infecção e preserva o dente' },
       { href: `${basePath}tratamentos/clareamento-dental.html`, label: 'Clareamento Dental', text: 'Dentes mais claros, com segurança' },
-      { href: `${basePath}tratamentos/ortodontia.html`, label: 'Ortodontia', text: 'Alinhadores e aparelhos estéticos' },
       { href: `${basePath}tratamentos/protese-dentaria.html`, label: 'Prótese Dentária', text: 'Fixas, removíveis e sobre implantes' },
     ];
     const visaoGeral = `${basePath}tratamentos.html`;
@@ -362,7 +361,6 @@
             <a href="${basePath}tratamentos/emergencia-24h.html" class="footer-nav-link">Emergência 24h</a>
             <a href="${basePath}tratamentos/implantes-dentarios.html" class="footer-nav-link">Implantes Dentários</a>
             <a href="${basePath}tratamentos/clareamento-dental.html" class="footer-nav-link">Clareamento Dental</a>
-            <a href="${basePath}tratamentos/ortodontia.html" class="footer-nav-link">Ortodontia</a>
             <a href="${basePath}tratamentos/odontologia-estetica.html" class="footer-nav-link">Odontologia Estética</a>
             <a href="${basePath}tratamentos/protese-dentaria.html" class="footer-nav-link">Prótese Dentária</a>
           </div>

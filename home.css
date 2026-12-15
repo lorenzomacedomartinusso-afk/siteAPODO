@@ -181,7 +181,8 @@
 .home-trat-seta { display: inline-flex; align-items: center; gap: 6px; font-size: 0.86rem; font-weight: 600; color: var(--pg-gold-dark); }
 .home-trat-seta svg { width: 16px; height: 16px; transition: transform 0.25s ease; }
 .home-trat-card:hover .home-trat-seta svg { transform: translateX(4px); }
-.home-trat-card.is-urgencia { border-color: var(--pg-navy); background: var(--pg-navy); color: var(--pg-ivory); }
+/* 7 tratamentos: a emergência ocupa 2 espaços e a grade fecha sem buraco */
+.home-trat-card.is-urgencia { grid-column: span 2; border-color: var(--pg-navy); background: var(--pg-navy); color: var(--pg-ivory); }
 .home-trat-card.is-urgencia:hover { color: var(--pg-ivory); }
 .home-trat-card.is-urgencia .home-trat-ic { background: rgba(229, 174, 108, 0.14); color: var(--pg-gold); }
 .home-trat-card.is-urgencia p { color: rgba(246, 242, 236, 0.7); }

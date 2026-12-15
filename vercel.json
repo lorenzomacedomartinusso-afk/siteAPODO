@@ -1,5 +1,15 @@
 {
   "rewrites": [
-    { "source": "/home", "destination": "/" }
+    {
+      "source": "/home",
+      "destination": "/"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/tratamentos/ortodontia.html",
+      "destination": "/tratamentos.html",
+      "permanent": false
+    }
   ]
 }

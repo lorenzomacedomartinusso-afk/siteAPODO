@@ -238,6 +238,8 @@
   padding: 0;
   list-style: none;
 }
+/* a emergência ocupa a linha inteira: os outros 6 formam 3 pares */
+.sn-grid > li:first-child { grid-column: 1 / -1; }
 .sn-item {
   display: block;
   padding: 12px 14px;
