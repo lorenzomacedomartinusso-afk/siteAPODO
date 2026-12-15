@@ -9,6 +9,7 @@
 .hi {
   --hi-ink: #020B1C;
   --hi-gold: #E5AE6C;
+  --hi-urgente: #FFAE3D; /* âmbar vivo: só para a urgência 24h, sobre o azul-escuro */
   --hi-ivory: #F6F2EC;
   --hi-mist: #B3BACA;
   --hi-line: rgba(229, 174, 108, 0.34);
@@ -144,6 +145,8 @@
 }
 
 /* ---------- Título ---------- */
+/* parte do título em destaque (página 24h) */
+.hi-destaque { color: var(--hi-urgente); }
 .hi-title {
   margin: 18px 0 0;
   font-family: 'Cormorant Garamond', Georgia, serif;

@@ -419,7 +419,10 @@
   .home-acoes .pg-btn { flex: 1 1 100%; }
   .home-24h { flex-direction: column; gap: 6px; }
   .home-24h-sep { display: none; }
-  .home-24h-extra { display: none; }
+  /* no celular, duas linhas com a bolinha junto do texto */
+  .home-24h-txt { display: block; text-align: center; line-height: 1.5; }
+  .home-24h-txt .ct-ponto { display: inline-block; margin-right: 10px; vertical-align: 1px; }
+  .home-24h-l2 { display: block; }
   .home-car--pac .home-car-trilho > li { width: 74%; }
   .home-car--est .home-car-trilho > figure { width: 89%; }
   .home-car--rev .home-car-trilho > .pac-review { width: 86%; }
