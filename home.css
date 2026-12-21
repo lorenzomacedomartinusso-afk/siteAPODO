@@ -278,7 +278,7 @@
 .home-doutor .reviews-title-new { margin-bottom: 10px; }
 .home-doutor-cro { display: block; margin: 0 0 22px; font-size: 0.85rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--pg-gold-dark); }
 .home-doutor-texto { margin: 0 0 26px; font-size: 1.05rem; line-height: 1.8; color: var(--pg-text); }
-.home-equipe { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 30px; padding: 0; list-style: none; }
+.home-equipe { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin: 0 0 30px; padding: 0; list-style: none; }
 .home-equipe li {
   display: flex;
   align-items: center;

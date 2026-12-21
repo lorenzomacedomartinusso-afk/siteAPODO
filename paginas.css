@@ -1039,7 +1039,7 @@ a.pac-review-link:hover { color: var(--pg-ink); text-decoration: underline; text
 /* equipe: retratos em arco */
 .sb-equipe { background: var(--pg-light); padding: 100px 0; }
 .sb-equipe .section-subtitle { color: var(--pg-mist); }
-.sb-equipe-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; max-width: 1040px; margin: 8px auto 0; }
+.sb-equipe-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; max-width: 680px; margin: 8px auto 0; }
 .sb-membro { margin: 0; text-align: center; }
 .sb-membro img {
   display: block;
