@@ -185,11 +185,20 @@ document.addEventListener('DOMContentLoaded', function () {
       return Math.max(0, slides.length - cachedSlidesVisible);
     }
 
+    // fotos com data-src: baixa só as que estão perto de aparecer
+    function loadImages(from, to) {
+      for (let i = from; i < Math.min(slides.length, to); i++) {
+        const img = slides[i].querySelector('img[data-src]');
+        if (img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+      }
+    }
+
     function goTo(index, isManual = false) {
       const total = totalPositions();
       current = Math.max(0, Math.min(index, total));
       const slideW = 100 / cachedSlidesVisible;
       track.style.transform = `translate3d(-${current * slideW}%, 0, 0)`;
+      loadImages(current, current + cachedSlidesVisible + 6);
       updateDotsState(isManual);
     }
 
@@ -250,6 +259,10 @@ document.addEventListener('DOMContentLoaded', function () {
     }, { threshold: 0.1 });
 
     observer.observe(outer);
+
+    // com a página já aberta, completa as 10 primeiras em segundo plano
+    if (document.readyState === 'complete') loadImages(0, 10);
+    else window.addEventListener('load', () => loadImages(0, 10));
 
     setSlideWidths();
     buildDots();

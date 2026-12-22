@@ -11,5 +11,16 @@
       "destination": "/tratamentos.html",
       "permanent": false
     }
+  ],
+  "headers": [
+    {
+      "source": "/assets/images/mural/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
   ]
 }

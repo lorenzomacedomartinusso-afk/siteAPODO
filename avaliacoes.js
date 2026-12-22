@@ -12,11 +12,23 @@
       a.disabled = t.scrollLeft <= 8;
       p.disabled = t.scrollLeft >= t.scrollWidth - t.clientWidth - 8;
     }
+    // fotos: 5 vêm com a página; ao terminar de abrir, completa as 10 primeiras em segundo
+    // plano; depois, vai baixando sempre 6 à frente (e 2 atrás) de onde a pessoa está
+    function baixa(im) { im.src = im.getAttribute('data-src'); im.removeAttribute('data-src'); }
+    function primeiras() { Array.prototype.slice.call(t.querySelectorAll('img'), 0, 10).forEach(function (im) { if (im.hasAttribute('data-src')) baixa(im); }); }
+    function adianta() {
+      var p1 = passo(), x0 = t.getBoundingClientRect().left;
+      Array.prototype.forEach.call(t.querySelectorAll('img[data-src]'), function (im) {
+        var r = im.getBoundingClientRect();
+        if (r.right - x0 > -2 * p1 && r.left - x0 < t.clientWidth + 6 * p1) baixa(im);
+      });
+    }
     function anda(n) { t.scrollBy({ left: n * passo(), behavior: calmo ? 'auto' : 'smooth' }); }
     a.addEventListener('click', function () { anda(-1); });
     p.addEventListener('click', function () { anda(1); });
-    t.addEventListener('scroll', estado, { passive: true });
+    t.addEventListener('scroll', function () { estado(); adianta(); }, { passive: true });
     window.addEventListener('resize', estado);
+    if (document.readyState === 'complete') primeiras(); else window.addEventListener('load', primeiras);
     estado();
   });
   function rel(iso) {
