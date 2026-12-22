@@ -352,6 +352,9 @@
 .home-car-btn:disabled { opacity: 0.35; cursor: default; }
 .home-car--pac .home-car-trilho > li { width: calc((100% - 3 * 14px) / 3.2); }
 .home-car--pac img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; }
+/* rótulo entre as avaliações e as fotos (páginas de tratamento) */
+.reviews-eyebrow.home-car-rotulo { margin: 64px 0 0; }
+.home-car-rotulo + .home-car { margin-top: 18px; }
 .home-rev-topo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 20px; margin-top: 64px; }
 .home-rev-titulo { margin: 0; font-family: var(--pg-serif); font-size: 1.9rem; font-weight: 600; line-height: 1.2; color: var(--pg-ink); }
 .home-rev-titulo .pac-estrelas { margin-right: 10px; font-family: var(--pg-sans); font-size: 1rem; vertical-align: middle; }

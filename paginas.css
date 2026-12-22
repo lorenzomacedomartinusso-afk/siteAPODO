@@ -58,13 +58,6 @@
   text-transform: uppercase;
   color: var(--pg-gold-soft);
 }
-.pg-kicker::before,
-.pg-kicker.is-center::after {
-  content: '';
-  width: 28px;
-  height: 1px;
-  background: currentColor;
-}
 .pg-kicker.is-dark { color: var(--pg-gold-dark); }
 
 .pg-title {
