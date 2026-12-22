@@ -8,12 +8,11 @@
 
 /* ---------- 1. Topo ---------- */
 .home-topo {
-  overflow: visible;
-  padding-bottom: 0;
+  padding-bottom: 72px; /* respiro azul abaixo do vídeo */
   text-align: center;
 }
 @media (min-width: 1024px) {
-  .home-topo { padding-top: 150px; }
+  .home-topo { padding-top: 150px; padding-bottom: 112px; }
 }
 .home-topo .pg-lead { max-width: 38em; margin-left: auto; margin-right: auto; }
 .home-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
@@ -37,12 +36,23 @@
 }
 .home-24h a:hover { color: #EEBF85; text-decoration-color: currentColor; }
 
-.home-janela-wrap { position: relative; z-index: 2; margin-top: 56px; margin-bottom: -200px; }
+.home-janela-wrap { position: relative; z-index: 2; margin-top: 84px; }
+.home-video-titulo {
+  margin: 0 auto 58px;
+  font-family: var(--pg-serif);
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--pg-ivory);
+  text-wrap: balance;
+}
+.home-video-titulo em { font-style: italic; font-weight: 400; color: var(--pg-gold); }
 .home-janela {
   position: relative;
   max-width: 1100px;
   margin: 0 auto;
-  aspect-ratio: 16 / 7; /* sem overflow: o selo do Google sai pela borda de cima */
+  aspect-ratio: 16 / 9; /* formato do vídeo, para não cortar logo e legendas; sem overflow: o selo do Google sai pela borda de cima */
   border-radius: 28px;
   background: var(--pg-navy-2);
   box-shadow: 0 40px 90px rgba(2, 11, 28, 0.45);
@@ -58,11 +68,15 @@
 }
 .home-janela-fotos img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .home-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-.home-video-btn {
+.home-video-botoes { /* à direita: as legendas do vídeo ficam à esquerda */
   position: absolute;
-  left: 22px;
+  right: 22px;
   bottom: 22px;
   z-index: 3;
+  display: flex;
+  gap: 8px;
+}
+.home-video-btn {
   display: grid;
   place-items: center;
   width: 44px;
@@ -74,6 +88,18 @@
   cursor: pointer;
 }
 .home-video-btn svg { width: 18px; height: 18px; }
+.home-video-som:not(.is-ligado) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  padding: 0 18px 0 15px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+.home-video-som.is-ligado { border-color: var(--pg-gold); color: var(--pg-gold); }
 .home-selo {
   position: absolute;
   z-index: 3;
@@ -96,7 +122,7 @@
 .home-selo--nota { top: 0; left: 28px; transform: translateY(-50%); }
 
 /* ---------- 2. Números ---------- */
-.home-numeros { background: var(--pg-ivory); padding: 252px 0 40px; }
+.home-numeros { background: var(--pg-ivory); padding: 64px 0 40px; }
 .home-numeros-lista {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -402,14 +428,18 @@
   .home-car--rev .home-car-trilho > .pac-review { width: calc((100% - 18px) / 1.6); }
 }
 @media (max-width: 768px) {
-  .home-janela-wrap { margin-top: 46px; margin-bottom: -120px; }
-  .home-janela { aspect-ratio: 4 / 3; border-radius: 22px; } /* vídeo deitado: mostra 3/4 da largura dele */
+  .home-janela-wrap { margin-top: 60px; }
+  .home-video-titulo { margin-bottom: 62px; }
+  .home-janela { border-radius: 22px; }
   .home-janela-fotos { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .home-janela-fotos img:not(:nth-child(2)) { display: none; }
   .home-selo { padding: 8px 13px; font-size: 0.82rem; }
-  .home-selo--nota { left: 18px; }
-  .home-video-btn { left: 14px; bottom: 14px; }
-  .home-numeros { padding: 160px 0 30px; }
+  .home-selo--nota { left: 18px; transform: translateY(-80%); } /* quase todo fora, para não cobrir o logo no vídeo */
+  .home-video-botoes { right: 12px; bottom: 12px; }
+  .home-video-btn { width: 40px; height: 40px; }
+  .home-video-som:not(.is-ligado) { display: grid; width: 40px; padding: 0; } /* só o ícone, para não cobrir as legendas */
+  .home-video-som span { display: none; }
+  .home-numeros { padding: 46px 0 30px; }
   .home-numeros-lista { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 22px; }
   .home-numeros-lista li { flex: 0 0 33.33%; border-left: 0; padding: 0 6px; }
   .home-numeros-lista b { font-size: 2.1rem; }
