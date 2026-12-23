@@ -1,0 +1,39 @@
+# Regras do servidor da Hostinger. Na Vercel quem manda é o vercel.json:
+# ao mudar um, mude o outro.
+Options -Indexes
+DirectoryIndex index.html
+DirectorySlash Off
+
+RewriteEngine On
+RewriteBase /
+
+# Endereço de teste (qualquer um que não seja o oficial): fora do Google
+RewriteCond %{HTTP_HOST} !^(www\.)?alphavilleodontologia\.com\.br$ [NC]
+RewriteRule ^ - [E=TESTE:1]
+
+# Arquivos de trabalho e cópias antigas: não abrem no site
+RewriteRule ^(\.git|archive)(/|$) - [R=404,L]
+RewriteRule ^(vercel2|vercel_index|original_site)(\.html)?$ - [R=404,L]
+RewriteRule ^(dev-urls|extract_urls|fetch_css|find_blob|fix_[a-z_]+|generate_treatments)\.js$ - [R=404,L]
+RewriteRule ^(package|package-lock|vercel)\.json$ - [R=404,L]
+
+# Endereço antigo com ".html" vai para o novo, mantendo o ?gclid dos anúncios
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+[^\s?]+\.html[\s?]
+RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+RewriteRule ^tratamentos/ortodontia$ /tratamentos [R=302,L]
+
+# Endereço sem ".html" abre o arquivo da página
+RewriteRule ^home$ index.html [L]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.*[^/])$ $1.html [L]
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  Header set X-Robots-Tag "noindex" env=TESTE
+  Header set X-Robots-Tag "noindex" env=REDIRECT_TESTE
+</IfModule>

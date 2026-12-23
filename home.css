@@ -474,11 +474,11 @@
   .home-trat-card, .home-trat-seta svg, .home-car-btn { transition: none; }
 }
 
-/* ---------- Vídeo no celular: em pé (4:5) e de ponta a ponta da tela ---------- */
+/* ---------- Vídeo no celular: deitado, como no computador, e de ponta a ponta da tela ---------- */
 @media (max-width: 600px) {
   .home-topo { padding-bottom: 26px; } /* faixa azul fina abaixo do vídeo */
   .container.home-janela-wrap { padding: 0; }
-  .home-janela { max-width: none; aspect-ratio: 4 / 5; border-radius: 0; box-shadow: none; }
-  .home-selo--nota { left: 24px; transform: translateY(-50%); }
-  .home-video-botoes { top: 26px; right: 16px; }
+  .home-janela { max-width: none; border-radius: 0; box-shadow: none; }
+  .home-selo--nota { left: 24px; transform: translateY(-80%); } /* quase todo fora, para não cobrir o logo no vídeo */
+  .home-video-botoes { top: 12px; right: 12px; }
 }

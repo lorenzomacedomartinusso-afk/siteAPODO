@@ -90,6 +90,15 @@ document.addEventListener('DOMContentLoaded', function () {
         // Redirect to WhatsApp with form data
         const text = `Olá, meu nome é ${nome.value}. ${msg.value}. Meu telefone: ${tel.value}`;
         const waUrl = `https://wa.me/5511978201000?text=${encodeURIComponent(text)}`;
+        // Conta como clique de WhatsApp no Google Ads (o Gerenciador de Tags só vê
+        // cliques em links). O link vai sem o texto: nome, telefone e mensagem não
+        // podem ir para o Google.
+        const aviso = document.createElement('a');
+        aviso.href = 'https://wa.me/5511978201000';
+        aviso.addEventListener('click', ev => ev.preventDefault());
+        document.body.appendChild(aviso);
+        aviso.click();
+        aviso.remove();
         window.open(waUrl, '_blank');
 
         // Reset form
