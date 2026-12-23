@@ -28,7 +28,12 @@
   // ── Build Navbar ("ilha flutuante"; estilos em navbar.css) ──
   function buildNavbar() {
     const WA_URL = 'https://wa.me/5511978201000?text=Olá%2C%20gostaria%20de%20agendar%20um%20horário';
-    const TEL_URL = 'tel:+5511978201000';
+    // "Ligar" no site é só um chamariz: nunca disca, sempre abre o WhatsApp.
+    // Botões comuns: mesma mensagem do botão verde da página. "24h" e "Emergência
+    // agora?": mensagem de emergência.
+    const WA_EMERGENCIA = 'https://wa.me/5511978201000?text=Ol%C3%A1!%20Preciso%20de%20atendimento%20odontol%C3%B3gico%20de%20emerg%C3%AAncia.';
+    const flutuante = document.querySelector('a.whatsapp-float');
+    const WA_LIGAR = flutuante && flutuante.href.includes('?text=') ? flutuante.href : 'https://wa.me/5511978201000?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20cl%C3%ADnica.';
 
     const ICON_CHEV = '<svg class="sn-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>';
     const ICON_PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/></svg>';
@@ -69,7 +74,7 @@
             <ul class="sn-grid">${items}</ul>
             <div class="sn-panel-foot">
               <a href="${visaoGeral}">Ver todos os tratamentos</a>
-              <span>Emergência agora? <a href="${TEL_URL}">(11) 97820-1000</a></span>
+              <span>Emergência agora? <a href="${WA_EMERGENCIA}" target="_blank" rel="noopener">(11) 97820-1000</a></span>
             </div>
           </div>
         </li>`;
@@ -112,7 +117,7 @@
             <ul class="sn-links">${desktopLinks}</ul>
           </div>
           <div class="sn-actions">
-            <a href="${TEL_URL}" class="sn-call" aria-label="Ligar, atendimento 24 horas: (11) 97820-1000">${ICON_PHONE}<span class="sn-call-label">24h</span></a>
+            <a href="${WA_LIGAR}" target="_blank" rel="noopener" class="sn-call" aria-label="Ligar pelo WhatsApp, atendimento 24h">${ICON_PHONE}<span class="sn-call-label">24h</span></a>
             <a href="${WA_URL}" target="_blank" rel="noopener" class="sn-cta" id="nav-cta-agendar">${ICON_WA}<span class="sn-cta-short">Agendar</span><span class="sn-cta-long">Agendar consulta</span></a>
             <button type="button" class="sn-burger" aria-expanded="false" aria-controls="sn-sheet" aria-label="Abrir menu"><span></span><span></span></button>
           </div>
@@ -123,7 +128,7 @@
         <ul class="sn-mlist">${mobileLinks}</ul>
         <div class="sn-mfoot">
           <a href="${WA_URL}" target="_blank" rel="noopener" class="sn-cta" id="nav-mobile-cta-agendar">${ICON_WA}Agendar</a>
-          <a href="${TEL_URL}" class="sn-call">${ICON_PHONE}<span class="sn-call-label">Ligar</span></a>
+          <a href="${WA_LIGAR}" target="_blank" rel="noopener" class="sn-call">${ICON_PHONE}<span class="sn-call-label">Ligar</span></a>
           <p class="sn-mnote"><span class="sn-live" aria-hidden="true"></span>Aberto 24 horas, todos os dias. Al. Rio Negro, 967, Alphaville.</p>
         </div>
       </div>
@@ -139,7 +144,7 @@
     pageTop.className = 'sn-top';
     pageTop.innerHTML = `
       <div class="sn-top-m">
-        <a href="${TEL_URL}" class="sn-call" aria-label="Ligar, atendimento 24 horas: (11) 97820-1000">${ICON_PHONE}</a>
+        <a href="${WA_LIGAR}" target="_blank" rel="noopener" class="sn-call" aria-label="Ligar pelo WhatsApp">${ICON_PHONE}</a>
         <a href="${WA_URL}" target="_blank" rel="noopener" class="sn-wa" id="nav-top-whatsapp" aria-label="Agendar pelo WhatsApp">${ICON_WA}</a>
         <button type="button" class="sn-burger" aria-expanded="false" aria-controls="sn-sheet" aria-label="Abrir menu"><span></span><span></span></button>
       </div>
@@ -151,6 +156,13 @@
     topMain.querySelector('#nav-cta-agendar').id = 'nav-top-cta-agendar';
     pageTop.querySelector('.sn-top-d').appendChild(topMain);
     nav.after(pageTop);
+
+    // No computador o botão mostra "24h": mensagem de emergência. No celular é só
+    // o telefone, sem texto: mensagem da página.
+    const telaGrande = window.matchMedia('(min-width: 1024px)');
+    const ajusta24h = () => document.querySelectorAll('.sn-actions .sn-call').forEach(a => { a.href = telaGrande.matches ? WA_EMERGENCIA : WA_LIGAR; });
+    ajusta24h();
+    if (telaGrande.addEventListener) telaGrande.addEventListener('change', ajusta24h);
 
     // Logo original (empilhado) no canto esquerdo, nas páginas que ainda não têm
     // o logo grande no topo. Celular: inicial, tratamentos e implantes já têm.
