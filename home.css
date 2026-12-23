@@ -36,21 +36,21 @@
 }
 .home-24h a:hover { color: #EEBF85; text-decoration-color: currentColor; }
 
-.home-janela-wrap { position: relative; z-index: 2; margin-top: 84px; }
+.container.home-janela-wrap { position: relative; z-index: 2; max-width: none; margin-top: 84px; }
 .home-video-titulo {
-  margin: 0 auto 58px;
+  margin: 0 auto 50px;
   font-family: var(--pg-serif);
-  font-size: clamp(2rem, 3.6vw, 3rem);
-  font-weight: 600;
-  line-height: 1.12;
-  letter-spacing: -0.01em;
-  color: var(--pg-ivory);
-  text-wrap: balance;
+  font-size: clamp(3rem, 5vw, 4.25rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.005em;
+  color: var(--pg-gold);
 }
-.home-video-titulo em { font-style: italic; font-weight: 400; color: var(--pg-gold); }
 .home-janela {
   position: relative;
-  max-width: 1100px;
+  max-width: 1240px;
+  max-width: clamp(1200px, calc((100svh - 110px) * 16 / 9), 1360px); /* o maior possível sem passar da altura da tela */
   margin: 0 auto;
   aspect-ratio: 16 / 9; /* formato do vídeo, para não cortar logo e legendas; sem overflow: o selo do Google sai pela borda de cima */
   border-radius: 28px;
@@ -68,10 +68,10 @@
 }
 .home-janela-fotos img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .home-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-.home-video-botoes { /* à direita: as legendas do vídeo ficam à esquerda */
+.home-video-botoes { /* em cima, à direita: embaixo passam o WhatsApp e o voltar ao topo, e à esquerda ficam as legendas */
   position: absolute;
+  top: 22px;
   right: 22px;
-  bottom: 22px;
   z-index: 3;
   display: flex;
   gap: 8px;
@@ -428,14 +428,14 @@
   .home-car--rev .home-car-trilho > .pac-review { width: calc((100% - 18px) / 1.6); }
 }
 @media (max-width: 768px) {
-  .home-janela-wrap { margin-top: 60px; }
-  .home-video-titulo { margin-bottom: 62px; }
+  .container.home-janela-wrap { margin-top: 60px; }
+  .home-video-titulo { margin-bottom: 52px; }
   .home-janela { border-radius: 22px; }
   .home-janela-fotos { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .home-janela-fotos img:not(:nth-child(2)) { display: none; }
   .home-selo { padding: 8px 13px; font-size: 0.82rem; }
   .home-selo--nota { left: 18px; transform: translateY(-80%); } /* quase todo fora, para não cobrir o logo no vídeo */
-  .home-video-botoes { right: 12px; bottom: 12px; }
+  .home-video-botoes { top: 14px; right: 14px; }
   .home-video-btn { width: 40px; height: 40px; }
   .home-video-som:not(.is-ligado) { display: grid; width: 40px; padding: 0; } /* só o ícone, para não cobrir as legendas */
   .home-video-som span { display: none; }
@@ -476,4 +476,13 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .home-trat-card, .home-trat-seta svg, .home-car-btn { transition: none; }
+}
+
+/* ---------- Vídeo no celular: em pé (4:5) e de ponta a ponta da tela ---------- */
+@media (max-width: 600px) {
+  .home-topo { padding-bottom: 26px; } /* faixa azul fina abaixo do vídeo */
+  .container.home-janela-wrap { padding: 0; }
+  .home-janela { max-width: none; aspect-ratio: 4 / 5; border-radius: 0; box-shadow: none; }
+  .home-selo--nota { left: 24px; transform: translateY(-50%); }
+  .home-video-botoes { top: 26px; right: 16px; }
 }
