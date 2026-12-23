@@ -37,16 +37,7 @@
 .home-24h a:hover { color: #EEBF85; text-decoration-color: currentColor; }
 
 .container.home-janela-wrap { position: relative; z-index: 2; max-width: none; margin-top: 84px; }
-.home-video-titulo {
-  margin: 0 auto 50px;
-  font-family: var(--pg-serif);
-  font-size: clamp(3rem, 5vw, 4.25rem);
-  font-style: italic;
-  font-weight: 500;
-  line-height: 1;
-  letter-spacing: -0.005em;
-  color: var(--pg-gold);
-}
+.reviews-eyebrow.home-video-titulo { margin: 0 0 36px; } /* mesmo estilo do "Por que nós" */
 .home-janela {
   position: relative;
   max-width: 1240px;
@@ -135,6 +126,11 @@
 .home-numeros-lista li:first-child { border-left: 0; }
 .home-numeros-lista b { display: block; font-family: var(--pg-serif); font-size: 2.6rem; font-weight: 600; line-height: 1; color: var(--pg-gold-dark); }
 .home-numeros-lista span { display: block; margin-top: 8px; font-size: 0.88rem; color: var(--pg-mist); }
+.home-numeros-lista a { display: block; height: 100%; border-radius: 12px; color: inherit; text-decoration: none; } /* 10.000+ → fotos; 5,0 → avaliações */
+.home-numeros-lista a b, .home-numeros-lista a span { transition: color 0.2s ease; }
+.home-numeros-lista a:hover b { color: var(--pg-gold-soft); }
+.home-numeros-lista a:hover span { color: var(--pg-ink); text-decoration: underline; text-decoration-color: var(--pg-gold-soft); text-underline-offset: 4px; }
+.home-numeros-lista a:focus-visible { outline: 2px solid var(--pg-gold-dark); outline-offset: 6px; }
 
 /* ---------- 3. Por que nós ---------- */
 .home-porque { background: var(--pg-ivory); padding: 70px 0 110px; }
@@ -429,7 +425,7 @@
 }
 @media (max-width: 768px) {
   .container.home-janela-wrap { margin-top: 60px; }
-  .home-video-titulo { margin-bottom: 52px; }
+  .reviews-eyebrow.home-video-titulo { margin-bottom: 42px; }
   .home-janela { border-radius: 22px; }
   .home-janela-fotos { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .home-janela-fotos img:not(:nth-child(2)) { display: none; }

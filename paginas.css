@@ -992,6 +992,7 @@ a.pac-review-link:hover { color: var(--pg-ink); text-decoration: underline; text
 .sb-marco.is-hoje .sb-cartao h3 { color: var(--pg-ivory); }
 .sb-marco.is-hoje .sb-cartao p { color: rgba(246, 242, 236, 0.72); }
 .sb-cartao h3 { margin: 0 0 6px; font-family: var(--pg-sans); font-size: 1.12rem; font-weight: 600; color: var(--pg-ink); }
+.sb-cartao h3:last-child { margin: 0; } /* cartão só com título */
 .sb-cartao p { margin: 0; font-size: 0.98rem; line-height: 1.65; color: var(--pg-mist); }
 
 /* áreas: lista numerada com foto do consultório */
