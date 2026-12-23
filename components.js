@@ -7,13 +7,13 @@
   'use strict';
 
   // ── Detect current page for active nav link ──
-  const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+  const currentPath = (window.location.pathname.split('/').pop() || 'index').replace(/\.html$/, '');
   const isSubDir = window.location.pathname.includes('/tratamentos/');
   const basePath = isSubDir ? '../' : '';
 
   function isActive(href) {
     const hrefFile = href.split('/').pop();
-    if ((hrefFile === 'index.html' || hrefFile === '') && (currentPath === 'index.html' || currentPath === '' || currentPath === '/' || currentPath === 'home')) return true;
+    if (hrefFile === '' && (currentPath === 'index' || currentPath === 'home')) return true;
     return currentPath === hrefFile;
   }
 
@@ -40,23 +40,23 @@
     const ICON_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .018 5.396.015 12.03c0 2.12.554 4.189 1.605 6.006L0 24l6.117-1.605a11.845 11.845 0 005.928 1.573h.006c6.635 0 12.032-5.396 12.035-12.03.001-3.213-1.252-6.234-3.528-8.51"/></svg>';
 
     const tratamentos = [
-      { href: `${basePath}tratamentos/emergencia-24h.html`, label: 'Emergência 24h', text: 'Dor e urgências, a qualquer hora', live: true },
-      { href: `${basePath}tratamentos/clinico-geral.html`, label: 'Clínico Geral', text: 'Prevenção, limpeza e diagnóstico' },
-      { href: `${basePath}tratamentos/implantes-dentarios.html`, label: 'Implantes Dentários', text: 'Dentes fixos no lugar dos perdidos' },
-      { href: `${basePath}tratamentos/odontologia-estetica.html`, label: 'Odontologia Estética', text: 'Lentes, facetas e design do sorriso' },
-      { href: `${basePath}tratamentos/tratamento-de-canal.html`, label: 'Tratamento de Canal', text: 'Trata a infecção e preserva o dente' },
-      { href: `${basePath}tratamentos/clareamento-dental.html`, label: 'Clareamento Dental', text: 'Dentes mais claros, com segurança' },
-      { href: `${basePath}tratamentos/protese-dentaria.html`, label: 'Prótese Dentária', text: 'Fixas, removíveis e sobre implantes' },
+      { href: `${basePath}tratamentos/emergencia-24h`, label: 'Emergência 24h', text: 'Dor e urgências, a qualquer hora', live: true },
+      { href: `${basePath}tratamentos/clinico-geral`, label: 'Clínico Geral', text: 'Prevenção, limpeza e diagnóstico' },
+      { href: `${basePath}tratamentos/implantes-dentarios`, label: 'Implantes Dentários', text: 'Dentes fixos no lugar dos perdidos' },
+      { href: `${basePath}tratamentos/odontologia-estetica`, label: 'Odontologia Estética', text: 'Lentes, facetas e design do sorriso' },
+      { href: `${basePath}tratamentos/tratamento-de-canal`, label: 'Tratamento de Canal', text: 'Trata a infecção e preserva o dente' },
+      { href: `${basePath}tratamentos/clareamento-dental`, label: 'Clareamento Dental', text: 'Dentes mais claros, com segurança' },
+      { href: `${basePath}tratamentos/protese-dentaria`, label: 'Prótese Dentária', text: 'Fixas, removíveis e sobre implantes' },
     ];
-    const visaoGeral = `${basePath}tratamentos.html`;
+    const visaoGeral = `${basePath}tratamentos`;
 
     const navLinks = [
       { href: `/`, label: 'Home' },
-      { href: `${basePath}sobre-o-doutor.html`, label: 'Sobre o Doutor' },
+      { href: `${basePath}sobre-o-doutor`, label: 'Sobre o Doutor' },
       { label: 'Tratamentos', menu: true },
-      { href: `${basePath}pacientes.html`, label: 'Pacientes' },
-      { href: `${basePath}faq.html`, label: 'FAQ' },
-      { href: `${basePath}contato.html`, label: 'Contato' },
+      { href: `${basePath}pacientes`, label: 'Pacientes' },
+      { href: `${basePath}faq`, label: 'FAQ' },
+      { href: `${basePath}contato`, label: 'Contato' },
     ];
 
     const cur = (href) => (isActive(href) ? ' is-active" aria-current="page' : '');
@@ -362,19 +362,19 @@
           <div class="footer-col">
             <h4 class="footer-col-title">Navegação</h4>
             <a href="/" class="footer-nav-link">Home</a>
-            <a href="${basePath}sobre-o-doutor.html" class="footer-nav-link">Sobre o Doutor</a>
-            <a href="${basePath}tratamentos.html" class="footer-nav-link">Tratamentos</a>
-            <a href="${basePath}pacientes.html" class="footer-nav-link">Pacientes</a>
-            <a href="${basePath}faq.html" class="footer-nav-link">FAQ</a>
-            <a href="${basePath}contato.html" class="footer-nav-link">Contato</a>
+            <a href="${basePath}sobre-o-doutor" class="footer-nav-link">Sobre o Doutor</a>
+            <a href="${basePath}tratamentos" class="footer-nav-link">Tratamentos</a>
+            <a href="${basePath}pacientes" class="footer-nav-link">Pacientes</a>
+            <a href="${basePath}faq" class="footer-nav-link">FAQ</a>
+            <a href="${basePath}contato" class="footer-nav-link">Contato</a>
           </div>
           <div class="footer-col">
             <h4 class="footer-col-title">Tratamentos</h4>
-            <a href="${basePath}tratamentos/emergencia-24h.html" class="footer-nav-link">Emergência 24h</a>
-            <a href="${basePath}tratamentos/implantes-dentarios.html" class="footer-nav-link">Implantes Dentários</a>
-            <a href="${basePath}tratamentos/clareamento-dental.html" class="footer-nav-link">Clareamento Dental</a>
-            <a href="${basePath}tratamentos/odontologia-estetica.html" class="footer-nav-link">Odontologia Estética</a>
-            <a href="${basePath}tratamentos/protese-dentaria.html" class="footer-nav-link">Prótese Dentária</a>
+            <a href="${basePath}tratamentos/emergencia-24h" class="footer-nav-link">Emergência 24h</a>
+            <a href="${basePath}tratamentos/implantes-dentarios" class="footer-nav-link">Implantes Dentários</a>
+            <a href="${basePath}tratamentos/clareamento-dental" class="footer-nav-link">Clareamento Dental</a>
+            <a href="${basePath}tratamentos/odontologia-estetica" class="footer-nav-link">Odontologia Estética</a>
+            <a href="${basePath}tratamentos/protese-dentaria" class="footer-nav-link">Prótese Dentária</a>
           </div>
           <div class="footer-col">
             <h4 class="footer-col-title">Contato</h4>
@@ -401,8 +401,8 @@
         <div class="footer-bottom">
           <p class="footer-copy">&copy; 2026 Alphaville Odontologia. Todos os direitos reservados.</p>
           <div class="footer-bottom-links">
-            <a href="${basePath}termos.html" class="footer-bottom-link">Termos de Uso</a>
-            <a href="${basePath}privacidade.html" class="footer-bottom-link">Política de Privacidade</a>
+            <a href="${basePath}termos" class="footer-bottom-link">Termos de Uso</a>
+            <a href="${basePath}privacidade" class="footer-bottom-link">Política de Privacidade</a>
             <span class="footer-dev">Desenvolvido por Designs LM</span>
           </div>
         </div>

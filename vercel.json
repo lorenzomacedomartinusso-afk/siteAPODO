@@ -1,4 +1,6 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
   "rewrites": [
     {
       "source": "/home",
@@ -7,8 +9,8 @@
   ],
   "redirects": [
     {
-      "source": "/tratamentos/ortodontia.html",
-      "destination": "/tratamentos.html",
+      "source": "/tratamentos/ortodontia",
+      "destination": "/tratamentos",
       "permanent": false
     }
   ],
