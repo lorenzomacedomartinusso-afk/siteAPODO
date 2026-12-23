@@ -67,7 +67,7 @@
         </script>
         <div class="home-video-botoes">
           <button type="button" class="home-video-btn home-video-som" id="home-video-som" aria-label="Ativar o som do vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><line x1="16" y1="9.5" x2="21" y2="14.5"/><line x1="21" y1="9.5" x2="16" y2="14.5"/></svg><span>Ativar som</span></button>
-          <button type="button" class="home-video-btn" id="home-video-btn" aria-label="Pausar o vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/></svg></button>
+          <button type="button" class="home-video-btn" id="home-video-btn" aria-label="Tocar o vídeo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
         </div>
         <a class="home-selo home-selo--nota" href="pacientes.html#avaliacoes"><svg class="home-selo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="pac-estrelas" aria-hidden="true">★★★★★</span>5,0 no Google</a>
       </figure>
@@ -744,19 +744,41 @@
         if (document.readyState === 'complete') primeiras(); else window.addEventListener('load', primeiras);
         estado();
       });
-      // vídeo do topo: só baixa e toca (sem som) depois que a página abriu; não começa sozinho
-      // para quem prefere menos movimento ou está economizando dados
+      // vídeo do topo: começa sozinho (sem som) quando a pessoa rola até ele e para quando
+      // ela passa. Se o celular bloquear (economia de bateria), começa no primeiro toque na tela.
       var v = document.getElementById('home-video'), b = document.getElementById('home-video-btn'), s = document.getElementById('home-video-som');
       if (!v || !b) return;
-      var calmo = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function marca(tocando) {
         b.setAttribute('aria-label', tocando ? 'Pausar o vídeo' : 'Tocar o vídeo');
         b.innerHTML = tocando ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/></svg>' : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
       }
       var economia = navigator.connection && navigator.connection.saveData;
-      function toca() { v.play().then(function () { marca(true); }).catch(function () { marca(false); }); }
-      if (calmo || economia) marca(false); else if (document.readyState === 'complete') toca(); else window.addEventListener('load', toca);
-      b.addEventListener('click', function () { if (v.paused) toca(); else { v.pause(); marca(false); } });
+      var naTela = false, parou = false; // parou: a própria pessoa pausou, então não recomeça sozinho
+      v.addEventListener('play', function () { marca(true); });
+      v.addEventListener('pause', function () { marca(false); });
+      function toca() { var p = v.play(); if (p) p.catch(function () { if (v.paused) marca(false); }); }
+      function tenta() { if (naTela && !parou && v.paused && !document.hidden) toca(); }
+      if ('IntersectionObserver' in window) {
+        // perto da tela já vai baixando, para começar na hora
+        var perto = new IntersectionObserver(function (e) {
+          if (!e[e.length - 1].isIntersecting) return;
+          perto.disconnect();
+          if (!economia) v.preload = 'auto';
+        }, { rootMargin: '600px 0px' });
+        if (document.readyState === 'complete') perto.observe(v); else window.addEventListener('load', function () { perto.observe(v); });
+        new IntersectionObserver(function (e) {
+          var u = e[e.length - 1];
+          naTela = u.isIntersecting && u.intersectionRatio >= 0.25;
+          if (naTela) tenta();
+          else if (!u.isIntersecting) { if (!v.muted) som(false); v.pause(); }
+        }, { threshold: [0, 0.25] }).observe(v);
+      } else { naTela = true; tenta(); }
+      document.addEventListener('visibilitychange', tenta);
+      window.addEventListener('pageshow', tenta);
+      ['touchend', 'click', 'keydown'].forEach(function (t) {
+        document.addEventListener(t, function (e) { if (!e.target.closest || !e.target.closest('.home-video-botoes')) tenta(); }, { passive: true });
+      });
+      b.addEventListener('click', function () { parou = !v.paused; if (parou) v.pause(); else toca(); });
       // som: o navegador só deixa tocar sozinho sem som; quem quiser ouvir, liga aqui.
       // Desliga sozinho quando o vídeo sai da tela ou a pessoa troca de aba.
       function som(ligado) {
@@ -766,9 +788,8 @@
         s.setAttribute('aria-label', ligado ? 'Desligar o som do vídeo' : 'Ativar o som do vídeo');
         s.innerHTML = ligado ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.4 6.2a8.2 8.2 0 0 1 0 11.6"/></svg>' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><line x1="16" y1="9.5" x2="21" y2="14.5"/><line x1="21" y1="9.5" x2="16" y2="14.5"/></svg><span>Ativar som</span>';
       }
-      s.addEventListener('click', function () { som(v.muted); if (!v.muted && v.paused) toca(); });
+      s.addEventListener('click', function () { som(v.muted); if (!v.muted && v.paused) { parou = false; toca(); } });
       document.addEventListener('visibilitychange', function () { if (document.hidden && !v.muted) som(false); });
-      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { if (!e[e.length - 1].isIntersecting && !v.muted) som(false); }).observe(v);
     })();
   </script>
   <!-- avaliações: recalcula o "há X" a partir da data aproximada (como o Google mostra) -->
